@@ -1,0 +1,50 @@
+#ifndef STD_LIMITS_H
+#define STD_LIMITS_H
+
+
+
+
+
+
+#define UINT8_MIN 0
+
+#define UINT8_MAX 255
+
+
+#define SINT8_MIN -128
+
+#define SINT8_MAX 127
+
+
+#define UINT16_MIN 0
+
+#define UINT16_MAX 65535u
+
+
+#define SINT16_MIN (-32767 - 1)
+
+#define SINT16_MAX 32767
+
+
+#define UINT32_MIN 0
+
+#define UINT32_MAX 4294967295ul
+
+
+#define SINT32_MIN (-2147483647l - 1)
+
+#define SINT32_MAX 2147483647l
+
+
+#define FLOAT32_MIN -3.4028234663852886e+38f
+
+#define FLOAT32_MAX 3.4028234663852886e+38f
+
+
+#define FLOAT64_MIN -1.7976931348623158e+308
+
+
+#define FLOAT64_MAX 1.7976931348623158e+308
+
+
+#endif

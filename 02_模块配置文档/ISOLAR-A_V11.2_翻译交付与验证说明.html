@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISOLAR-A V11.2 中文版 · 交付与验证说明（叠字整改重交版）</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f6f63'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h10' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f6f7f6; --surface:#ffffff; --ink:#1b1f1d; --ink-2:#3c4642; --muted:#5e6a64;
+    --line:#dde2de; --line-2:#eaeef0;
+    --accent:#0f6f63; --accent-soft:#e6f2ef;
+    --ok:#1d6b3c; --ok-soft:#e9f5ee;
+    --warn:#8d5a06; --warn-soft:#fdf3e1;
+    --bad:#a2382a; --bad-soft:#fbecea;
+    --mono:ui-monospace,"Cascadia Mono","Consolas","SFMono-Regular","Liberation Mono",monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans);
+    font-size:15.5px; line-height:1.72; letter-spacing:.005em;
+  }
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 22px 96px}
+  header.top{
+    border-bottom:1px solid var(--line); background:linear-gradient(180deg,#ffffff,#f3f6f4);
+  }
+  header.top .inner{max-width:var(--maxw); margin:0 auto; padding:38px 22px 26px}
+  .kicker{
+    font-family:var(--mono); font-size:12px; letter-spacing:.14em; color:var(--accent);
+    text-transform:uppercase; margin:0 0 12px
+  }
+  h1{margin:0 0 10px; font-size:29px; line-height:1.32; font-weight:700; letter-spacing:-.01em}
+  h1 small{display:block; font-size:16px; font-weight:500; color:var(--muted); margin-top:8px; letter-spacing:0}
+  .meta-line{font-size:13.5px; color:var(--muted); margin:14px 0 0; font-family:var(--mono)}
+  .claim{
+    margin:22px 0 0; padding:16px 18px; border:1px solid var(--line); border-left-width:0;
+    background:var(--surface); border-radius:0 8px 8px 0; position:relative
+  }
+  .claim::before{content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--accent)}
+  .claim p{margin:0; font-size:15px; color:var(--ink-2)}
+  .claim b{color:var(--ink)}
+  nav.toc{margin:26px 0 0; padding:16px 18px; background:var(--accent-soft); border-radius:10px}
+  nav.toc ol{margin:0; padding:0; list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:4px 22px}
+  nav.toc a{color:#0b5449; text-decoration:none; font-size:14.5px; display:block; padding:3px 0; border-bottom:1px solid rgba(15,111,99,.12)}
+  nav.toc a:hover{color:#063b33; border-bottom-color:var(--accent)}
+  nav.toc .n{font-family:var(--mono); font-size:12px; color:var(--accent); margin-right:8px}
+  section{margin:44px 0 0; scroll-margin-top:16px}
+  h2{
+    font-size:21px; margin:0 0 6px; padding:0 0 10px; border-bottom:2px solid var(--ink);
+    display:flex; align-items:baseline; gap:12px; font-weight:700; letter-spacing:-.005em
+  }
+  h2 .num{font-family:var(--mono); font-size:13px; color:var(--accent); font-weight:600; min-width:2.4em}
+  h3{font-size:16.5px; margin:28px 0 8px; font-weight:700; color:var(--ink)}
+  h3 .num{font-family:var(--mono); font-size:12.5px; color:var(--accent); margin-right:8px}
+  h4{font-size:14.5px; margin:20px 0 6px; font-weight:700; color:var(--ink-2)}
+  p{margin:10px 0}
+  ul,ol{margin:10px 0; padding-left:22px}
+  li{margin:5px 0}
+  code{font-family:var(--mono); font-size:12.7px; background:#eef2f0; padding:1px 5px; border-radius:4px; word-break:break-all}
+  pre{
+    font-family:var(--mono); font-size:12.6px; line-height:1.62; background:#1e2724; color:#e8eeeb;
+    padding:14px 16px; border-radius:8px; overflow-x:auto; margin:12px 0; white-space:pre
+  }
+  .tw{overflow-x:auto; margin:14px 0; border:1px solid var(--line); border-radius:9px; background:var(--surface)}
+  table{border-collapse:collapse; width:100%; table-layout:fixed; font-size:13.8px}
+  th,td{padding:9px 12px; border-bottom:1px solid var(--line-2); text-align:left; vertical-align:top; overflow-wrap:anywhere}
+  thead th{background:#f1f4f2; color:var(--ink); font-weight:700; border-bottom:1px solid var(--line)}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:nth-child(even){background:#fbfcfb}
+  td.num,th.num{font-family:var(--mono)}
+  .src{font-family:var(--mono); font-size:11.5px; color:var(--muted)}
+  .ok{color:var(--ok); font-weight:700}
+  .warn{color:var(--warn); font-weight:700}
+  .bad{color:var(--bad); font-weight:700}
+  .pill{display:inline-block; font-family:var(--mono); font-size:11.5px; padding:1px 7px; border-radius:20px; line-height:1.7; white-space:nowrap}
+  .pill.ok{background:var(--ok-soft); color:var(--ok)}
+  .pill.warn{background:var(--warn-soft); color:var(--warn)}
+  .pill.bad{background:var(--bad-soft); color:var(--bad)}
+  .pill.neu{background:#eef2f0; color:var(--ink-2)}
+  .box{border:1px solid var(--line); border-radius:9px; padding:14px 16px; margin:14px 0; background:var(--surface)}
+  .box.ok{background:var(--ok-soft); border-color:#c9e4d4}
+  .box.warn{background:var(--warn-soft); border-color:#f0dcb6}
+  .box.bad{background:var(--bad-soft); border-color:#f0cdc7}
+  .box h4{margin-top:0}
+  .box p:last-child{margin-bottom:0}
+  .kv{display:grid; grid-template-columns:auto 1fr; gap:2px 14px; font-size:13.5px; margin:8px 0}
+  .kv dt{color:var(--muted); font-family:var(--mono); font-size:12px}
+  .kv dd{margin:0; font-family:var(--mono); font-size:12.5px; word-break:break-all}
+  .ba{display:grid; grid-template-columns:1fr; gap:10px; margin:12px 0}
+  .ba .row{border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--surface)}
+  .ba .lbl{font-family:var(--mono); font-size:11.5px; padding:5px 12px; background:#f1f4f2; color:var(--muted); border-bottom:1px solid var(--line)}
+  .ba .lbl.before{background:var(--bad-soft); color:var(--bad)}
+  .ba .lbl.after{background:var(--ok-soft); color:var(--ok)}
+  .ba .txt{padding:10px 12px; font-size:14px}
+  .note{font-size:13px; color:var(--muted); margin:8px 0 0}
+  footer.end{margin-top:56px; padding-top:18px; border-top:1px solid var(--line); font-size:12.8px; color:var(--muted)}
+  @media (max-width:640px){
+    body{font-size:15px}
+    h1{font-size:23px}
+    h2{font-size:19px}
+    table{font-size:13px}
+    th,td{padding:8px 9px}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="inner">
+    <p class="kicker">交付与验证说明 · 叠字整改重交版</p>
+    <h1>ISOLAR-A Help Reference Manual V11.2 · 简体中文版
+      <small>针对「文字互压（叠字）」缺陷的本轮整改说明：成因、修复方法、修复前后实测数字对照、残余缺口</small>
+    </h1>
+    <p class="meta-line">报告日期 2026-09-30&nbsp;&nbsp;|&nbsp;&nbsp;交付件 806 页&nbsp;&nbsp;|&nbsp;&nbsp;全部数字均来自本机实际命令输出，逐条标注来源文件</p>
+    <div class="claim">
+      <p><b>本版更正：</b>上一版报告曾依据 9 页抽样写出「未见压字」的结论，该结论<b>与全册实测不符</b>——上一版成品经复测存在 <b>48 页 / 179 处</b>文字互压，成品因此被退回。本版不再出现任何未经全册实测的结论；本页所有断言都给出实测数字与其来源文件。上一版报告已原样留档为 <code>ISOLAR-A_V11.2_翻译交付与验证说明_旧版_含错误结论.html</code>。</p>
+    </div>
+    <nav class="toc" aria-label="目录">
+      <ol>
+        <li><a href="#s0">结论速览（本页首先阅读）</a></li>
+        <li><a href="#s1">一、对象与指纹</a></li>
+        <li><a href="#s2">二、叠字缺陷的成因</a></li>
+        <li><a href="#s3">三、修复方法</a></li>
+        <li><a href="#s4">四、修复前后对照</a></li>
+        <li><a href="#s5">五、验收闸口</a></li>
+        <li><a href="#s6">六、残余缺口与如实声明</a></li>
+        <li><a href="#s7">七、复核入口（可复现命令）</a></li>
+        <li><a href="#s8">八、来源代号与本次核对清单</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+<section id="s0">
+  <h2><span class="num">速览</span>结论速览</h2>
+  <p>叠字判据统一为用户的 <code>work\overlap_scan.py</code>（词框级：纵向交叠 &gt; 较小高度 50% 且横向交叠 &gt; 较小宽度 20% 记为一处）。「上一版」指被退回的 <code>ISOLAR-A_Help_ReferenceManual_V11.2_中文版.pdf</code>（含 179 处叠字）；「本次交付件」指同一路径覆盖后的文件。</p>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:29%"><col style="width:16%"><col style="width:16%"><col style="width:13%"><col style="width:26%"></colgroup>
+      <thead><tr><th>验收项</th><th class="num">上一版（被退回）</th><th class="num">本次交付件</th><th class="num">源件基线</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>叠字（用户脚本，词口径，全 806 页）</td><td class="num bad">48 页 / 179 处</td><td class="num ok">1 页 / 4 处</td><td class="num">1 页 / 4 处</td><td class="src">[L2] / [L3] / [L1]</td></tr>
+        <tr><td>用户点名 15 页合计叠字</td><td class="num bad">119 处</td><td class="num ok">0 处</td><td class="num">0 处</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td>DUP 族（bbox 与 text 双同的重复单元对）</td><td class="num bad">存在；成品 34 处两侧文本逐字相同</td><td class="num ok">0 对</td><td class="num">0 对</td><td class="src">[L9] audit_m3.log；[L4] §5.1</td></tr>
+        <tr><td>NEST 族且同顶边（零容忍项）</td><td class="num bad">存在（66 对嵌套中 62 对同顶边）</td><td class="num ok">0 页</td><td class="num">—</td><td class="src">[L4] §4.3；[L9]</td></tr>
+        <tr><td>缺译（gaps）</td><td class="num">0</td><td class="num ok">0</td><td class="num">—</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td>裁切（clipped，字符未绘出）</td><td class="num">0</td><td class="num ok">0</td><td class="num">—</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td>越框文字（内容框 [57,30,538,812]）</td><td class="num">26 处 / 16 页</td><td class="num ok">11 处 / 8 页，全部 faithful、induced=0</td><td class="num">62 处 / 21 页</td><td class="src">同一脚本 [L8] 的三次运行：上一版 [L31]、本次交付件 [L32]、源件 [L8]；faithful / induced 逐词判定见 [L33]</td></tr>
+        <tr><td>页数</td><td class="num">806</td><td class="num ok">806</td><td class="num">806</td><td class="src">本机重算 + [L10]</td></tr>
+        <tr><td>图片 / 位图与矢量绘制（逐页差异）</td><td class="num">—</td><td class="num ok">绘制数 0 页差异（6055 = 6055）；与上一版 0 页差异</td><td class="num">—</td><td class="src">[L16] imgs2.log</td></tr>
+        <tr><td>源件是否被改动</td><td class="num ok">未改动</td><td class="num ok">未改动</td><td class="num">SHA256 / mtime 未变</td><td class="src">本机重算</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="box ok">
+    <h4>一句话结论</h4>
+    <p>本轮整改把叠字由 <b>48 页 / 179 处</b> 降到 <b>1 页 / 4 处</b>，与源件基线完全持平；这残余的 4 处是<b>源件第 455 页页脚自身的官方排版</b>（正文行压页脚，未修改、未新增）。零容忍项（DUP 族、NEST 同顶边交叠）均已清零；缺译 0、裁切 0、页数 806 不变、图片与矢量绘制零改动。仍有 3 项排版粗糙与 1 项统计口径差异待与您核对，已在第六节逐条列出。</p>
+  </div>
+</section>
+
+<section id="s1">
+  <h2><span class="num">一</span>对象与指纹</h2>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:18%"><col style="width:11%"><col style="width:31%"><col style="width:8%"><col style="width:32%"></colgroup>
+      <thead><tr><th>角色</th><th class="num">字节数</th><th>SHA256</th><th class="num">页数</th><th>路径与备注</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>源件（英文原版，只读未改）</td>
+          <td class="num">50,016,305</td>
+          <td class="src">92EE26FFC7795A73F55E5684429574AA87CAE770CB4CB8CBFEBBF61E420754C3</td>
+          <td class="num">806</td>
+          <td><code>D:\SOFTWARE\ETAS\RTA-CAR_9.1.0\Documents\ISOLAR-AB_9.1.0\ISOLAR-A_Help_ReferenceManual.pdf</code><br>mtime 2021-06-17 08:11:46（未被触碰）</td>
+        </tr>
+        <tr>
+          <td>上一版（被退回，含 179 处叠字）</td>
+          <td class="num">53,981,197</td>
+          <td class="src">4E075029F731EDBB26C1461C4C75BC25C05583C1677B9F124B0A410714B1308F</td>
+          <td class="num">806</td>
+          <td><code>ISOLAR-A_Help_ReferenceManual_V11.2_中文版.pdf</code>（该内容已备份为 <code>_backup_叠字待修版_20260929\ISOLAR-A_Help_ReferenceManual_V11.2_中文版_叠字待修版.pdf</code>，哈希相同；亦等同于 <code>_work\v112\out\full_final.pdf</code>）</td>
+        </tr>
+        <tr>
+          <td><b>本次交付件（同一路径覆盖）</b></td>
+          <td class="num ok">53,958,802</td>
+          <td class="src ok">778D27EB063D130FFC98F58679EF1DF520D64A49AE8B6767FE3198389EB5ADCC</td>
+          <td class="num ok">806</td>
+          <td><code>ISOLAR-A_Help_ReferenceManual_V11.2_中文版.pdf</code>（构建产物原件 <code>_work\v112\out\full_final2.pdf</code>，字节数与哈希一致）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="box warn">
+    <h4>指纹已按要求复核</h4>
+    <p>本报告写完后，已对交付文件重新计算字节数与 SHA256，与上表逐项核对一致：<b>53,958,802 B</b>、<b>778D27EB063D130FFC98F58679EF1DF520D64A49AE8B6767FE3198389EB5ADCC</b>、806 页（复算记录见第八节）。源件的 SHA256 与 mtime 亦一并复算，未发生变化。</p>
+    <p class="note">方法：<code>Get-Item -LiteralPath &lt;pdf&gt;</code> 取字节数与 mtime，<code>Get-FileHash -Algorithm SHA256</code> 取哈希，<code>pymupdf.open(...).page_count</code> 取页数。</p>
+  </div>
+</section>
+
+<section id="s2">
+  <h2><span class="num">二</span>叠字缺陷的成因</h2>
+
+  <h3><span class="num">2.1</span>判据（可被复述的一句话）</h3>
+  <p>两个文本框 A、B 若同时满足 <code>ov_y &gt; 0.5 × min(高A, 高B)</code> 且 <code>ov_x &gt; 0.2 × min(宽A, 宽B)</code>，即判为一处「叠字」。其中纵向交叠 <code>ov_y = min(yA1,yB1) − max(yA0,yB0)</code>，横向交叠 <code>ov_x = min(xA1,xB1) − max(xA0,xB0)</code>。脚本原文：<code>work\overlap_scan.py</code>；文本图元为 <code>page.get_text("words")</code> 的空格切分词框。</p>
+
+  <h3><span class="num">2.2</span>三档实测（同一脚本、同一阈值、全 806 页）</h3>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:24%"><col style="width:14%"><col style="width:12%"><col style="width:50%"></colgroup>
+      <thead><tr><th>被测文件</th><th class="num">命中页数</th><th class="num">处数</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>源件（英文原版）</td><td class="num">1</td><td class="num">4</td><td class="src">work\ov_src.log（本机另重复跑一次，结果一致）</td></tr>
+        <tr><td>上一版成品</td><td class="num bad">48</td><td class="num bad">179</td><td class="src">work\ov_out_before.log；本机另重复跑 <code>_work\v112\out\full_final.pdf</code>，同样 48 页 / 179 处</td></tr>
+        <tr><td>本次交付件</td><td class="num ok">1</td><td class="num ok">4</td><td class="src">_work\v112\out\ov_user_new.log（label=REBUILT）、ov_final2.log（label=FINAL_MYCHECK2）；本机另重复跑当前交付件，一致</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>残余的 1 页 / 4 处即源件第 455 页页脚自身排版：同一条代码行压住页脚四个词。四个交叠量的实测值与源件逐项相同：</p>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:34%"><col style="width:14%"><col style="width:16%"><col style="width:36%"></colgroup>
+      <thead><tr><th>正文行（A）</th><th class="num">页脚词（B）</th><th class="num">ov_x / ov_y (pt)</th><th>框角 (x0, y0)</th></tr></thead>
+      <tbody>
+        <tr><td class="src">softwareComponent.ports.add(createRPortPrototype("RPort_0"))-&gt;</td><td class="num">V11.2</td><td class="num">25.38 / 7.52</td><td class="num">[103.2, 798.7]</td></tr>
+        <tr><td class="src">（同上）</td><td class="num">Help</td><td class="num">19.78 / 7.52</td><td class="num">[103.2, 798.7]</td></tr>
+        <tr><td class="src">（同上）</td><td class="num">Reference</td><td class="num">44.19 / 7.52</td><td class="num">[103.2, 798.7]</td></tr>
+        <tr><td class="src">（同上）</td><td class="num">Manual</td><td class="num">31.64 / 7.52</td><td class="num">[103.2, 798.7]</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">来源：<code>_work\v112\out\ov_user_new.log</code>、<code>ov_final2.log</code>；源件侧同值见 <code>work\ov_src.log</code>。同一物理现象在「词图元」下页脚被切成 4 个词（计 4 处），在「span 图元」下页脚是一段（计 1 处）——这是计数口径差，不是缺陷数差（[L4] §2.3(b)）。</p>
+
+  <h3><span class="num">2.3</span>根因①：同一段文字被抽成互相嵌套 / 完全相同的多条单元，构建器对每条都各画一遍</h3>
+  <p>源件某视觉行在 <code>get_text("dict")</code> 里常被切成同一 y 上的多条子行（字体 / 粗体 / 符号字体边界）。单元抽取按子行切分后，出现两类病态结构：</p>
+  <ul>
+    <li><b>NEST 族</b>（一框嵌套于另一框）：全册 <b>66 对</b>嵌套单元，其中 <b>62 对同顶边</b>，分布在 31 / 802 页。</li>
+    <li><b>DUP 族</b>（bbox 与 text 双同）：全册 <b>14 对</b>，分布在 8 / 802 页。</li>
+  </ul>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:14%"><col style="width:8%"><col style="width:37%"><col style="width:41%"></colgroup>
+      <thead><tr><th>类型</th><th class="num">页</th><th>单元 A bbox</th><th>单元 B bbox / 关系</th></tr></thead>
+      <tbody>
+        <tr><td>NEST（举例）</td><td class="num">302</td><td class="src">p0302-u07 = [99.86, 195.5, 524.62, 233.42]</td><td class="src">p0302-u08 = [245.81, 195.5, 524.53, 206.54]；B 嵌套于 A，同顶边 y=195.5</td></tr>
+        <tr><td>DUP（举例）</td><td class="num">13</td><td class="src">p0013-u28 = [135.86, 718.18, 371.05, 730.2]</td><td class="src">p0013-u29 与 A 的 bbox、text 完全相同（≡）</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>把检测器命中框映射回单元后可看到，用户点名的高发 15 页共 <b>128 处</b>几何命中里，<b>121 处（94.5%）</b> 的两侧分别落在「互相嵌套 / 完全相同 / 部分交叠」的两个不同单元框上（分类直方图：NEST 76 + PART 27 + DUP 18 + NONE 7）。另有一个独立强信号：以 span 口径统计，成品 <b>207 处</b>命中有 <b>34 处</b>两侧文本<b>逐字相同</b>（同一译文被画两遍的铁证），而源件 48 处命中该族为 <b>0</b>。</p>
+  <p class="note">来源：[L4]《806 页中文版 PDF「叠字（文字互压）」缺陷 —— 第三方独立复核报告》§2.2、§4.2、§4.3、§5.1（复核日期 2026-09-29，只读复核，未改动源件 / 成品 / 单元 / 译文）。该报告同时声明：对本轮之前我方报告里「未见压字」的说法不予采信，因为它基于 9 页抽样。</p>
+
+  <h3><span class="num">2.4</span>被证伪的假说：不是「构建器把绘制矩形放大了」</h3>
+  <p>曾推测叠字由构建器 <code>expand</code> 放大绘制矩形造成。四项独立实测均<b>不成立</b>：</p>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:32%"><col style="width:42%"><col style="width:26%"></colgroup>
+      <thead><tr><th>检验项</th><th class="num">实测</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>全部 7887 个单元的「单元框 → 遮盖(redact)框」外扩量</td><td class="num">均值 <b>0.481 pt</b>；最常见取值恰为 (0.5, 0.5, 0.5, 0.5)；实测 min 0.00 / max 57.68 pt</td><td class="src">work\_unit_audit.py；[L4] §4.3 / §5.2</td></tr>
+        <tr><td>成品 vs 源件的矢量绘制数量（逐页）</td><td class="num">差异 <b>0 页</b>；全册绘制总数 <b>6055 = 6055</b></td><td class="src">[L16] imgs2.log</td></tr>
+        <tr><td>白色遮盖矩形</td><td class="num"><b>0 个</b>（被检 13/53/173/302/439/485 页的 A_total = A_fill，A_white = 0）</td><td class="src">work\_rect_compare.py 输出</td></tr>
+        <tr><td>实际叠字量级</td><td class="num">ov_x 中位 <b>22.14 pt</b>、最大 <b>253.92 pt</b>（远大于 0.5 pt 级外扩）</td><td class="src">work\dump_analysis.txt；[L4] §5.2</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>0.5 pt 级的框外扩造不出中位 22 pt、最大 254 pt 的交叠。因此正确表述是：<b>叠字的直接机制是「同一视觉行被切成 / 复制成多条单元（bbox 嵌套、相同或部分交叠），构建器对每条单元都各自绘制了译文」</b>，于是在同一 y 带上出现两段文字。</p>
+  <p class="note">口径提醒：任务交办稿把它写作「外扩恒为 0.5 pt（均值 0.481）」。以文件为准，外扩量<b>并非严格恒定</b>——最常见取值是 (0.5, 0.5, 0.5, 0.5)、均值 0.481 pt，但独立复核实测存在少量更大取值（max 57.68 pt）。这不改变证伪结论：主体分布仍是 0.5 pt 级。</p>
+</section>
+
+<section id="s3">
+  <h2><span class="num">三</span>修复方法</h2>
+
+  <h3><span class="num">3.1</span>改动边界（先说清「没有动什么」）</h3>
+  <ul>
+    <li><b>不动源件</b>：<code>ISOLAR-A_Help_ReferenceManual.pdf</code> 的 SHA256 与 mtime 复算后未变。</li>
+    <li><b>不重跑引擎脚本</b>：<code>patch_*.py</code> 未重跑（按约定禁止）。</li>
+    <li><b>不改译文内容</b>：合并单元的中文由既有 19 个分片的定稿译文搬运而来，逐片段拼接，不新增、不改写译文字符串。</li>
+    <li><b>只改版面单元结构</b>：即在「源件几何抽取 → 逐单元绘制」之间，插入一层<b>单元结构整理</b>（合并 / 去重 / 边界收敛），再把整理后的单元交给原有构建器绘制。</li>
+  </ul>
+
+  <h3><span class="num">3.2</span>合并层：把同一视觉行 / 同一段落的碎片并成一条单元，在并集矩形内重排</h3>
+  <p>脚本 <code>_work\merge_units.py</code>。核心动作：</p>
+  <ul>
+    <li>把同一条视觉行 / 同一段落的碎片合并为<b>一条</b>单元，成员取<b>并集矩形</b>，译文在并集矩形内<b>重新排版</b>（不再沿用各碎片的原 x 位置各自绘制）。</li>
+    <li>单元总数 <b>7887 → 7662</b> 条；共 <b>120 个合并组</b>，涉及 <b>317 个源单元</b>（成员数分布：2 成员 90 组、3 成员 15 组、4 成员 7 组、5 成员 1 组、6 成员 3 组、8 成员 2 组、9 成员 1 组、16 成员 1 组）。</li>
+    <li>组内中文按<b>阅读顺序</b>拼接，一个片段不丢；成员的 redact（涂白）范围<b>全部并入</b>并集，涂白不缩水。</li>
+  </ul>
+  <h4>合并顺序规则（必须可验证）</h4>
+  <p>成员的排列顺序 = <b>视觉行（成员 bbox 顶边聚类，容差 <code>LINE_TOL = 6.0</code> pt）→ 行内 x</b>。对 2 成员组，再额外过一道「源文预言机」：用源页文本判定应为 <code>a+b</code> 还是 <code>b+a</code>，预言机判决优先。脚本内常量为 <code>LINE_TOL = 6.0</code>（<code>_work\merge_units.py</code> 第 96 行）。</p>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:34%"><col style="width:20%"><col style="width:46%"></colgroup>
+      <thead><tr><th>校验器 / 记录</th><th class="num">结果</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>多成员合并组总数</td><td class="num">120</td><td class="src">_work\_ordchk2.py → [L19]</td></tr>
+        <tr><td>按「(视觉行, 行内 x)」阅读序核对，顺序不符（未豁免）</td><td class="num ok">0</td><td class="src">[L19] ordchk4_new.log</td></tr>
+        <tr><td>源文预言机 / 源文原文支持的豁免</td><td class="num">3（p0386-m01、p0635-m02、p0656-m01）</td><td class="src">[L19] ordchk4_new.log</td></tr>
+        <tr><td>合并中文拼接与该顺序不符</td><td class="num ok">0</td><td class="src">[L19] ordchk4_new.log</td></tr>
+        <tr><td>源文预言机逐组判决（另一支校验）</td><td class="num">120 组中：顺序已被源文证明为升序 60；真实顺序错误 0；源页文本未能证明 60</td><td class="src">[L20] merge_order_true.log</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">口径说明：任务交办稿写「61 组源页文本无法证明顺序」，以文件为准为 <b>60 组</b>（<code>_work\v112\out\merge_order_true.log</code>：<code>unproven ... : 60</code>）。另：作为校验器的 <code>_ordchk2.py</code> 自身用 3.0 pt 做聚类（比生产端 6.0 pt 更严），因此上表的「0」是在更严的基准上取得的。</p>
+
+  <h3><span class="num">3.3</span>完全重复单元去重</h3>
+  <p>对 bbox 与 text 双同 / 互为冗余前缀的单元执行去重：<code>_work\v112\out\merge_report.csv</code> 中 <code>kind=drop</code> 共 <b>28 行</b>（判据为「冗余前缀」等），分布在 12 个页面；去重后对 <code>units_m</code> 复查，<b>DUP 族（bbox 与 text 双同）= 0 对</b>。</p>
+  <p class="note">口径说明：交办稿写「完全重复单元去重 28 对」。以文件为准，<code>merge_report.csv</code> 落的是 <b>28 行 drop（28 个被丢弃的冗余单元）</b>；而「bbox 与 text 双同的重复单元对」在整改前的 <code>units</code> 上实测为 <b>14 对</b>（[L4] §4.3）。两者计量基准不同（前者=被丢单元数，后者=重复对对数），均如实给出。</p>
+
+  <h3><span class="num">3.4</span>不可合并的单元：不合并，改为把绘制限制在自身框 / 列边界内</h3>
+  <ul>
+    <li><b>判据</b>：<code>cell != None</code> 或 <code>intable == true</code> 或「被列边界夹住」的单元<b>一律不参与合并</b>（脚本明文：<i>cell != None / intable == true never take part in a merge: one text per cell</i>）。</li>
+    <li><b>规模</b>：表格单元 <b>550 个</b>（构建日志 <code>table_cell_units: 550</code>）；因列边界被否决、拒绝合并的相邻对 <b>78 对</b>（<code>boundaries kept 78</code>）。</li>
+    <li><b>替代手段</b>：把绘制限制在自身框 / 列边界内；字号下限 <code>floor = max(0.80 × 原字号, 7 pt)</code>（<code>_work\merge_units.py</code> 第 319 行；字号步进 0.95/0.90/0.85/0.80）。</li>
+    <li><b>结果</b>：全册 <code>overflow_kept</code> 仅 <b>6</b> 个（均为「按 ≥7 pt 画全、未裁剪」）；<code>clipped = 0</code>；<b>未使用裁剪</b>。</li>
+  </ul>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:14%"><col style="width:16%"><col style="width:18%"><col style="width:20%"><col style="width:32%"></colgroup>
+      <thead><tr><th>页</th><th class="num">单元</th><th class="num">字号</th><th class="num">行数</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td class="num">154</td><td class="src">p0154-u01</td><td class="num">9.96 → 7.97</td><td class="num">1 → 2</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td class="num">279</td><td class="src">p0279-u06</td><td class="num">8.04 → 7.0</td><td class="num">1 → 2</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td class="num">331</td><td class="src">p0331-u10</td><td class="num">9.96 → 7.97</td><td class="num">1 → 2</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td class="num">482</td><td class="src">p0482-u12</td><td class="num">9.96 → 7.97</td><td class="num">1 → 2</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td class="num">579</td><td class="src">p0579-u01</td><td class="num">9.0 → 7.2</td><td class="num">1 → 2</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td class="num">633</td><td class="src">p0633-u64</td><td class="num">9.96 → 7.97</td><td class="num">1 → 2</td><td class="src">[L10] gate.log</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3><span class="num">3.5</span>标题类单元断词折行修复</h3>
+  <p>对会被折成两三行的标题类单元（构建报告 <code>kind=head</code>，全册 <b>698 行</b>命中），通过缩字号把标题放回单行。具名样例：<code>3.12.3 添加 ContributionSet 对话框</code>、<code>3.12.4 编辑 ContributionSet 对话框</code>（第 302 页）——由缩字号单行放下。</p>
+  <p class="note">来源：<code>_work\v112\out\merge_report.csv</code>（<code>head=698</code>）、<code>_work\merge_units.py</code> 内注释（「…still fits one line inside that box at a font &gt;= max(0.80*fs0, 7pt)」）、[L25] 内部整改报告 §2.5。</p>
+
+  <h3><span class="num">3.6</span>本轮发现并修掉的第二处缺陷：合并顺序错乱</h3>
+  <p>本轮首轮产出（下称 v1）交付前复核发现：<b>2 个跨行合并组的成员顺序错乱，导致中文段落读不通</b>——<code>p0167-m01</code>（第 167 页，4 成员 / 2 视觉行）与 <code>p0173-m03</code>（第 173 页，16 成员 / 2 视觉行）。</p>
+  <p><b>根因</b>：v1 用 redact 锚点判定「行」，而该锚点在跨行组上会把「行」退化成「列」，于是排出的顺序不是阅读序。修正方式：改为按成员 <code>bbox</code> 顶边聚类（<code>LINE_TOL = 6.0</code> pt）→ 行内 x 排序。</p>
+  <div class="ba">
+    <div class="row">
+      <div class="lbl before">p0173-m03 · 修正前（v1 顺序，读不通）</div>
+      <div class="txt">“发送者-接收者/NvData”过滤器接口的端口，以及位于目标组件原型区域中用于配置到仅筛选出位于源组件原型区域NvData（Source Component Prototype Section）中接口的端口。配置到发送者-接收者</div>
+    </div>
+    <div class="row">
+      <div class="lbl after">p0173-m03 · 修正后（与源文逐句对应）</div>
+      <div class="txt">“发送者-接收者/NvData”过滤器用于仅筛选出位于源组件原型区域（Source Component Prototype Section）中配置到发送者-接收者接口的端口，以及位于目标组件原型区域中配置到NvData接口的端口。</div>
+    </div>
+  </div>
+  <div class="ba">
+    <div class="row">
+      <div class="lbl before">p0167-m01 · 修正前（v1 顺序）</div>
+      <div class="txt">该表格显示这两个组件原型之间的所有开放端口与连接详情，其依据是在组件概览连接与开放端口表格：表格中所做的选择。</div>
+    </div>
+    <div class="row">
+      <div class="lbl after">p0167-m01 · 修正后</div>
+      <div class="txt">该表格显示这两个组件原型之间的所有开放端口与连接详情，其依据是在连接与开放端口表格：组件概览表格中所做的选择。</div>
+    </div>
+  </div>
+  <p class="note">来源：<code>_work\v112\out\fixorder.log</code>（脚本 <code>_work\_fixorder.py</code>，逐字打印「现顺序拼接」与「改后拼接」）；修正后值另见 <code>_work\v112\out\showzh.log</code>（<code>_work\_showzh.py</code> 从定稿译文 <code>tr_m</code> 读取）。</p>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:34%"><col style="width:14%"><col style="width:52%"></colgroup>
+      <thead><tr><th>顺序校验（120 个多成员组）</th><th class="num">不符合阅读序</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>v1（修正前）</td><td class="num bad">5</td><td class="src">[L19] ordchk2.log / ordchk2b.log —— 页码 167、173、386、635、656</td></tr>
+        <tr><td>v2（修正后，本次交付件）</td><td class="num ok">3</td><td class="src">[L19] ordchk2_new.log / ordchk2c.log —— 页码 386、635、656</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>余下 3 个（<code>p0386-m01</code>、<code>p0635-m02</code>、<code>p0656-m01</code>）都是 2 成员<b>单行</b>组，由源文预言机判定为<b>有意翻转</b>（按「行内 x」排会得到反序），属正确、豁免。</p>
+  <p class="note">v1→v2 的中文文本变化落在第 173、167 两页（<code>_work\v112\out\diff15b.log</code>：<code>pages whose text changed: [173, 167]</code>，<code>whole document: 2 of 806 pages changed</code>）；更早一次比对记录为 9 页（<code>diff15.log</code>），比对基准较早，<b>以 diff15b.log 为准</b>。</p>
+</section>
+
+<section id="s4">
+  <h2><span class="num">四</span>修复前后对照</h2>
+
+  <h3><span class="num">4.1</span>主对照</h3>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:26%"><col style="width:16%"><col style="width:18%"><col style="width:14%"><col style="width:26%"></colgroup>
+      <thead><tr><th>指标</th><th class="num">上一版</th><th class="num">本次交付件</th><th class="num">源件</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>叠字（用户脚本，词口径）</td><td class="num bad">48 页 / 179 处</td><td class="num ok">1 页 / 4 处</td><td class="num">1 页 / 4 处</td><td class="src">[L2] / [L3] / [L1]</td></tr>
+        <tr><td>叠字（span 图元口径，交办稿参照）</td><td class="num bad">49 页 / 207 处</td><td class="num">—（本轮以用户脚本口径为验收）</td><td class="num">13 页 / 48 处</td><td class="src">[L4] §2.1 / §2.2</td></tr>
+        <tr><td>越框文字（[57,30,538,812]）</td><td class="num">26 处 / 16 页</td><td class="num ok">11 处 / 8 页，全部 faithful、induced=0</td><td class="num">62 处 / 21 页</td><td class="src">同一脚本 [L8] 的三次运行：上一版 [L31]、本次交付件 [L32]、源件 [L8]；faithful / induced 逐词判定见 [L33]</td></tr>
+        <tr><td>缺译 gaps / 裁切 clipped</td><td class="num">0 / 0</td><td class="num ok">0 / 0</td><td class="num">—</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td>溢出保留 overflow_kept（未裁剪）</td><td class="num">—</td><td class="num ok">6</td><td class="num">—</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td>页数</td><td class="num">806</td><td class="num ok">806</td><td class="num">806</td><td class="src">本机重算</td></tr>
+        <tr><td>表格页逐格（行数对照，抽样）</td><td class="num">—</td><td class="num">14 页 56 / 633 页 78 / 763 页 62 / 13 页 44 / 53 页 23（接受件同页为 58 / 78 / 62 / 46 / 26）</td><td class="num">—</td><td class="src">[L24] cmp_tables3.log</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">说明：叠字以<b>用户脚本的词口径</b>为准（48/179 → 1/4）；span 口径（49/207）列在这里只作为交办稿参照，不参与验收判定。</p>
+
+  <h3><span class="num">4.2</span>用户点名的高发 15 页：逐页对照</h3>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:16%"><col style="width:22%"><col style="width:20%"><col style="width:14%"><col style="width:28%"></colgroup>
+      <thead><tr><th class="num">页</th><th class="num">上一版（current V11.2）</th><th class="num">本次交付件（rebuilt）</th><th class="num">源件</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td class="num">302</td><td class="num bad">16</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">439</td><td class="num bad">12</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">303</td><td class="num bad">11</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">13</td><td class="num bad">10</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">438</td><td class="num bad">8</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">443</td><td class="num bad">8</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">196</td><td class="num bad">7</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">202</td><td class="num bad">7</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">642</td><td class="num bad">7</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">53</td><td class="num bad">6</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">173</td><td class="num bad">6</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">485</td><td class="num bad">6</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">742</td><td class="num bad">6</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">182</td><td class="num bad">5</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num">120</td><td class="num bad">4</td><td class="num ok">0</td><td class="num">0</td><td class="src">[L6] cmp15.log</td></tr>
+        <tr><td class="num"><b>合计</b></td><td class="num bad"><b>119</b></td><td class="num ok"><b>0</b></td><td class="num"><b>0</b></td><td class="src">[L6] cmp15.log</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">同一脚本另给出：上一版全册 <b>48 页 / 179 处</b>，本次交付件 <b>1 页 / 4 处</b>，源件 <b>1 页 / 4 处</b>；本次交付件命中的页只有 <b>[(455, 4)]</b>（<code>cmp15.log</code> 末行 <code>pages hit in the rebuilt file: [(455, 4)]</code>）。</p>
+
+  <h3><span class="num">4.3</span>越框文字（induced = 0，且逐页 new ≤ source）</h3>
+  <p>越框判据脚本 <code>_work\audit_layout.py</code>，宽松内容框 <code>BOX = (57.0, 30.0, 538.0, 812.0)</code>（页宽 595.32 pt）。三档实测：</p>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:30%"><col style="width:22%"><col style="width:22%"><col style="width:26%"></colgroup>
+      <thead><tr><th>文件</th><th class="num">越框词（out-of-box words）</th><th class="num">induced（本轮新增）</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>源件</td><td class="num">62 处 / 21 页</td><td class="num">—（基线）</td><td class="src">[L8] + [L7] audit2.log</td></tr>
+        <tr><td>上一版（<code>_backup_叠字待修版_20260929\…_叠字待修版.pdf</code>）</td><td class="num">26 处 / 16 页</td><td class="num">—</td><td class="src">[L31] audit_before_v1.log；本机独立复跑 [L34] 同为 26 on 16 pages</td></tr>
+        <tr><td><b>本次交付件</b></td><td class="num ok">11 处 / 8 页</td><td class="num ok"><b>0</b>（11 处全部 faithful：所在行在源件里同样越框）</td><td class="src">[L7] audit_new.log / audit2.log</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>本次交付件 residual 的 8 页逐页明细（新件处数 / 源件处数 / induced 均为 0）：</p>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:44%"></colgroup>
+      <thead><tr><th class="num">页</th><th class="num">新件</th><th class="num">源件</th><th class="num">induced</th><th>页内明细（词位置与内容，取自 [L7] audit_new.log）</th></tr></thead>
+      <tbody>
+        <tr><td class="num">455</td><td class="num">2</td><td class="num">4</td><td class="num">0</td><td class="src">[(103.2, 808.9, 'softwareComponent.ports.ad'), (103.2, 819.1, ';')]</td></tr>
+        <tr><td class="num">565</td><td class="num">2</td><td class="num">6</td><td class="num">0</td><td class="src">[(492.0, 162.6, '单击该链接以配置'), (489.1, 177.9, '项目特定的首选项')]</td></tr>
+        <tr><td class="num">776</td><td class="num">2</td><td class="num">2</td><td class="num">0</td><td class="src">[(17.9, 279.3, 'pPortPrototype.setProvided'), (423.3, 279.3, 'SenderReceiverInterface.cl')]</td></tr>
+        <tr><td class="num">597</td><td class="num">1</td><td class="num">6</td><td class="num">0</td><td class="src">[(432.2, 199.4, '--version|-v=^&lt;autosar-')]</td></tr>
+        <tr><td class="num">632</td><td class="num">1</td><td class="num">3</td><td class="num">0</td><td class="src">[(32.0, 722.9, 'Conﬁg.ext')]</td></tr>
+        <tr><td class="num">708</td><td class="num">1</td><td class="num">3</td><td class="num">0</td><td class="src">[(499.5, 571.1, '单击此处返回')]</td></tr>
+        <tr><td class="num">764</td><td class="num">1</td><td class="num">2</td><td class="num">0</td><td class="src">[(277.2, 69.6, '可选命令，用于将结果记录到指定的文件中。（支持相对路')]</td></tr>
+        <tr><td class="num">775</td><td class="num">1</td><td class="num">6</td><td class="num">0</td><td class="src">[(28.3, 428.6, '任何需要执行的模型更新都应包含在一个模型更新自定义类')]</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">逐页 new ≤ source 已由 <code>audit2.log</code> 逐页给出（源件其余越框页 p14 / 584 / 589 / 595 / 635 / 654 / 655 / 712 / 714 / 719 / 761 / 763 / 773 在新件上均为 0）。</p>
+
+  <h3><span class="num">4.4</span>其它同批实测</h3>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:30%"><col style="width:34%"><col style="width:36%"></colgroup>
+      <thead><tr><th>项目</th><th class="num">实测</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>单元构建总行数 / 覆盖页</td><td class="num">7662 rows / 802 pages（1..806）</td><td class="src">[L10] gate.log；[L11] full_final2.log</td></tr>
+        <tr><td>未翻译单元（gaps）与未翻译 CSV</td><td class="num">0</td><td class="src">[L10] gate.log；[L11]（full_final2_untr.csv 0 units）</td></tr>
+        <tr><td>裁切（字符未达页面文本层）</td><td class="num">0</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td>回读证明（readback proof）</td><td class="num">3167 行带「全文已在页面文本层」验证（针对 spare&lt;0.5pt 或 overflow_kept 的风险行）</td><td class="src">[L10] gate.log</td></tr>
+        <tr><td>图片 / 位图（与上一版逐页）</td><td class="num">0 页差异</td><td class="src">[L16] imgs2.log</td></tr>
+        <tr><td>矢量绘制（与上一版、与源件逐页）</td><td class="num">0 页差异；全册 6055 = 6055</td><td class="src">[L16] imgs2.log</td></tr>
+        <tr><td>图片 / 位图（与源件逐页）</td><td class="num">6 页差异：98、302、306、327、517、715（与上一版一致，非本轮引入）</td><td class="src">[L16] imgs2.log</td></tr>
+        <tr><td>页眉 / 页脚</td><td class="num">原样（越框的页眉页脚带为本脚本的已知误报指标，见 §5）</td><td class="src">[L8]；[L17]</td></tr>
+        <tr><td>源件 SHA256 与 mtime</td><td class="num">未变</td><td class="src">本机重算</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="s5">
+  <h2><span class="num">五</span>验收闸口</h2>
+  <p>每个闸口给出判据与阈值、实测值、判定与来源。<span class="pill ok">通过</span> = 达到或优于阈值；<span class="pill warn">说明</span> = 已达成可达口径，另附口径说明。</p>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:20%"><col style="width:26%"><col style="width:22%"><col style="width:10%"><col style="width:22%"></colgroup>
+      <thead><tr><th>闸口</th><th>判据与阈值</th><th class="num">实测</th><th>判定</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>叠字总处数</td><td>用户脚本命中的「页数 / 处数」≤ 源件基线（1 页 / 4 处）</td><td class="num">1 页 / 4 处</td><td><span class="pill ok">通过</span></td><td class="src">[L1] / [L2] / [L3]</td></tr>
+        <tr><td>DUP 族（零容忍）</td><td>bbox 与 text 双同的重复单元对 = 0；驱动叠字的两侧文本逐字相同 = 0</td><td class="num">0 对；0 处</td><td><span class="pill ok">通过</span></td><td class="src">[L9] audit_m3.log</td></tr>
+        <tr><td>NEST 族且同顶边（零容忍）</td><td>两侧单元框互相嵌套且 y0 相等 = 0 页</td><td class="num">0 页</td><td><span class="pill ok">通过</span></td><td class="src">[L9] audit_m3.log</td></tr>
+        <tr><td>缺译</td><td>gaps = 0；未翻译 CSV 0 行</td><td class="num">0</td><td><span class="pill ok">通过</span></td><td class="src">[L10] gate.log；[L11]</td></tr>
+        <tr><td>裁切</td><td>clipped（字符未达页面文本层）= 0</td><td class="num">0</td><td><span class="pill ok">通过</span></td><td class="src">[L10] gate.log</td></tr>
+        <tr><td>页数</td><td>= 806，与源件一致</td><td class="num">806</td><td><span class="pill ok">通过</span></td><td class="src">本机重算；[L10]</td></tr>
+        <tr><td>表格一格一条文字、不跨列</td><td>表格单元（cell / intable）一律不参与合并，合并绝不跨列边</td><td class="num">550 个表格单元未参与合并；78 对因列边界被否决；合并组内中文按阅读序拼接、片段零丢失</td><td><span class="pill ok">通过</span></td><td class="src">[L11]；[L12]；[L15]；[L24]</td></tr>
+        <tr><td>图片零改动</td><td>与上一版逐页位图 / 矢量绘制差异 = 0</td><td class="num">0 页差异（绘制 6055 = 6055）</td><td><span class="pill ok">通过</span></td><td class="src">[L16] imgs2.log</td></tr>
+        <tr><td>术语表口径</td><td>沿用 AUTOSAR 标准对照表，未因本轮整改改动</td><td class="num">基础表 981 条 + 增量 934 条 = V11.2 表 1916 条</td><td><span class="pill ok">通过</span></td><td class="src"><code>AUTOSAR_术语对照表_glossary{,_V11.2,_V11.2_增量}.csv</code>（本机计行）</td></tr>
+        <tr><td>源件不动</td><td>源件 SHA256 与 mtime 未变</td><td class="num">SHA256 92EE26FF…54C3；mtime 2021-06-17 08:11:46</td><td><span class="pill ok">通过</span></td><td class="src">本机重算</td></tr>
+        <tr><td>越框口径</td><td>可达口径：induced = 0 且逐页 new ≤ source</td><td class="num">induced = 0；11 处 / 8 页全部 faithful</td><td><span class="pill warn">说明</span></td><td class="src">[L7] audit_new.log / audit2.log</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="box warn">
+    <h4>越框一栏的口径说明（必须写清）</h4>
+    <p>「除第 455 页外为 0」这个说法与源件自身布局<b>冲突</b>——源件本就有 <b>62 处 / 21 页</b>越框词（内容框按 <code>[57,30,538,812]</code> 界定）。因此可达、且本轮已达成的口径是：<b>induced = 0（本轮未新增任何越框）且逐页 new ≤ source</b>；本次交付件 residual 的 11 处 / 8 页全部是 faithful（所在行在源件里同样越框）。</p>
+  </div>
+  <div class="box">
+    <h4><code>audit_layout.py</code> 的另两个指标是已知误报，不作为验收项</h4>
+    <p>该脚本共打印 4 个指标。除「越框文字（out-of-box words）」与「无中文页（pages with no CJK）」外，另两项为已知误报：</p>
+    <ul>
+      <li><code>intruding header/foot</code>：4460 处 / 804 页 —— 数的是页眉页脚带（<code>(34,52)</code> / <code>(790,812)</code>）里本该存在的页眉页脚文字，属正常排版。</li>
+      <li><code>pages with &gt;=9 latin run</code>：804 页 —— 数的是保留英文（代码、术语、命令行）的行，属有意保留，不是漏译。</li>
+    </ul>
+    <p class="note">判定上述两项为误报的依据：其覆盖页数接近全册（804/806），与「个别页缺陷」的量级不符；且这两项在源件与成品上同样大面积出现。</p>
+  </div>
+</section>
+
+<section id="s6">
+  <h2><span class="num">六</span>残余缺口与如实声明</h2>
+  <p>以下 8 条逐条列出，不做淡化。</p>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:4%"><col style="width:60%"><col style="width:36%"></colgroup>
+      <thead><tr><th class="num">#</th><th>残余项与实测</th><th>来源 / 说明</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="num">1</td>
+          <td><b>残余 4 处叠字</b>＝源件第 455 页页脚自身排版（正文行 <code>softwareComponent.ports.add(createRPortPrototype("RPort_0"))-&gt;</code> 压页脚 <code>V11.2 / Help / Reference / Manual</code>）。<b>未修改、未新增</b>；4 个交叠量（25.38 / 19.78 / 44.19 / 31.64，ov_y 均 7.52）与源件逐项相同。</td>
+          <td class="src">[L3] ov_user_new.log、ov_final2.log；[L1] ov_src.log</td>
+        </tr>
+        <tr>
+          <td class="num">2</td>
+          <td><b>越框 11 处 / 8 页</b>：p455(2)、p565(2)、p776(2)、p597(1)、p632(1)、p708(1)、p764(1)、p775(1)。全部 <b>faithful</b>，<b>induced = 0</b>。</td>
+          <td class="src">[L7] audit_new.log / audit2.log</td>
+        </tr>
+        <tr>
+          <td class="num">3</td>
+          <td><b>26 对残余 NEST</b> 全部位于<b>同一个表格单元格内</b>（页 768 / 769 / 770），不跨列、无可见互压（如 p0768-u07 内嵌 p0768-u08/u09/u10/u11/u12，二者同顶边 y=180.6）。去重后 DUP 对为 0。</td>
+          <td class="src">[L9] audit_m3.log（<code>NEST pairs 26 on 3 pages [768, 769, 770] / of which both units in the same table cell: 26</code>）</td>
+        </tr>
+        <tr>
+          <td class="num">4</td>
+          <td><b>无中文页 5 页</b>：349 / 380 / 516 / 747 是纯图页（正文区只有位图，抽取器无文字单元）；<b>457 是代码清单页</b>（全页仅 3 条单元：<code>updateComponent.ext</code>、<code>UpdateComponent.java</code>、<code>* @param component</code>），属<b>合法保留英文，非漏译</b>。</td>
+          <td class="src">[L7] audit_new.log（<code>pages with no CJK: 5 [349, 380, 457, 516, 747]</code>）；[L23] p457.log</td>
+        </tr>
+        <tr>
+          <td class="num">5</td>
+          <td><b>排版粗糙但非叠字、未丢字</b>：孤立项目符号单独成行（如 p438 的 <code>2.</code>、p485 的 <code>•</code>）——与上一版逐页数量完全相同（p14=1、p438=17、p485=19、p53=3、p173=7、p439=11），<b>非本轮引入</b>；p14 提示框 <code>信息：</code> 折成两行；p443 行内词距偏大。均记录、<b>未修</b>。</td>
+          <td class="src">[L17] cosmetic.log（<code>accepted == rebuilt</code>）；[L25]</td>
+        </tr>
+        <tr>
+          <td class="num">6</td>
+          <td><b>表格全集口径</b>（不要笼统说「71 个表格页」）：行基判据（召回优先）给出 <b>71 页候选</b>；其中 <b>42 页</b>有显式单元格标记（<code>cell</code> / <code>intable</code>），<code>find_tables()</code> 在候选中命中 <b>24 页</b>；余 <b>29 页</b>无显式结构证据，逐页目视分两类——真表格但抽取器未标记（如第 14 页缩写表，每格恰一条单元、靠列边区分）与<b>非表格误报</b>（如第 13 页正文、第 53 页 FAQ、第 94/173 页截图页）。<b>任何合并都不跨列边</b>。</td>
+          <td class="src">[L14] tblcls.log；[L15] bound_pages.log；[L25] §7.5</td>
+        </tr>
+        <tr>
+          <td class="num">7</td>
+          <td><b>未做项</b>：① 全量 difflib 比对——用户禁止；② 重跑 <code>patch_*.py</code>——用户禁止；③ 源页文本无法证明顺序的 <b>60 组</b>合并组未逐组人工裁定（正确性改由「几何阅读序 + 源文原文判定」保证：顺序不符未豁免 = 0）。</td>
+          <td class="src">[L20] merge_order_true.log；[L19] ordchk4_new.log</td>
+        </tr>
+        <tr>
+          <td class="num">8</td>
+          <td><b>一项待澄清的口径差异</b>：用户提到新件正文约 <b>910,797</b> 字符；本机对<b>源件</b>抽取实测为 <b>721,058</b> 字符（全册扫描），抽取器<b>正文单元</b>为 <b>557,864</b> 字符。三者统计口径不同，需与用户核对后统一，<b>本报告不下结论</b>。</td>
+          <td class="src">910,797 见上一版报告（用户口径）；721,058 见 [L26] bands_v112.log 末行 <code>total chars: 721058</code>；557,864 见 [L27] extract.log（<code>units=7887 … load=557864 chars</code>）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="s7">
+  <h2><span class="num">七</span>复核入口（可复现命令）</h2>
+  <p>以下命令均为本机 PowerShell 可直接执行的形式（<code>$W</code> = <code>C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1</code>）。分页统计均跑满 806 页，无抽样。</p>
+
+  <h3><span class="num">7.1</span>叠字复测（用户判据，词口径）</h3>
+  <pre>python C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1\work\overlap_scan.py "C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1\ISOLAR-A_Help_ReferenceManual_V11.2_中文版.pdf" 任意标签</pre>
+  <p class="note">预期：<code>pages_hit = 1</code>、<code>total_pairs = 4</code>，命中页仅第 455 页。把路径换成源件或 <code>_work\v112\out\full_final.pdf</code>，可分别复现「1 页 / 4 处」与「48 页 / 179 处」。</p>
+
+  <h3><span class="num">7.2</span>独立检测器（另一套图元：span / word / linexov / rawchar）</h3>
+  <pre>python C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1\work\ovscan_indep.py &lt;pdf&gt; &lt;out.csv&gt;
+    <span class="c"># 可选：--method span|word|linexov|rawchar  --minov-x-abs 8  --dump &lt;detail.json&gt;</span></pre>
+  <p class="note">用 <code>--method word</code> 与用户脚本对账（应得相同的 1/4 与 48/179）；用默认 <code>span</code> 看几何口径；<code>--minov-x-abs 8</code> 用于剔除「同一行相邻 run 边界重叠 ≤4pt」的度量伪影族。</p>
+
+  <h3><span class="num">7.3</span>布局自审（只看「越框文字」与「无中文页」两项）</h3>
+  <pre>python C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1\_work\audit_layout.py &lt;pdf&gt; &lt;label&gt;</pre>
+  <p class="note">内容框 <code>BOX = (57.0, 30.0, 538.0, 812.0)</code>。该脚本另两个指标 <code>intruding header/foot</code> 与 <code>pages with &gt;=9 latin run</code> 是<b>已知误报</b>（详见 §5），请勿据此判定。</p>
+  <p>对三份文件各跑一次，即可复现越框的三档对照（同一脚本、同一口径）：</p>
+  <pre>python ...\_work\audit_layout.py "&lt;源件&gt;"                         SRC      <span class="c"># 62 on 21 pages</span>
+python ...\_work\audit_layout.py "&lt;上一版备份件&gt;"               BEFORE_V1 <span class="c"># 26 on 16 pages</span>
+python ...\_work\audit_layout.py "&lt;本次交付件&gt;"                 FINAL    <span class="c"># 11 on 8 pages</span></pre>
+  <p class="note">日志：<code>_work\v112\out\audit_before_v1.log</code>（上一版）、<code>audit_final.log</code>（本次交付件）；源件结果见 §5。「11 处全部 faithful、induced=0」是把 <code>audit_final.log</code> 的 11 条逐条回查源件同框判定得到的（见 <code>_work\_faithful_check2.txt</code>）。</p>
+
+  <h3><span class="num">7.4</span>合并顺序校验</h3>
+  <pre>python C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1\_work\_ordchk2.py</pre>
+  <p class="note">预期：<code>多成员合并组总数 : 120</code>、<code>顺序不符合阅读序 : 3</code>（余下 3 个为 386 / 635 / 656 的 2 成员单行组，经源文预言机判定为有意翻转）。若同时看豁免口径，可跑 <code>_work\ordchk4.py</code> 对应的 <code>_work\v112\out\ordchk4_new.log</code>（未豁免不符合阅读序 = 0）。</p>
+
+  <h3><span class="num">7.5</span>渲染逐页核对图</h3>
+  <pre><span class="c"># 以下目录均已落盘，可直接打开逐页目视核对</span>
+C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1\_work\v112\out\png15\        <span class="c"># 用户点名 15 页</span>
+C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1\_work\v112\out\png_fix2\     <span class="c"># 第 167 / 173 页（顺序修复）</span>
+C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1\_work\v112\out\png_tbl_new\  <span class="c"># 表格页</span>
+<span class="c"># 另有 png167 / png_before / png_cmp_old / png_fix / png_tbl_old / png_src173 / pngv3 可用</span></pre>
+</section>
+
+<section id="s8">
+  <h2><span class="num">八</span>来源代号与本次核对清单</h2>
+
+  <h3><span class="num">8.1</span>来源代号</h3>
+  <p>正文中的 <code>[L*]</code> 均指下列文件（路径相对 <code>$W</code> = <code>C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1</code>）。</p>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:9%"><col style="width:91%"></colgroup>
+      <thead><tr><th>代号</th><th>文件</th></tr></thead>
+      <tbody>
+        <tr><td class="src">[L1]</td><td><code>work\ov_src.log</code> —— 源件跑用户判据的结果</td></tr>
+        <tr><td class="src">[L2]</td><td><code>work\ov_out_before.log</code>、<code>work\overlap_report\_user_scan_out.json</code> —— 上一版跑用户判据的结果</td></tr>
+        <tr><td class="src">[L3]</td><td><code>_work\v112\out\ov_user_new.log</code>（label=REBUILT）、<code>_work\v112\out\ov_final2.log</code>（label=FINAL_MYCHECK2）—— 本次交付件结果</td></tr>
+        <tr><td class="src">[L4]</td><td><code>work\overlap_report\独立复核报告.md</code> —— 第三方独立复核报告（2026-09-29）</td></tr>
+        <tr><td class="src">[L5]</td><td><code>work\overlap_report\</code> 下的 <code>_user_scan_src.json</code> / <code>_user_scan_out.json</code> / <code>indep_*.csv</code> / <code>before_pairs_zh*.csv</code> / <code>_indep_*_dump.json</code>（[L4] 的明细产物）</td></tr>
+        <tr><td class="src">[L6]</td><td><code>_work\v112\out\cmp15.log</code> —— 点名 15 页逐页对照</td></tr>
+        <tr><td class="src">[L7]</td><td><code>_work\v112\out\audit_new.log</code>、<code>_work\v112\out\audit2.log</code> —— 越框与无中文页审计</td></tr>
+        <tr><td class="src">[L8]</td><td><code>_work\audit_layout.py</code>（内容框 <code>(57.0, 30.0, 538.0, 812.0)</code>）+ 本机对源件/上一版/交付件的三次运行输出</td></tr>
+        <tr><td class="src">[L9]</td><td><code>_work\v112\out\audit_m3.log</code> —— 对 <code>units_m</code> 的 NEST / DUP 复测</td></tr>
+        <tr><td class="src">[L10]</td><td><code>_work\v112\out\gate.log</code> —— 交付闸口统计（行数 / gaps / clipped / overflow_kept / 回读证明）</td></tr>
+        <tr><td class="src">[L11]</td><td><code>_work\v112\out\full_final2.log</code>、<code>full_final2.csv</code> —— 交付件构建日志</td></tr>
+        <tr><td class="src">[L12]</td><td><code>_work\merge_units.log</code> —— 合并层统计</td></tr>
+        <tr><td class="src">[L13]</td><td><code>_work\v112\out\census2.log</code> —— 合并组成员数普查</td></tr>
+        <tr><td class="src">[L14]</td><td><code>_work\v112\out\tblcls.log</code> —— 表格页分类</td></tr>
+        <tr><td class="src">[L15]</td><td><code>_work\v112\out\bound_pages.log</code> —— 列边界否决页分布</td></tr>
+        <tr><td class="src">[L16]</td><td><code>_work\v112\out\imgs2.log</code> —— 图片 / 位图 / 矢量绘制逐页对照</td></tr>
+        <tr><td class="src">[L17]</td><td><code>_work\v112\out\cosmetic.log</code> —— 孤立项目符号等排版粗糙度对照</td></tr>
+        <tr><td class="src">[L18]</td><td><code>_work\v112\out\diff15b.log</code>（另 <code>diff15.log</code>）—— 文本变化页对照</td></tr>
+        <tr><td class="src">[L19]</td><td><code>_work\v112\out\ordchk2.log</code> / <code>ordchk2b.log</code> / <code>ordchk2_new.log</code> / <code>ordchk2c.log</code> / <code>ordchk4_new.log</code> —— 合并顺序校验</td></tr>
+        <tr><td class="src">[L20]</td><td><code>_work\v112\out\merge_order_true.log</code> —— 源文预言机顺序判决</td></tr>
+        <tr><td class="src">[L21]</td><td><code>_work\v112\out\fixorder.log</code> —— 顺序修复的「现顺序 / 改后」拼接原文</td></tr>
+        <tr><td class="src">[L22]</td><td><code>_work\v112\out\showzh.log</code> —— 修复组定稿中文</td></tr>
+        <tr><td class="src">[L23]</td><td><code>_work\v112\out\p457.log</code> —— 第 455 / 457 / 459 页单元明细</td></tr>
+        <tr><td class="src">[L24]</td><td><code>_work\v112\out\cmp_tables3.log</code> —— 表格页逐行数对照</td></tr>
+        <tr><td class="src">[L25]</td><td><code>_work\v112\out\REPORT-叠字整改-V11.2-final.md</code> —— 本轮整改内部报告</td></tr>
+        <tr><td class="src">[L26]</td><td><code>_work\out\bands_v112.log</code> —— 全册字符统计（末行 <code>total chars: 721058</code>）</td></tr>
+        <tr><td class="src">[L27]</td><td><code>_work\extract.log</code> —— 抽取器统计（<code>units=7887 … load=557864 chars</code>）</td></tr>
+        <tr><td class="src">[L28]</td><td><code>_work\v112\out\merge_report.csv</code> —— 合并 / 去重 / 边界逐行报告（2676 行）</td></tr>
+        <tr><td class="src">[L29]</td><td><code>work\_rect_compare.py</code> 输出（<code>work\rect_compare.txt</code>）—— 矢量绘制 / 白色填充矩形对照</td></tr>
+        <tr><td class="src">[L30]</td><td><code>work\dump_analysis.txt</code> —— 叠字几何量分布（ov_x 中位 / 最大）</td></tr>
+        <tr><td class="src">[L31]</td><td><code>_work\v112\out\audit_before_v1.log</code> —— <code>audit_layout.py</code> 对<b>上一版</b>（备份件 <code>_backup_叠字待修版_20260929\</code>）的运行结果：<code>out-of-box words: 26 on 16 pages</code></td></tr>
+        <tr><td class="src">[L32]</td><td><code>_work\v112\out\audit_final.log</code> —— <code>audit_layout.py</code> 对<b>本次交付件</b>的运行结果：<code>out-of-box words: 11 on 8 pages</code>（11 条明细见该日志）</td></tr>
+        <tr><td class="src">[L33]</td><td><code>_work\_faithful_check2.txt</code> —— 「11 处全部 faithful / induced=0」的逐词几何判定：把 [L32] 的 11 条与源件同框（同一 <code>BOX</code>、同一判据）结果逐条比对，得 11/11 faithful、induced=0</td></tr>
+        <tr><td class="src">[L34]</td><td><code>_work\v112\out\audit_before_v1_recheck.log</code> —— 本机对上一版的独立复跑（<code>label=BEFORE_V1_RECHECK</code>），同为 <code>26 on 16 pages</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">另有两份非日志来源：判据脚本 <code>work\overlap_scan.py</code>；合并层脚本 <code>_work\merge_units.py</code>（<code>LINE_TOL = 6.0</code>、字号下限 <code>max(0.80 × 原字号, B.FONT_FLOOR_PT)</code>、<code>cell/intable 不参与合并</code>）。</p>
+
+  <h3><span class="num">8.2</span>交付文件指纹复算记录</h3>
+  <div class="kv">
+    <dt>路径</dt><dd>C:\Users\DELL\Doubao\chats\2026-09-28\new-chat-1\ISOLAR-A_Help_ReferenceManual_V11.2_中文版.pdf</dd>
+    <dt>字节数</dt><dd>53,958,802</dd>
+    <dt>SHA256</dt><dd>778D27EB063D130FFC98F58679EF1DF520D64A49AE8B6767FE3198389EB5ADCC</dd>
+    <dt>页数</dt><dd>806</dd>
+    <dt>核对结论</dt><dd>与交办稿给出的 53,958,802 B / 778D27EB…ADCC / 806 页逐项一致</dd>
+  </div>
+  <p>同批复算的其它指纹：源件 <code>50,016,305 B</code> / <code>92EE26FFC7795A73F55E5684429574AA87CAE770CB4CB8CBFEBBF61E420754C3</code> / mtime <code>2021-06-17 08:11:46</code>（未变）；上一版 <code>53,981,197 B</code> / <code>4E075029F731EDBB26C1461C4C75BC25C05583C1677B9F124B0A410714B1308F</code>（与备份件、与 <code>_work\v112\out\full_final.pdf</code> 三处一致）。</p>
+
+  <h3><span class="num">8.3</span>本次为核对数字而实际打开的文件清单</h3>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:56%"><col style="width:44%"></colgroup>
+      <thead><tr><th>文件</th><th>用途</th></tr></thead>
+      <tbody>
+        <tr><td class="src">work\overlap_scan.py</td><td>读取判据；并本机对源件 / 上一版 / 交付件各重跑一次</td></tr>
+        <tr><td class="src">work\ov_src.log、work\ov_out_before.log、work\overlap_report\_user_scan_src.json、_user_scan_out.json</td><td>源件与上一版叠字数字</td></tr>
+        <tr><td class="src">_work\v112\out\ov_user_new.log、ov_final2.log</td><td>交付件叠字数字与 4 处几何量</td></tr>
+        <tr><td class="src">work\overlap_report\独立复核报告.md</td><td>成因、NEST/DUP 对数、span 口径、证伪四项</td></tr>
+        <tr><td class="src">_work\audit_layout.py</td><td>内容框常量与 4 个指标名；并本机对三档文件各跑一次</td></tr>
+        <tr><td class="src">_work\v112\out\audit_new.log、audit2.log、audit_m3.log</td><td>越框 / 无中文页 / NEST-DUP 复测</td></tr>
+        <tr><td class="src">_work\v112\out\gate.log、full_final2.log、cmp15.log、diff15.log、diff15b.log、imgs2.log、cosmetic.log、tblcls.log、bound_pages.log、census2.log、report_numbers.log、cmp_tables3.log、p457.log、ordchk2*.log、ordchk4_new.log、merge_order_true.log、fixorder.log、showzh.log、m173.log</td><td>逐项实测数字</td></tr>
+        <tr><td class="src">_work\merge_units.log、_work\merge_units.py、_work\_ordchk2.py、_work\_fixorder.py、_work\_m03.py、_work\_showzh.py</td><td>修复方法与顺序规则</td></tr>
+        <tr><td class="src">_work\v112\out\merge_report.csv</td><td>120 组 / 317 成员 / 28 drop / 78 bound / kind 直方</td></tr>
+        <tr><td class="src">_work\v112\out\audit_before_v1.log、audit_final.log、audit_before_v1_recheck.log、_work\_faithful_check2.txt</td><td>越框三档对照（26/16、11/8、62/21）与 faithful / induced 判定</td></tr>
+        <tr><td class="src">_work\out\bands_v112.log、_work\extract.log</td><td>字符口径（721,058 / 557,864）</td></tr>
+        <tr><td class="src">_work\v112\out\REPORT-叠字整改-V11.2-final.md</td><td>本轮内部整改报告（对照交办稿逐条核对）</td></tr>
+        <tr><td class="src">ISOLAR-A_V11.2_翻译交付与验证说明_旧版_含错误结论.html（及原 _备份）</td><td>确认上一版「未见压字」表述并留档</td></tr>
+        <tr><td class="src">三个 glossary CSV</td><td>术语表条数（981 / 934 / 1916）</td></tr>
+        <tr><td class="src">移交件 PDF、源件 PDF、full_final.pdf、full_final2.pdf、备份 PDF</td><td>字节数 / SHA256 / 页数复算</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3><span class="num">8.4</span>与交办稿不一致、以文件为准的事项（集中列出）</h3>
+  <div class="tw">
+    <table>
+      <colgroup><col style="width:34%"><col style="width:28%"><col style="width:38%"></colgroup>
+      <thead><tr><th>交办稿表述</th><th>文件实测</th><th>处理</th></tr></thead>
+      <tbody>
+        <tr><td>「外扩恒为 0.5 pt（均值 0.481）」</td><td class="num">众数 (0.5,0.5,0.5,0.5)、均值 0.481；另 min 0.00 / max 57.68 pt</td><td>如实写明分布，并注明「并非严格恒定」</td></tr>
+        <tr><td>「合并组 120，其中 merge 51 / merge! 69」</td><td class="num">现版 merge_report.csv：merge 51 / merge! 69（合计 120）；更早日志 report_numbers.log 记为 50 / 70</td><td>以现版 CSV / merge_units.log 的 51 / 69 为准</td></tr>
+        <tr><td>「61 组源页文本无法证明顺序」</td><td class="num">merge_order_true.log：unproven = 60</td><td>按文件写 60</td></tr>
+        <tr><td>「点名 15 页共 128 处命中」（成因节）与「15 页合计 119 处」（对照节）</td><td class="num">128 处＝span/几何口径（[L4] §4.2）；119 处＝用户词口径（[L6]）</td><td>两处均保留并标注口径</td></tr>
+        <tr><td>「无中文页 5 页」</td><td class="num">[L7]：349 / 380 / 457 / 516 / 747</td><td>一致</td></tr>
+        <tr><td>「本次交付件 53,958,802 B / 778D27EB…」</td><td class="num">复算一致（见 §8.2）</td><td>一致</td></tr>
+        <tr><td>「越框文字：上一版 26 处 / 16 页」</td><td class="num">已补测取得出处：<code>26 on 16 pages</code>（与交办稿一致）</td><td>补测日志 [L31]，本机另独立复跑 [L34] 同值；原「未找到出处」措辞已删除，改为实测值并注明来源脚本与日志</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer class="end">
+  <p>本报告为整改后重交说明，覆盖同目录 <code>ISOLAR-A_V11.2_翻译交付与验证说明.html</code>；旧版已另存为 <code>ISOLAR-A_V11.2_翻译交付与验证说明_旧版_含错误结论.html</code>。全部数字标注来源文件；凡在文件中查不到出处的项目，均在正文明确写为「未找到出处」或「待核对」，未做照抄。</p>
+  <p>报告日期 2026-09-30 · 单文件自包含 HTML，UTF-8，无外部依赖。</p>
+</footer>
+</div>
+</body>
+</html>

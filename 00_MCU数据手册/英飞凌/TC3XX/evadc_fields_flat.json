@@ -1,0 +1,2824 @@
+[
+ {
+  "reg": "ID",
+  "field": "MOD_REV",
+  "bits": "7:0",
+  "type": "r",
+  "desc_en": "Module Revision Indicates the revision number of the implementation. This information depends on the design step.",
+  "coding_en": []
+ },
+ {
+  "reg": "ID",
+  "field": "MOD_TYPE",
+  "bits": "15:8",
+  "type": "r",
+  "desc_en": "Module Type This internal marker is fixed to C0H.",
+  "coding_en": []
+ },
+ {
+  "reg": "ID",
+  "field": "MOD_NUMBE",
+  "bits": "31:16",
+  "type": "r",
+  "desc_en": "Module Number",
+  "coding_en": []
+ },
+ {
+  "reg": "CLC",
+  "field": "DISR",
+  "bits": "0",
+  "type": "rw",
+  "desc_en": "Module Disable Request Bit Used for enable/disable control of the module. Also the analog section is disabled by clearing ANONS.",
+  "coding_en": [
+   "0B On request: enable the module clock",
+   "1B Off request: stop the module clock"
+  ]
+ },
+ {
+  "reg": "CLC",
+  "field": "DISS",
+  "bits": "1",
+  "type": "rh",
+  "desc_en": "Module Disable Status Bit",
+  "coding_en": [
+   "0B Module clock is enabled",
+   "1B Off: module is not clocked\nfSPB and fADC are disabled"
+  ]
+ },
+ {
+  "reg": "CLC",
+  "field": "EDIS",
+  "bits": "3",
+  "type": "rw",
+  "desc_en": "Sleep Mode Enable Control Used to control the module’s reaction to sleep mode.",
+  "coding_en": [
+   "0B Sleep mode request is enabled and functional",
+   "1B Module disregards the sleep mode control signal"
+  ]
+ },
+ {
+  "reg": "OCS",
+  "field": "TGS",
+  "bits": "1:0",
+  "type": "rw",
+  "desc_en": "Trigger Set for OTGB0/1",
+  "coding_en": [
+   "00B No Trigger Set output",
+   "01B Trigger Set 1\nTS16_SSIGC, input sample signals of primary/secondary groups",
+   "10B Trigger Set 2\nTS16_SSIGF, input sample signals of fast compare channels",
+   "11B Reserved"
+  ]
+ },
+ {
+  "reg": "OCS",
+  "field": "TGB",
+  "bits": "2",
+  "type": "rw",
+  "desc_en": "OTGB0/1 Bus Select",
+  "coding_en": [
+   "0B Trigger Set is output on OTGB0",
+   "1B Trigger Set is output on OTGB1"
+  ]
+ },
+ {
+  "reg": "OCS",
+  "field": "TG_P",
+  "bits": "3",
+  "type": "w",
+  "desc_en": "TGS, TGB Write Protection TGS and TGB are only written when TG_P is 1, otherwise unchanged. Read as 0.",
+  "coding_en": []
+ },
+ {
+  "reg": "OCS",
+  "field": "SUS",
+  "bits": "27:24",
+  "type": "rw",
+  "desc_en": "OCDS Suspend Control Controls the sensitivity to the suspend signal coming from the OCDS Trigger Switch (OTGS) Not listed combinations are reserved.",
+  "coding_en": [
+   "0H Will not suspend",
+   "1H Hard suspend: Clocks fSPB and fADC are switched off immediately.",
+   "2H Soft suspend mode\nStop conversions after the currently running one is completed and\nits result has been stored. The arbiter does not request a\nsubsequent conversion."
+  ]
+ },
+ {
+  "reg": "OCS",
+  "field": "SUS_P",
+  "bits": "28",
+  "type": "w",
+  "desc_en": "SUS Write Protection SUS is only written when SUS_P is 1, otherwise unchanged. Read as 0.",
+  "coding_en": []
+ },
+ {
+  "reg": "OCS",
+  "field": "SUSSTA",
+  "bits": "29",
+  "type": "rh",
+  "desc_en": "Suspend State",
+  "coding_en": [
+   "0B Module is not (yet) suspended",
+   "1B Module is suspended"
+  ]
+ },
+ {
+  "reg": "ACCEN0",
+  "field": "ENx (x=0-31)",
+  "bits": "x",
+  "type": "rw",
+  "desc_en": "Access Enable for Master TAG ID x This bit enables write access to the module kernel addresses for transactions with the Master TAG ID x RSTSTAT indicates a module kernel reset, cleared via KRSTCLR",
+  "coding_en": [
+   "0B No Write access",
+   "1B Write access will be executed"
+  ]
+ },
+ {
+  "reg": "KRST0",
+  "field": "RST",
+  "bits": "0",
+  "type": "rwh",
+  "desc_en": "Kernel Reset Request a kernel reset. The reset is executed if the reset bits of both kernel reset registers are set. RST is cleared after the kernel reset was executed.",
+  "coding_en": [
+   "0B No action",
+   "1B A kernel reset was requested"
+  ]
+ },
+ {
+  "reg": "KRST0",
+  "field": "RSTSTAT",
+  "bits": "1",
+  "type": "rh",
+  "desc_en": "Kernel Reset Status Indicates an executed kernel reset. RSTSTAT is set after the execution of a kernel reset in the same clock cycle in which the reset bits are cleared. Clear RSTSTAT by setting bit CLR in register KRSTCLR.",
+  "coding_en": [
+   "0B No kernel reset was executed",
+   "1B Kernel reset was executed"
+  ]
+ },
+ {
+  "reg": "KRST1",
+  "field": "RST",
+  "bits": "0",
+  "type": "rwh",
+  "desc_en": "Kernel Reset Request a kernel reset. The reset is executed if the reset bits of both kernel reset registers are set. RST is cleared after the kernel reset was executed.",
+  "coding_en": [
+   "0B No action",
+   "1B A kernel reset was requested"
+  ]
+ },
+ {
+  "reg": "KRSTCLR",
+  "field": "CLR",
+  "bits": "0",
+  "type": "w",
+  "desc_en": "Kernel Reset Status Clear Read always as 0.",
+  "coding_en": [
+   "0B No action",
+   "1B Clear Kernel Reset Status KRST0.RSTSTAT"
+  ]
+ },
+ {
+  "reg": "GLOBCFG",
+  "field": "USC",
+  "bits": "12",
+  "type": "rw",
+  "desc_en": "Unsynchronized Clock Generation Defines the way the analog clock is generated.",
+  "coding_en": [
+   "0B Synchronized mode\nInitial clock pulse is defined by the phase synchronizer",
+   "1B Unsynchronized mode\nThe analog clock is generated independently."
+  ]
+ },
+ {
+  "reg": "GLOBCFG",
+  "field": "SUPLEV",
+  "bits": "14:13",
+  "type": "rw",
+  "desc_en": "Supply Voltage Level Adjusts the analog circuitry to the supply voltage used in the application system. Make sure to keep SUPLEV = 00B or 01B in the case of a 5 V supply.",
+  "coding_en": [
+   "00B Automatic control: voltage range is controlled by the power supply",
+   "01B Upper voltage range: assume a 5 V power supply is connected",
+   "10B Lower voltage range: assume a 3.3 V power supply is connected",
+   "11B Reserved"
+  ]
+ },
+ {
+  "reg": "GLOBCFG",
+  "field": "CPWC",
+  "bits": "15",
+  "type": "w",
+  "desc_en": "Write Control for Control Parameters",
+  "coding_en": [
+   "0B No write access to control parameters",
+   "1B Bitfields SUPLEV, USC can be written"
+  ]
+ },
+ {
+  "reg": "GLOBCFG",
+  "field": "SUCAL",
+  "bits": "31",
+  "type": "w",
+  "desc_en": "Start-Up Calibration Writing 1 to bit SUCAL initiates the start-up calibration phase of all enabled analog converters (except for the fast compare channels). Note: Before and during start-up calibration, all converters must be inactive. After reset this is the case anyway.",
+  "coding_en": [
+   "0B No action",
+   "1B Initiate the start-up calibration phase\n(indication in bit GxARBCFG.CAL)"
+  ]
+ },
+ {
+  "reg": "ACCPROT0",
+  "field": "APCP",
+  "bits": "7:0",
+  "type": "rw",
+  "desc_en": "Access Protection Channel Control, Primary Groups Each bit of this bitfield is associated with the corresponding group. 0: Full access to registers 1: Write access to channel control registers is blocked",
+  "coding_en": []
+ },
+ {
+  "reg": "ACCPROT0",
+  "field": "APCS",
+  "bits": "11:8",
+  "type": "rw",
+  "desc_en": "Access Protection Channel Control, Secondary Groups Each bit of this bitfield is associated with the corresponding group. 0: Full access to registers 1: Write access to channel control registers is blocked",
+  "coding_en": []
+ },
+ {
+  "reg": "ACCPROT0",
+  "field": "APIP",
+  "bits": "23:16",
+  "type": "rw",
+  "desc_en": "Access Protection Initialization, Primary Groups Each bit of this bitfield is associated with the corresponding group. 0: Full access to registers 1: Write access to initialization registers is blocked",
+  "coding_en": []
+ },
+ {
+  "reg": "ACCPROT0",
+  "field": "APIS",
+  "bits": "27:24",
+  "type": "rw",
+  "desc_en": "Access Protection Initialization, Secondary Groups Each bit of this bitfield is associated with the corresponding group. 0: Full access to registers 1: Write access to initialization registers is blocked",
+  "coding_en": []
+ },
+ {
+  "reg": "ACCPROT1",
+  "field": "APSP",
+  "bits": "7:0",
+  "type": "rw",
+  "desc_en": "Access Protection Service Request, Primary Groups Each bit of this bitfield is associated with the corresponding group. 0: Full access to registers 1: Write access to service request registers is blocked",
+  "coding_en": []
+ },
+ {
+  "reg": "ACCPROT1",
+  "field": "APSS",
+  "bits": "11:8",
+  "type": "rw",
+  "desc_en": "Access Protection Service Request, Secondary Groups Each bit of this bitfield is associated with the corresponding group. 0: Full access to registers 1: Write access to service request registers is blocked",
+  "coding_en": []
+ },
+ {
+  "reg": "ACCPROT1",
+  "field": "APRP",
+  "bits": "23:16",
+  "type": "rw",
+  "desc_en": "Access Protection Result Registers, Primary Groups Each bit of this bitfield is associated with the corresponding group. 0: Full access to registers 1: Write access to result registers is blocked",
+  "coding_en": []
+ },
+ {
+  "reg": "ACCPROT1",
+  "field": "APRS",
+  "bits": "27:24",
+  "type": "rw",
+  "desc_en": "Access Protection Result Registers, Secondary Groups Each bit of this bitfield is associated with the corresponding group. 0: Full access to registers 1: Write access to result registers is blocked",
+  "coding_en": []
+ },
+ {
+  "reg": "ACCPROT2",
+  "field": "APF",
+  "bits": "7:0",
+  "type": "rw",
+  "desc_en": "Access Protection Fast Compare Channels Each bit of this bitfield is associated with the corresponding channel. 0: Full access to registers 1: Write access to fast compare channel registers is blocked",
+  "coding_en": []
+ },
+ {
+  "reg": "ACCPROT2",
+  "field": "APGC",
+  "bits": "16",
+  "type": "rw",
+  "desc_en": "Access Protection Global Configuration",
+  "coding_en": [
+   "0B Full access to register",
+   "1B Write access to global configuration register is blocked"
+  ]
+ },
+ {
+  "reg": "ACCPROT2",
+  "field": "APEM",
+  "bits": "17",
+  "type": "rw",
+  "desc_en": "Access Protection External Multiplexer",
+  "coding_en": [
+   "0B Full access to registers",
+   "1B Write access to external multiplexer registers is blocked"
+  ]
+ },
+ {
+  "reg": "ACCPROT2",
+  "field": "APTF",
+  "bits": "18",
+  "type": "rw",
+  "desc_en": "Access Protection Test Function",
+  "coding_en": [
+   "0B Full access to register",
+   "1B Write access to test function register is blocked"
+  ]
+ },
+ {
+  "reg": "GxANCFG",
+  "field": "IPE",
+  "bits": "0",
+  "type": "rw",
+  "desc_en": "Idle Precharge Enable",
+  "coding_en": [
+   "0B No precharge, the sampling capacitor keeps the current charge",
+   "1B The sampling capacitor is precharged to approx. half the reference\nwhen idle"
+  ]
+ },
+ {
+  "reg": "GxANCFG",
+  "field": "BE",
+  "bits": "1",
+  "type": "rw",
+  "desc_en": "Input Buffer Enable",
+  "coding_en": [
+   "0B Input buffer off, input buffering is not possible\nMake sure AIPS/AIPE = 00B.",
+   "1B Input buffer enabled, select buffering time via bitfields AIPS/AIPE in\nregister GxICLASS0 etc."
+  ]
+ },
+ {
+  "reg": "GxANCFG",
+  "field": "RPE",
+  "bits": "2",
+  "type": "rw",
+  "desc_en": "Reference Precharge Enable Note: Enabled after reset.",
+  "coding_en": [
+   "0B No reference precharge\nOnly use VAREF/VAGND for the conversion.",
+   "1B Precharge enabled\nUse VDDM/VSSM for precharging and VAREF/VAGND for the final\nadjustment during a conversion."
+  ]
+ },
+ {
+  "reg": "GxANCFG",
+  "field": "RPC",
+  "bits": "3",
+  "type": "rw",
+  "desc_en": "Reference Precharge Control",
+  "coding_en": [
+   "0B Precharge the reference input for 1 clock phase",
+   "1B Precharge the reference input for 1 clock period (2 phases)"
+  ]
+ },
+ {
+  "reg": "GxANCFG",
+  "field": "CALSTC",
+  "bits": "5:4",
+  "type": "rw",
+  "desc_en": "Calibration Sample Time Control",
+  "coding_en": [
+   "00B 2 × tADCI",
+   "01B 4 × tADCI",
+   "10B 6 × tADCI",
+   "11B 8 × tADCI"
+  ]
+ },
+ {
+  "reg": "GxANCFG",
+  "field": "DPCAL",
+  "bits": "6",
+  "type": "rw",
+  "desc_en": "Disable Post-Calibration",
+  "coding_en": [
+   "0B Automatic post-calibration after each conversion of group x",
+   "1B No post-calibration"
+  ]
+ },
+ {
+  "reg": "GxANCFG",
+  "field": "ACSD",
+  "bits": "18:16",
+  "type": "rw",
+  "desc_en": "Analog Clock Synchronization Delay Defines the delay of the analog clock in clocks after the sync signal. Note: Do not exceed the current DIVA setting for the clock delay. Valid only if the phase synchronizer is selected (USC = 0B) 000B 0, no delay 001B 1 clock cycle delay 010B 2 clock cycles delay 111B 7 clock cycles delay",
+  "coding_en": [
+   "…"
+  ]
+ },
+ {
+  "reg": "GxANCFG",
+  "field": "SSE",
+  "bits": "19",
+  "type": "rw",
+  "desc_en": "Sample Synchronization Enable Note: See section “Synchronous Sampling” on Page 113.",
+  "coding_en": [
+   "0B No synchronization",
+   "1B Sample timing is synchronized\nRecommended for operation of several ADC groups."
+  ]
+ },
+ {
+  "reg": "GxANCFG",
+  "field": "DIVA",
+  "bits": "24:20",
+  "type": "rw",
+  "desc_en": "Divider Factor for the Analog Internal Clock Defines the frequency of the analog converter clock fADCI (base clock for conversion steps), derived from the peripheral clock: fADCI = fADC / CP.",
+  "coding_en": [
+   "00H CP = 2 (max. frequency)",
+   "01H CP = 2",
+   "02H CP = 3",
+   "…",
+   "1FH CP = 32"
+  ]
+ },
+ {
+  "reg": "GxANCFG",
+  "field": "DCMSB",
+  "bits": "25",
+  "type": "rw",
+  "desc_en": "Double Clock for the MSB Conversion Selects an additional clock cycle for the conversion step of the MSB.",
+  "coding_en": [
+   "0B 1 clock cycle for the MSB (standard)",
+   "1B 2 clock cycles for the MSB (test only)1)"
+  ]
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "SRCRESREG",
+  "bits": "3:0",
+  "type": "rw",
+  "desc_en": "Source-specific Result Register",
+  "coding_en": [
+   "0H Use GxCHCTRy.RESREG/RESTGT to select a result register",
+   "1H Store result in group result register GxRES1",
+   "…",
+   "FH Store result in group result register GxRES15"
+  ]
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "TRSEL",
+  "bits": "7:6",
+  "type": "rw",
+  "desc_en": "Trigger Source Selection Note: Daisy chaining via source events from the corresponding adjacent request source Qi. Use XTMODE = 10B.",
+  "coding_en": [
+   "00B External trigger, as selected by XTSEL",
+   "01B Source event of next lower group, for G0: highest available group",
+   "10B Source event of lowest group within cluster (primary or\nsecondary), for lowest group: highest group within cluster",
+   "11B Source event of next higher group, for highest available group: G0"
+  ]
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "XTSEL",
+  "bits": "11:8",
+  "type": "rw",
+  "desc_en": "External Trigger Input Selection The connected trigger input signals are listed in the product-specific appendix. Note: XTSEL = 1111B uses the selected gate input as trigger source (ENGT must be 0XB).",
+  "coding_en": []
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "XTLVL",
+  "bits": "12",
+  "type": "rh",
+  "desc_en": "External Trigger Level Current level of the selected trigger input",
+  "coding_en": []
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "XTMODE",
+  "bits": "14:13",
+  "type": "rw",
+  "desc_en": "Trigger Operating Mode",
+  "coding_en": [
+   "00B No external trigger",
+   "01B Trigger event upon a falling edge",
+   "10B Trigger event upon a rising edge",
+   "11B Trigger event upon any edge"
+  ]
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "XTWC",
+  "bits": "15",
+  "type": "w",
+  "desc_en": "Write Control for Trigger Configuration",
+  "coding_en": [
+   "0B No write access to trigger configuration",
+   "1B Bitfields XTMODE, XTSEL, TRSEL can be written"
+  ]
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "GTSEL",
+  "bits": "19:16",
+  "type": "rw",
+  "desc_en": "Gate Input Selection The connected gate input signals are listed in the product-specific appendix. Note: GTSEL = 1111B uses the selected internal trigger source for queue 2.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "GTLVL",
+  "bits": "20",
+  "type": "rh",
+  "desc_en": "Gate Input Level Current level of the selected gate input",
+  "coding_en": []
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "GTWC",
+  "bits": "23",
+  "type": "w",
+  "desc_en": "Write Control for Gate Configuration",
+  "coding_en": [
+   "0B No write access to gate configuration",
+   "1B Bitfield GTSEL can be written"
+  ]
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "TMEN",
+  "bits": "28",
+  "type": "rw",
+  "desc_en": "Timer Mode Enable",
+  "coding_en": [
+   "0B No timer mode: standard gating mechanism can be used",
+   "1B Timer mode for equidistant sampling enabled: standard gating\nmechanism must be disabled"
+  ]
+ },
+ {
+  "reg": "GxQCTRLi",
+  "field": "TMWC",
+  "bits": "31",
+  "type": "w",
+  "desc_en": "Write Control for Timer Mode",
+  "coding_en": [
+   "0B No write access to timer mode",
+   "1B Bitfield TMEN can be written"
+  ]
+ },
+ {
+  "reg": "GxQMRi",
+  "field": "ENGT",
+  "bits": "1:0",
+  "type": "rw",
+  "desc_en": "Enable Gate Selects the gating functionality for the request source. Note: REQGTx is the selected gating signal.",
+  "coding_en": [
+   "00B No conversion requests are issued",
+   "01B Conversion requests are issued if a valid conversion request is\npending in the queue 0 register or in the backup register",
+   "10B Conversion requests are issued if a valid conversion request is\npending in the queue 0 register or in the backup register and\nREQGTx = 1",
+   "11B Conversion requests are issued if a valid conversion request is\npending in the queue 0 register or in the backup register and\nREQGTx = 0"
+  ]
+ },
+ {
+  "reg": "GxQMRi",
+  "field": "ENTR",
+  "bits": "2",
+  "type": "rw",
+  "desc_en": "Enable External Trigger",
+  "coding_en": [
+   "0B External trigger disabled",
+   "1B The selected edge at the selected trigger input signal REQTR\ngenerates the trigger event"
+  ]
+ },
+ {
+  "reg": "GxQMRi",
+  "field": "CLRV",
+  "bits": "8",
+  "type": "w",
+  "desc_en": "Clear Valid Bit",
+  "coding_en": [
+   "0B No action",
+   "1B The next pending valid queue entry in the sequence and the event\nflag EV are cleared.\nIf there is a valid entry in the queue backup register (QBUR.V = 1),\nthis entry is cleared, otherwise the entry in queue register 0 is\ncleared."
+  ]
+ },
+ {
+  "reg": "GxQMRi",
+  "field": "TREV",
+  "bits": "9",
+  "type": "w",
+  "desc_en": "Trigger Event Generates a software trigger for the request source.1)",
+  "coding_en": [
+   "0B No action",
+   "1B Generate a trigger event by software"
+  ]
+ },
+ {
+  "reg": "GxQMRi",
+  "field": "FLUSH",
+  "bits": "10",
+  "type": "w",
+  "desc_en": "Flush Queue",
+  "coding_en": [
+   "0B No action",
+   "1B Clear all queue entries (incl. backup stage) and the event flag EV.\nThe queue contains no more valid entry."
+  ]
+ },
+ {
+  "reg": "GxQMRi",
+  "field": "CEV",
+  "bits": "11",
+  "type": "w",
+  "desc_en": "Clear Event Flag",
+  "coding_en": [
+   "0B No action",
+   "1B Clear bit EV"
+  ]
+ },
+ {
+  "reg": "GxQMRi",
+  "field": "RPTDIS",
+  "bits": "16",
+  "type": "rw",
+  "desc_en": "Repeat Disable",
+  "coding_en": [
+   "0B A cancelled conversion is repeated",
+   "1B A cancelled conversion is discarded"
+  ]
+ },
+ {
+  "reg": "GxQSRi",
+  "field": "FILL",
+  "bits": "3:0",
+  "type": "rh",
+  "desc_en": "Filling Level for Queue Indicates the number of valid queue entries. It is incremented each time a new entry is written to QINRx or by an enabled refill mechanism. It is decremented each time a requested conversion has been started. A new entry is ignored if the filling level has reached its maximum value. Maximum fill level for primary groups: 8 entries Maximum fill level for secondary groups: 16 entries",
+  "coding_en": [
+   "0H There is 1 ( if EMPTY = 0) or no (if EMPTY = 1) valid entry in the queue",
+   "1H There are 2 valid entries in the queue",
+   "…",
+   "7H There are 8 valid entries in the queue",
+   "8H There are 9 valid entries in the queue",
+   "…",
+   "FH There are 16 valid entries in the queue"
+  ]
+ },
+ {
+  "reg": "GxQSRi",
+  "field": "EMPTY",
+  "bits": "5",
+  "type": "rh",
+  "desc_en": "Queue Empty",
+  "coding_en": [
+   "0B There are valid entries in the queue (see FILL)",
+   "1B No valid entries (queue is empty)"
+  ]
+ },
+ {
+  "reg": "GxQSRi",
+  "field": "REQGT",
+  "bits": "7",
+  "type": "rh",
+  "desc_en": "Request Gate Level Monitors the level at the selected REQGT input.",
+  "coding_en": [
+   "0B The gate input is low",
+   "1B The gate input is high"
+  ]
+ },
+ {
+  "reg": "GxQSRi",
+  "field": "EV",
+  "bits": "8",
+  "type": "rh",
+  "desc_en": "Event Detected Indicates that an event has been detected while at least one valid entry has been in the queue (queue register 0 or backup stage). Once set, this bit is cleared automatically when the requested conversion is started.",
+  "coding_en": [
+   "0B No trigger event",
+   "1B A trigger event has been detected"
+  ]
+ },
+ {
+  "reg": "GxQINRi",
+  "field": "REQCHNR",
+  "bits": "4:0",
+  "type": "w",
+  "desc_en": "Request Channel Number Defines the channel number to be converted. Not available channel numbers are treated as channel 0.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxQINRi",
+  "field": "RF",
+  "bits": "5",
+  "type": "w",
+  "desc_en": "Refill",
+  "coding_en": [
+   "0B No refill: this queue entry is converted once and then invalidated",
+   "1B Automatic refill: this queue entry is automatically reloaded into\nQINRx when the related conversion is started"
+  ]
+ },
+ {
+  "reg": "GxQINRi",
+  "field": "ENSI",
+  "bits": "6",
+  "type": "w",
+  "desc_en": "Enable Source Interrupt",
+  "coding_en": [
+   "0B No request source interrupt",
+   "1B A request source event interrupt is generated upon a request\nsource event\n(related conversion is finished)"
+  ]
+ },
+ {
+  "reg": "GxQINRi",
+  "field": "EXTR",
+  "bits": "7",
+  "type": "w",
+  "desc_en": "External Trigger Enables the external trigger functionality. Note: To use external triggers, enable them by setting bit GxQMRy.ENTR.",
+  "coding_en": [
+   "0B A valid queue entry immediately leads to a conversion request.",
+   "1B A valid queue entry waits for a trigger event to occur before issuing\na conversion request."
+  ]
+ },
+ {
+  "reg": "GxQINRi",
+  "field": "PDD",
+  "bits": "9",
+  "type": "w",
+  "desc_en": "Pull-Down Diagnostics Enable Note: Channels with pull-down diagnostics device are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The pull-down diagnostics device is active"
+  ]
+ },
+ {
+  "reg": "GxQINRi",
+  "field": "MDPD",
+  "bits": "10",
+  "type": "w",
+  "desc_en": "Multiplexer Diagnostics Pull-Devices Enable Connecting combinations of pull-up and/or pull-down devices generate various loads for testing. Note: Channels with multiplexer diagnostics pull devices are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The respective device is active"
+  ]
+ },
+ {
+  "reg": "GxQINRi",
+  "field": "MDPU",
+  "bits": "11",
+  "type": "w",
+  "desc_en": "Multiplexer Diagnostics Pull-Devices Enable - MDPD,MDPU Connecting combinations of pull-up and/or pull-down devices generate various loads for testing. Note: Channels with multiplexer diagnostics pull devices are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The respective device is active"
+  ]
+ },
+ {
+  "reg": "GxQINRi",
+  "field": "CDEN",
+  "bits": "12",
+  "type": "w",
+  "desc_en": "Converter Diagnostics Enable",
+  "coding_en": [
+   "0B All diagnostic pull devices are disconnected",
+   "1B Diagnostic pull devices connected as selected by bitfield CDSEL"
+  ]
+ },
+ {
+  "reg": "GxQINRi",
+  "field": "CDSEL",
+  "bits": "14:13",
+  "type": "w",
+  "desc_en": "Converter Diagnostics Pull-Devices Select",
+  "coding_en": [
+   "00B Connected to VDDM",
+   "01B Connected to VSSM",
+   "10B Connected to 1/2 VDDM",
+   "11B Connected to 2/3rd VDDM"
+  ]
+ },
+ {
+  "reg": "GxQ0Ri",
+  "field": "REQCHNR",
+  "bits": "4:0",
+  "type": "rh",
+  "desc_en": "Request Channel Number Indicates the channel number to be converted.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxQ0Ri",
+  "field": "RF",
+  "bits": "5",
+  "type": "rh",
+  "desc_en": "Refill Indicates the handling of handled requests.",
+  "coding_en": [
+   "0B The request is discarded after the conversion start.",
+   "1B The request is automatically refilled into the queue after the\nconversion start."
+  ]
+ },
+ {
+  "reg": "GxQ0Ri",
+  "field": "ENSI",
+  "bits": "6",
+  "type": "rh",
+  "desc_en": "Enable Source Interrupt",
+  "coding_en": [
+   "0B No request source interrupt",
+   "1B A request source event interrupt is generated upon a request\nsource event (related conversion is finished)"
+  ]
+ },
+ {
+  "reg": "GxQ0Ri",
+  "field": "EXTR",
+  "bits": "7",
+  "type": "rh",
+  "desc_en": "External Trigger Enables external trigger events.",
+  "coding_en": [
+   "0B A valid queue entry immediately leads to a conversion request",
+   "1B The request handler waits for a trigger event"
+  ]
+ },
+ {
+  "reg": "GxQ0Ri",
+  "field": "V",
+  "bits": "8",
+  "type": "rh",
+  "desc_en": "Request Channel Number Valid Indicates a valid queue entry in queue register 0.",
+  "coding_en": [
+   "0B No valid queue entry",
+   "1B The queue entry is valid and leads to a conversion request"
+  ]
+ },
+ {
+  "reg": "GxQ0Ri",
+  "field": "PDD",
+  "bits": "9",
+  "type": "rh",
+  "desc_en": "Pull-Down Diagnostics Enable Note: Channels with pull-down diagnostics device are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The pull-down diagnostics device is active"
+  ]
+ },
+ {
+  "reg": "GxQ0Ri",
+  "field": "MDPD",
+  "bits": "10",
+  "type": "rh",
+  "desc_en": "Multiplexer Diagnostics Pull-Devices Enable Connecting combinations of pull-up and/or pull-down devices generate various loads for testing. Note: Channels with multiplexer diagnostics pull devices are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The respective device is active"
+  ]
+ },
+ {
+  "reg": "GxQ0Ri",
+  "field": "MDPU",
+  "bits": "11",
+  "type": "rh",
+  "desc_en": "Multiplexer Diagnostics Pull-Devices Enable - MDPD,MDPU Connecting combinations of pull-up and/or pull-down devices generate various loads for testing. Note: Channels with multiplexer diagnostics pull devices are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The respective device is active"
+  ]
+ },
+ {
+  "reg": "GxQ0Ri",
+  "field": "CDEN",
+  "bits": "12",
+  "type": "rh",
+  "desc_en": "Converter Diagnostics Enable",
+  "coding_en": [
+   "0B All diagnostic pull devices are disconnected",
+   "1B Diagnostic pull devices connected as selected by bitfield CDSEL"
+  ]
+ },
+ {
+  "reg": "GxQ0Ri",
+  "field": "CDSEL",
+  "bits": "14:13",
+  "type": "rh",
+  "desc_en": "Converter Diagnostics Pull-Devices Select",
+  "coding_en": [
+   "00B Connected to VDDM",
+   "01B Connected to VSSM",
+   "10B Connected to 1/2 VDDM",
+   "11B Connected to 2/3rd VDDM"
+  ]
+ },
+ {
+  "reg": "GxQBURi",
+  "field": "REQCHNR",
+  "bits": "4:0",
+  "type": "rh",
+  "desc_en": "Request Channel Number The channel number of the aborted conversion that has been requested by this request source",
+  "coding_en": []
+ },
+ {
+  "reg": "GxQBURi",
+  "field": "RF",
+  "bits": "5",
+  "type": "rh",
+  "desc_en": "Refill The refill control bit of the aborted conversion",
+  "coding_en": []
+ },
+ {
+  "reg": "GxQBURi",
+  "field": "ENSI",
+  "bits": "6",
+  "type": "rh",
+  "desc_en": "Enable Source Interrupt The enable source interrupt control bit of the aborted conversion",
+  "coding_en": []
+ },
+ {
+  "reg": "GxQBURi",
+  "field": "EXTR",
+  "bits": "7",
+  "type": "rh",
+  "desc_en": "External Trigger The external trigger control bit of the aborted conversion",
+  "coding_en": []
+ },
+ {
+  "reg": "GxQBURi",
+  "field": "V",
+  "bits": "8",
+  "type": "rh",
+  "desc_en": "Request Channel Number Valid Indicates if the entry (REQCHNR, RF, TR, ENSI) in the queue backup register is valid. Bit V is set when a running conversion (that has been requested by this request source) is aborted, it is cleared when the aborted conversion is restarted.",
+  "coding_en": [
+   "0B Backup register not valid",
+   "1B Backup register contains a valid entry.\nThis will be requested before a valid entry in queue register 0 (stage\n0) will be requested."
+  ]
+ },
+ {
+  "reg": "GxQBURi",
+  "field": "PDD",
+  "bits": "9",
+  "type": "rh",
+  "desc_en": "Pull-Down Diagnostics Enable Note: Channels with pull-down diagnostics device are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The pull-down diagnostics device is active"
+  ]
+ },
+ {
+  "reg": "GxQBURi",
+  "field": "MDPD",
+  "bits": "10",
+  "type": "rh",
+  "desc_en": "Multiplexer Diagnostics Pull-Down Devices Enable Connecting combinations of pull-up and/or pull-down devices generate various loads for testing. Note: Channels with multiplexer diagnostics pull devices are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The respective device is active"
+  ]
+ },
+ {
+  "reg": "GxQBURi",
+  "field": "MDPU",
+  "bits": "11",
+  "type": "rh",
+  "desc_en": "Multiplexer Diagnostics Pull-Up Devices Enable Connecting combinations of pull-up and/or pull-down devices generate various loads for testing. Note: Channels with multiplexer diagnostics pull devices are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The respective device is active"
+  ]
+ },
+ {
+  "reg": "GxQBURi",
+  "field": "CDEN",
+  "bits": "12",
+  "type": "rh",
+  "desc_en": "Converter Diagnostics Enable",
+  "coding_en": [
+   "0B All diagnostic pull devices are disconnected",
+   "1B Diagnostic pull devices connected as selected by bitfield CDSEL"
+  ]
+ },
+ {
+  "reg": "GxQBURi",
+  "field": "CDSEL",
+  "bits": "14:13",
+  "type": "rh",
+  "desc_en": "Converter Diagnostics Pull-Devices Select",
+  "coding_en": [
+   "00B Connected to VDDM",
+   "01B Connected to VSSM",
+   "10B Connected to 1/2 VDDM",
+   "11B Connected to 2/3rd VDDM"
+  ]
+ },
+ {
+  "reg": "GxREQTMi",
+  "field": "SEQMOD",
+  "bits": "1:0",
+  "type": "rw",
+  "desc_en": "Sequence Mode Selects how the request timer controls the conversion sequence. Before changing the operating mode, stop the sequence timer, i.e. SEQMOD = 00B.",
+  "coding_en": [
+   "00B Request timer off\nTrigger events become effective immediately.",
+   "01B Pause after conversion\nConversions are requested after a trigger event and each time the\nrequest timer has expired.",
+   "10B Wait before first conversion\nAfter a trigger event the request timer is started. The conversion\nsequence is executed after the request timer has expired.",
+   "11B Wait before each conversion\nAfter a trigger event the request timer is started. Conversions are\nrequested each time the request timer has expired."
+  ]
+ },
+ {
+  "reg": "GxREQTMi",
+  "field": "SEQTIMSET",
+  "bits": "15:6",
+  "type": "rw",
+  "desc_en": "Sequence Timer, Set Value Initial value for the sequence timer in steps of 16 × tPER. This value is loaded into SEQTIMER when a new request timer period is started.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxREQTMi",
+  "field": "REQTS",
+  "bits": "16",
+  "type": "w",
+  "desc_en": "Request Timer Start Trigger",
+  "coding_en": [
+   "0B No action",
+   "1B Start the request timer immediately via software1)"
+  ]
+ },
+ {
+  "reg": "GxREQTMi",
+  "field": "ENTR",
+  "bits": "17",
+  "type": "rw",
+  "desc_en": "Enable External Trigger",
+  "coding_en": [
+   "0B External trigger disabled",
+   "1B The selected edge at the selected trigger input signal starts the\nrequest timer"
+  ]
+ },
+ {
+  "reg": "GxREQTMi",
+  "field": "SEQTIMOFF",
+  "bits": "31:22",
+  "type": "rw",
+  "desc_en": "Sequence Timer, Switch Off Value The generated trigger signal is disabled when the timer value is equal to or below this threshold.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxREQTSi",
+  "field": "SEQTIMER",
+  "bits": "15:6",
+  "type": "rh",
+  "desc_en": "Sequence Timer Counts the request timer periods in steps of 16 × tADC. This timer is loaded from bitfield SEQTIMSET at the beginning of a period.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxTRCTR",
+  "field": "TSC",
+  "bits": "5:0",
+  "type": "rh",
+  "desc_en": "Trigger Sequence Counter Controls the effect of an incoming internal trigger: If TSC > 00H: decrement TSC by one.",
+  "coding_en": [
+   "00H Issue conversion requests immediately1)"
+  ]
+ },
+ {
+  "reg": "GxTRCTR",
+  "field": "QACT",
+  "bits": "14",
+  "type": "rh",
+  "desc_en": "Queue Active Indicates that request source Q2 is currently executing a sequence. Cleared by writing 1 to bit COV.",
+  "coding_en": [
+   "0B No activity",
+   "1B Queue currently active"
+  ]
+ },
+ {
+  "reg": "GxTRCTR",
+  "field": "OV",
+  "bits": "15",
+  "type": "rh",
+  "desc_en": "Overflow Detected Indicates that a trigger has been activated while the queue was still active (QACT = 1). Cleared by writing 1 to bit COV.",
+  "coding_en": [
+   "0B No trigger event",
+   "1B An irregular trigger event has been detected"
+  ]
+ },
+ {
+  "reg": "GxTRCTR",
+  "field": "TSCSET",
+  "bits": "21:16",
+  "type": "rw",
+  "desc_en": "Trigger Sequence Counter Start Value Defines the initial value of the trigger sequence counter TSC. TSC is reloaded with the value in TSCSET, when a trigger occurs while TSC = 00H. TSCSET is automatically copied to TSC when being written.1)",
+  "coding_en": []
+ },
+ {
+  "reg": "GxTRCTR",
+  "field": "ITSEL",
+  "bits": "25:24",
+  "type": "rw",
+  "desc_en": "Internal Trigger Input Selection Internal triggers are generated by the respective source events. Enable a source event in the selected request source to generate an internal trigger signal. Note: The selected trigger signal is internally connected to gate input GxREQGTP of this request source. It is selected when XTSEL = GTSEL = 1111B.",
+  "coding_en": [
+   "00B Select queued request source Q0",
+   "01B Select queued request source Q1",
+   "10B Reserved",
+   "11B Reserved"
+  ]
+ },
+ {
+  "reg": "GxTRCTR",
+  "field": "SRDIS",
+  "bits": "28",
+  "type": "rw",
+  "desc_en": "Service Request Disable Controls if the source event of the selected trigger source also activates a service request.",
+  "coding_en": [
+   "0B Source event generates service request",
+   "1B No service request, only internal trigger generated"
+  ]
+ },
+ {
+  "reg": "GxTRCTR",
+  "field": "COV",
+  "bits": "31",
+  "type": "w",
+  "desc_en": "Clear Overflow Flag",
+  "coding_en": [
+   "0B No action",
+   "1B Clear bits OV and QACT"
+  ]
+ },
+ {
+  "reg": "GxARBCFG",
+  "field": "ANONC",
+  "bits": "1:0",
+  "type": "rw",
+  "desc_en": "Analog Converter Control Defines the value of bitfield ANONS in a stand-alone converter or a converter in master mode. Coding see ANONS or Section 32.4.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxARBCFG",
+  "field": "ANONS",
+  "bits": "17:16",
+  "type": "rh",
+  "desc_en": "Analog Converter Control Status Defined by bitfield ANONC in a stand-alone kernel or a kernel in master mode. In slave mode, this bitfield is defined by bitfield ANONC of the respective master kernel. See also Section 32.4.",
+  "coding_en": [
+   "00B Analog converter off",
+   "01B Slow standby mode",
+   "10B Fast standby mode",
+   "11B Normal operation (permanently on)"
+  ]
+ },
+ {
+  "reg": "GxARBCFG",
+  "field": "CSRC",
+  "bits": "19:18",
+  "type": "rh",
+  "desc_en": "Currently Converted Request Source Indicates the arbitration slot number of the current (BUSY = 1) or of the last (BUSY = 0) conversion. This bitfield is updated when a conversion is started.",
+  "coding_en": [
+   "00B Current/last conversion for request source 0",
+   "01B Current/last conversion for request source 1",
+   "10B Current/last conversion for request source 2",
+   "11B Current/last conversion for synchronization request (slave\nconverter)"
+  ]
+ },
+ {
+  "reg": "GxARBCFG",
+  "field": "CHNR",
+  "bits": "24:20",
+  "type": "rh",
+  "desc_en": "Channel Number Indicates the current or last converted analog input channel. This bitfield is updated when a conversion is started.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxARBCFG",
+  "field": "SYNRUN",
+  "bits": "25",
+  "type": "rh",
+  "desc_en": "Synchronous Conversion Running Indicates that a synchronized (= parallel) conversion is currently running.",
+  "coding_en": [
+   "0B Normal conversion or no conversion running",
+   "1B A synchronized conversion is running\n(cannot be cancelled by higher priority requests!)"
+  ]
+ },
+ {
+  "reg": "GxARBCFG",
+  "field": "CAL",
+  "bits": "28",
+  "type": "rh",
+  "desc_en": "Start-Up Calibration Active Indication Indicates the start-up calibration phase of the corresponding analog converter. Note: Start conversions only after the start-up calibration phase is complete, because a start-up calibration will abort a running conversion.",
+  "coding_en": [
+   "0B Completed or not yet started",
+   "1B Start-up calibration phase is active\n(set one clock cycle after setting bit SUCAL)"
+  ]
+ },
+ {
+  "reg": "GxARBCFG",
+  "field": "BUSY",
+  "bits": "30",
+  "type": "rh",
+  "desc_en": "Converter Busy Flag",
+  "coding_en": [
+   "0B Not busy",
+   "1B Converter is busy with a conversion\n(set one clock cycle after conversion start)"
+  ]
+ },
+ {
+  "reg": "GxARBCFG",
+  "field": "SAMPLE",
+  "bits": "31",
+  "type": "rh",
+  "desc_en": "Sample Phase Flag",
+  "coding_en": [
+   "0B Converting or idle",
+   "1B Input signal is currently sampled"
+  ]
+ },
+ {
+  "reg": "GxARBPR",
+  "field": "PRIOi (i=0-2)",
+  "bits": "4*i+1:4*i",
+  "type": "rw",
+  "desc_en": "Priority of Request Source i Arbitration priority of request source i (at input i)",
+  "coding_en": [
+   "00B Select priority level 0",
+   "…",
+   "11B Select priority level 3"
+  ]
+ },
+ {
+  "reg": "GxARBPR",
+  "field": "CSMi (i=0-2)",
+  "bits": "4*i+3",
+  "type": "rw",
+  "desc_en": "Conversion Start Mode of Request Source i",
+  "coding_en": [
+   "0B Wait-for-start mode",
+   "1B Cancel-inject-repeat mode\ni.e. this source can cancel conversions of other sources."
+  ]
+ },
+ {
+  "reg": "GxARBPR",
+  "field": "ASENi (i=0-2)",
+  "bits": "i+24",
+  "type": "rw",
+  "desc_en": "Arbitration Source Input i Enable Enables the associated arbitration source input of the arbiter. The request source bits are not modified by write actions to ASENi.",
+  "coding_en": [
+   "0B The arbitration source input is disabled.\nPending conversion requests from the associated request source\nare disregarded.",
+   "1B The arbitration source input is enabled.\nPending conversion requests from the associated request source\nare arbitrated."
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "ICLSEL",
+  "bits": "1:0",
+  "type": "rw",
+  "desc_en": "Input Class Select",
+  "coding_en": [
+   "00B Use group-specific class 0",
+   "01B Use group-specific class 1",
+   "10B Use global class 0",
+   "11B Use global class 1"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "BNDSELL",
+  "bits": "5:4",
+  "type": "rw",
+  "desc_en": "Lower Boundary Select",
+  "coding_en": [
+   "00B Use group-specific boundary 0",
+   "01B Use group-specific boundary 1",
+   "10B Use global boundary 0",
+   "11B Use global boundary 1"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "BNDSELU",
+  "bits": "7:6",
+  "type": "rw",
+  "desc_en": "Upper Boundary Select",
+  "coding_en": [
+   "00B Use group-specific boundary 0",
+   "01B Use group-specific boundary 1",
+   "10B Use global boundary 0",
+   "11B Use global boundary 1"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "CHEVMODE",
+  "bits": "9:8",
+  "type": "rw",
+  "desc_en": "Channel Event Mode Generate a channel event (with limit checking1))",
+  "coding_en": [
+   "00B Never",
+   "01B If result is inside the boundary band",
+   "10B If result is outside the boundary band",
+   "11B Always (ignore band)"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "SYNC",
+  "bits": "10",
+  "type": "rw",
+  "desc_en": "Synchronization Request",
+  "coding_en": [
+   "0B No synchronization request, standalone operation",
+   "1B Request a synchronized conversion of this channel\n(only taken into account for a master)"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "REFSEL",
+  "bits": "11",
+  "type": "rw",
+  "desc_en": "Reference Input Selection Defines the reference voltage input to be used for conversions on this channel. 2)",
+  "coding_en": [
+   "0B Standard reference input VAREF",
+   "1B Alternate reference input from CH0"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "BNDSELX",
+  "bits": "15:12",
+  "type": "rw",
+  "desc_en": "BoundaryExtension While BNDSELX ≠ 0000B, bitfields BNDSELU and BNDSELL are concatenated and select the corresponding result register as lower boundary.",
+  "coding_en": [
+   "0H Standard mode\nselect boundaries via BNDSELU/BNDSELL",
+   "1H Use result reg. GxRES1 as upper boundary",
+   "…",
+   "FH Use result reg. GxRES15 as upper boundary"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "RESREG",
+  "bits": "19:16",
+  "type": "rw",
+  "desc_en": "Result Register",
+  "coding_en": [
+   "0H Store result in group result register GxRES0",
+   "…",
+   "FH Store result in group result register GxRES15"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "RESTGT",
+  "bits": "20",
+  "type": "rw",
+  "desc_en": "Result Target",
+  "coding_en": [
+   "0B Store results in the selected group result register",
+   "1B Store results in the global result register (not possible for\nsynchronization slaves)"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "RESPOS",
+  "bits": "21",
+  "type": "rw",
+  "desc_en": "Result Position",
+  "coding_en": [
+   "0B Read results right-aligned (all modes)",
+   "1B Read results left-aligned (std. conversions only)"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "BWDCH",
+  "bits": "29:28",
+  "type": "rw",
+  "desc_en": "Broken Wire Detection Channel",
+  "coding_en": [
+   "00B Select VAREF for precharging",
+   "01B Select VAGND for precharging",
+   "10B Reserved",
+   "11B Reserved"
+  ]
+ },
+ {
+  "reg": "GxCHCTRy",
+  "field": "BWDEN",
+  "bits": "30",
+  "type": "rw",
+  "desc_en": "Broken Wire Detection Enable",
+  "coding_en": [
+   "0B Normal operation",
+   "1B Additional preparation phase is enabled"
+  ]
+ },
+ {
+  "reg": "GxICLASSi",
+  "field": "STCS",
+  "bits": "4:0",
+  "type": "rw",
+  "desc_en": "Sample Time Control for Standard Conversions Number of additional clock cycles to be added to the minimum sample phase of 2 sample clock cycles: Coding and resulting sample time see Table 255. For conversions of external channels, the value from bitfield STCE can be used.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxICLASSi",
+  "field": "AIPS",
+  "bits": "7:6",
+  "type": "rw",
+  "desc_en": "Analog Input Precharge Control for Standard Conversions Note: Buffer must be enabled by BE = 1 (see GxANCFG).",
+  "coding_en": [
+   "00B No precharge",
+   "01B Precharge for 8 clock cycles",
+   "10B Precharge for 16 clock cycles",
+   "11B Precharge for 32 clock cycles"
+  ]
+ },
+ {
+  "reg": "GxICLASSi",
+  "field": "CMS",
+  "bits": "9:8",
+  "type": "rw",
+  "desc_en": "Conversion Mode for Standard Conversions",
+  "coding_en": [
+   "00B Standard conversion",
+   "01B Noise reduction conversion level 1, 1 additional conversion step",
+   "10B Noise reduction conversion level 2, 3 additional conversion steps",
+   "11B Noise reduction conversion level 3, 7 additional conversion steps"
+  ]
+ },
+ {
+  "reg": "GxICLASSi",
+  "field": "SESPS",
+  "bits": "10",
+  "type": "rw",
+  "desc_en": "Spread Early Sample Point for Standard Conversions",
+  "coding_en": [
+   "0B Nominal sample timing",
+   "1B Spread sample timing, end of sample phase is varied"
+  ]
+ },
+ {
+  "reg": "GxICLASSi",
+  "field": "STCE",
+  "bits": "20:16",
+  "type": "rw",
+  "desc_en": "Sample Time Control for EMUX Conversions Number of additional clock cycles to be added to the minimum sample phase of 2 sample clock cycles: Coding and resulting sample time see Table 255. For conversions of standard channels, the value from bitfield STCS is used.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxICLASSi",
+  "field": "AIPE",
+  "bits": "23:22",
+  "type": "rw",
+  "desc_en": "Analog Input Precharge Control for EMUX Conversions Note: Buffer must be enabled by BE = 1 (see GxANCFG).",
+  "coding_en": [
+   "00B No precharge",
+   "01B Precharge for 8 clock cycles",
+   "10B Precharge for 16 clock cycles",
+   "11B Precharge for 32 clock cycles"
+  ]
+ },
+ {
+  "reg": "GxICLASSi",
+  "field": "CME",
+  "bits": "25:24",
+  "type": "rw",
+  "desc_en": "Conversion Mode for EMUX Conversions",
+  "coding_en": [
+   "00B Standard conversion",
+   "01B Noise reduction conversion level 1, 1 additional conversion step",
+   "10B Noise reduction conversion level 2, 3 additional conversion steps",
+   "11B Noise reduction conversion level 3, 7 additional conversion steps"
+  ]
+ },
+ {
+  "reg": "GxICLASSi",
+  "field": "SESPE",
+  "bits": "26",
+  "type": "rw",
+  "desc_en": "Spread Early Sample Point for EMUX Conversions",
+  "coding_en": [
+   "0B Nominal sample timing",
+   "1B Spread sample timing, end of sample phase is varied"
+  ]
+ },
+ {
+  "reg": "GLOBICLASSi",
+  "field": "STCS",
+  "bits": "4:0",
+  "type": "rw",
+  "desc_en": "Sample Time Control for Standard Conversions Number of additional clock cycles to be added to the minimum sample phase of 2 sample clock cycles: Coding and resulting sample time see Table 255. For conversions of external channels, the value from bitfield STCE can be used.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBICLASSi",
+  "field": "AIPS",
+  "bits": "7:6",
+  "type": "rw",
+  "desc_en": "Analog Input Precharge Control for Standard Conversions Note: Buffer must be enabled by BE = 1 (see GxANCFG).",
+  "coding_en": [
+   "00B No precharge",
+   "01B Precharge for 8 clock cycles",
+   "10B Precharge for 16 clock cycles",
+   "11B Precharge for 32 clock cycles"
+  ]
+ },
+ {
+  "reg": "GLOBICLASSi",
+  "field": "CMS",
+  "bits": "9:8",
+  "type": "rw",
+  "desc_en": "Conversion Mode for Standard Conversions",
+  "coding_en": [
+   "00B Standard conversion",
+   "01B Noise reduction conversion level 1, 1 additional conversion step",
+   "10B Noise reduction conversion level 2, 3 additional conversion steps",
+   "11B Noise reduction conversion level 3, 7 additional conversion steps"
+  ]
+ },
+ {
+  "reg": "GLOBICLASSi",
+  "field": "SESPS",
+  "bits": "10",
+  "type": "rw",
+  "desc_en": "Spread Early Sample Point for Standard Conversions",
+  "coding_en": [
+   "0B Nominal sample timing",
+   "1B Spread sample timing, end of sample phase is varied"
+  ]
+ },
+ {
+  "reg": "GLOBICLASSi",
+  "field": "STCE",
+  "bits": "20:16",
+  "type": "rw",
+  "desc_en": "Sample Time Control for EMUX Conversions Number of additional clock cycles to be added to the minimum sample phase of 2 sample clock cycles: Coding and resulting sample time see Table 255. For conversions of standard channels, the value from bitfield STCS is used.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBICLASSi",
+  "field": "AIPE",
+  "bits": "23:22",
+  "type": "rw",
+  "desc_en": "Analog Input Precharge Control for EMUX Conversions Note: Buffer must be enabled by BE = 1 (see GxANCFG).",
+  "coding_en": [
+   "00B No precharge",
+   "01B Precharge for 8 clock cycles",
+   "10B Precharge for 16 clock cycles",
+   "11B Precharge for 32 clock cycles"
+  ]
+ },
+ {
+  "reg": "GLOBICLASSi",
+  "field": "CME",
+  "bits": "25:24",
+  "type": "rw",
+  "desc_en": "Conversion Mode for EMUX Conversions",
+  "coding_en": [
+   "00B Standard conversion",
+   "01B Noise reduction conversion level 1, 1 additional conversion step",
+   "10B Noise reduction conversion level 2, 3 additional conversion steps",
+   "11B Noise reduction conversion level 3, 7 additional conversion steps"
+  ]
+ },
+ {
+  "reg": "GLOBICLASSi",
+  "field": "SESPE",
+  "bits": "26",
+  "type": "rw",
+  "desc_en": "Spread Early Sample Point for EMUX Conversions",
+  "coding_en": [
+   "0B Nominal sample timing",
+   "1B Spread sample timing, end of sample phase is varied"
+  ]
+ },
+ {
+  "reg": "GxALIAS",
+  "field": "ALIAS0",
+  "bits": "4:0",
+  "type": "rw",
+  "desc_en": "Alias Value for CH0 Conversion Requests Indicates the channel that is converted instead of channel CH0. The conversion is done with the settings defined for channel CH0.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxALIAS",
+  "field": "ALIAS1",
+  "bits": "12:8",
+  "type": "rw",
+  "desc_en": "Alias Value for CH1 Conversion Requests Indicates the channel that is converted instead of channel CH1. The conversion is done with the settings defined for channel CH1.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxBOUND",
+  "field": "BOUNDARY0",
+  "bits": "11:0",
+  "type": "rw",
+  "desc_en": "Boundary Value 0 for Limit Checking This value is compared against the conversion result.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxBOUND",
+  "field": "BOUNDARY1",
+  "bits": "27:16",
+  "type": "rw",
+  "desc_en": "Boundary Value 1 for Limit Checking This value is compared against the conversion result.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBBOUND",
+  "field": "BOUNDARY0",
+  "bits": "11:0",
+  "type": "rw",
+  "desc_en": "Boundary Value 0 for Limit Checking This value is compared against the conversion result.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBBOUND",
+  "field": "BOUNDARY1",
+  "bits": "27:16",
+  "type": "rw",
+  "desc_en": "Boundary Value 1 for Limit Checking This value is compared against the conversion result.",
+  "coding_en": []
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "STCF",
+  "bits": "4:0",
+  "type": "rw",
+  "desc_en": "Sample Time Control for Fast Comparisons Number of additional clock cycles to be added to the minimum sample phase of 2 analog clock cycles: Coding and resulting sample time see Table 255.",
+  "coding_en": []
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "RPE",
+  "bits": "5",
+  "type": "rw",
+  "desc_en": "Reference Precharge Enable Note: Enabled after reset.",
+  "coding_en": [
+   "0B No reference precharge\nOnly use VAREF/VAGND for the conversion.",
+   "1B Precharge enabled\nUse VDDM/VSSM for precharging and VAREF/VAGND for the final\nadjustment during a conversion. Precharge the reference input for",
+   "1 clock phase."
+  ]
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "AIPF",
+  "bits": "7:6",
+  "type": "rw",
+  "desc_en": "Analog Input Precharge Enable for Fast Comparisons The buffer is enabled automatically while AIPF ≠ 00B.",
+  "coding_en": [
+   "00B No precharge",
+   "01B Precharge for 8 clock cycles",
+   "10B Precharge for 16 clock cycles",
+   "11B Precharge for 32 clock cycles"
+  ]
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "CHEVMODE",
+  "bits": "9:8",
+  "type": "rw",
+  "desc_en": "Channel Event Mode Generate a channel event: For a service request summary, refer to “Service Requests for Fast Compare Channels” on Page 143.",
+  "coding_en": [
+   "00B Never",
+   "01B If result becomes high (above compare value)",
+   "10B If result becomes low (below compare value)",
+   "11B If result switches to either level"
+  ]
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "DIVA",
+  "bits": "14:10",
+  "type": "rw",
+  "desc_en": "Divider Factor for the Analog Internal Clock Defines the frequency of the analog converter clock fADCI (base clock for conversion steps), derived from the peripheral clock: fADCI = fADC / CP.",
+  "coding_en": [
+   "00H CP = 2 (max. frequency)",
+   "01H CP = 2",
+   "02H CP = 3",
+   "…",
+   "1FH CP = 32"
+  ]
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "CPWC",
+  "bits": "15",
+  "type": "w",
+  "desc_en": "Write Control for Control Parameters",
+  "coding_en": [
+   "0B No write access to control parameters",
+   "1B Bitfields DIVA, CHEVMODE, AIPF, RPC, STCF can be written"
+  ]
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "XTSEL",
+  "bits": "19:16",
+  "type": "rw",
+  "desc_en": "External Trigger Input Selection The connected trigger input signals are listed in the product-specific appendix. Note: The selected input signal can be used as a trigger source or as a gate signal, depending on the operating mode.",
+  "coding_en": []
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "XTLVL",
+  "bits": "20",
+  "type": "rh",
+  "desc_en": "External Trigger Level Current level of the selected trigger input",
+  "coding_en": []
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "XTMODE",
+  "bits": "22:21",
+  "type": "rw",
+  "desc_en": "Trigger Operating Mode",
+  "coding_en": [
+   "00B No external trigger",
+   "01B Trigger event upon a falling edge",
+   "10B Trigger event upon a rising edge",
+   "11B Trigger event upon any edge"
+  ]
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "XTPOL",
+  "bits": "23",
+  "type": "rw",
+  "desc_en": "External Trigger Polarity",
+  "coding_en": [
+   "0B Use selected input signal directly",
+   "1B Invert selected input signal"
+  ]
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "GTMODE",
+  "bits": "25:24",
+  "type": "rw",
+  "desc_en": "Gate Operating Mode",
+  "coding_en": [
+   "00B No gate function",
+   "01B Alternate value mode\n(see Section 32.8.1)",
+   "10B Lock boundary flag\n(see Section 32.8.4)",
+   "11B Reserved"
+  ]
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "FCCHNR",
+  "bits": "30:26",
+  "type": "rw",
+  "desc_en": "Fast Compare Channel: Cannel Number Selects the input signal to be compared: 1CH…1FH select internal signals (used for testing), all other channel numbers are reserved. See “Common Input Signals” in the product-specific appendix.",
+  "coding_en": [
+   "00H Channel 0 is the one available input pin"
+  ]
+ },
+ {
+  "reg": "FCxFCCTRL",
+  "field": "XTWC",
+  "bits": "31",
+  "type": "w",
+  "desc_en": "Write Control for Trigger/Gate Configuration",
+  "coding_en": [
+   "0B No write access to trigger configuration",
+   "1B Bitfields FCCHNR, GTMODE, XTPOL, XTMODE, XTSEL can be written"
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "RUNCOMP",
+  "bits": "1:0",
+  "type": "rw",
+  "desc_en": "Run Control for Compare Channel Defines the basic run conditions of the fast compare channel.",
+  "coding_en": [
+   "00B Stop, no operation",
+   "01B Always run",
+   "10B Reserved",
+   "11B Reserved"
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "RUNRAMP",
+  "bits": "3:2",
+  "type": "rw",
+  "desc_en": "Run Control for Ramp Defines the run conditions for the ramp generation. Note: Before changing the operating mode, stop the ramp timer, i.e. RUNRAMP = 00B. REQTRx is the selected trigger signal.",
+  "coding_en": [
+   "00B Stop, no operation",
+   "01B Start immediately when GxFCRAMP0 is written",
+   "10B Start upon the selected trigger event of signal REQTRx",
+   "11B Start immediately when GxFCRAMP0 is written and\nstop upon the selected trigger event of signal REQTRx"
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "FCRDIR",
+  "bits": "4",
+  "type": "rw",
+  "desc_en": "Fast Compare Ramp Direction",
+  "coding_en": [
+   "0B Ramp down\ndecrement ramp counter and stop when <counter> <= FCRCOMPB",
+   "1B Ramp up\nincrement ramp counter and stop when <counter> >= FCRCOMPB"
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "ANON",
+  "bits": "5",
+  "type": "rw",
+  "desc_en": "Analog Converter Control Note: The extended wakeup time is required before the analog part is fully operable (see “Analog Converter Control” on Page 24).",
+  "coding_en": [
+   "0B Analog converter off",
+   "1B Normal operation"
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "ACSD",
+  "bits": "7:6",
+  "type": "rw",
+  "desc_en": "Analog Clock Synchronization Delay Defines the delay of the analog clock in clocks after the sync signal. Note: Do not exceed the current DIVA setting for the clock delay. Valid only if the phase synchronizer is selected (USC = 0B)",
+  "coding_en": [
+   "00B 0, no delay",
+   "01B 1 clock cycles delay",
+   "…",
+   "11B 3 clock cycles delay"
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "FCTRIV",
+  "bits": "15:8",
+  "type": "rw",
+  "desc_en": "Fast Compare Trigger Interval Defines the interval at which fast compare operations are triggered in steps of 16 × 1/fADC.",
+  "coding_en": [
+   "00H Interval is 16 clock cycles",
+   "01H Interval is 32 clock cycles",
+   "…",
+   "FFH Interval is 4096 clock cycles"
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "SRG",
+  "bits": "17:16",
+  "type": "rw",
+  "desc_en": "Service Request Generation For a service request summary, refer to “Service Requests for Fast Compare Channels” on Page 143.",
+  "coding_en": [
+   "00B Off, no service requests are generated",
+   "01B Ramp end, issue service request when the ramp counter stops\n(either by reaching FCRCOMPB or by RUNRAMP becoming 00B)",
+   "10B New value, issue service request when a value is written to FCREF",
+   "11B New result available"
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "AUE",
+  "bits": "19:18",
+  "type": "rw",
+  "desc_en": "Automatic Update Enable Defines the source of the value(s) in bitfield FCREF.",
+  "coding_en": [
+   "00B No automatic update\nvalue(s) written by software.",
+   "01B Alternate value\nWhile gate is active (high): value copied from bitfield FCRCOMPA\nWhile gate is inactive (low): value copied from bitfield FCRCOMPB",
+   "10B Ramp counter\nvalue(s) copied from ramp counter on ramp start or counter\nupdate.",
+   "11B Analog source\nvalue(s) written by the associated converter (see product-specific\nappendix)."
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "SSE",
+  "bits": "20",
+  "type": "rw",
+  "desc_en": "Sample Synchronization Enable Note: See section “Synchronous Sampling” on Page 113.",
+  "coding_en": [
+   "0B No synchronization",
+   "1B Sample timing is synchronized\nRecommended for operation of several ADCs."
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "FCMWC",
+  "bits": "21",
+  "type": "w",
+  "desc_en": "Write Control for Fast Compare Mode Configuration",
+  "coding_en": [
+   "0B No write access to FCM configuration",
+   "1B Bitfields SSE, AUE, SRG, FCTRIV, ACSD, ANON, FCRDIR, RUNRAMP,\nRUNCOMP can be written"
+  ]
+ },
+ {
+  "reg": "FCxFCM",
+  "field": "FCREF",
+  "bits": "31:22",
+  "type": "rwh",
+  "desc_en": "Fast Compare Reference Value The input level is compared to this value. The resulting reference level is VAREF / 1 024 × <FCREF>.",
+  "coding_en": []
+ },
+ {
+  "reg": "FCxFCRAMP0",
+  "field": "FCRCOMPA",
+  "bits": "9:0",
+  "type": "rw",
+  "desc_en": "Fast Compare Ramp Compare Value A The content of FCRCOMPA is copied to the ramp counter when a ramp is started, i.e. upon the selected trigger event. The ramp counter defines the reference value during ramp generation. It is, therefore, copied to bitfield FCREF when the ramp is started and each time the counter changes. FCRCOMPA is also used in alternate value mode while the gate is active (high).",
+  "coding_en": []
+ },
+ {
+  "reg": "FCxFCRAMP0",
+  "field": "FCRSTEP",
+  "bits": "23:16",
+  "type": "rw",
+  "desc_en": "Fast Compare Ramp Step Width Configures the prescaler for FCRCOUNT in increments of 8 × 1/fADC.",
+  "coding_en": [
+   "00H Stepwidth is 8 clock cycles",
+   "01H Stepwidth is 16 clock cycles",
+   "…",
+   "FFH Stepwidth is 2048 clock cycles"
+  ]
+ },
+ {
+  "reg": "FCxFCRAMP0",
+  "field": "FSWC",
+  "bits": "31",
+  "type": "w",
+  "desc_en": "Write Control for Fast Compare Stepwidth",
+  "coding_en": [
+   "0B No write access to stepwidth",
+   "1B Bitfield FCRSTEP can be written"
+  ]
+ },
+ {
+  "reg": "FCxFCRAMP1",
+  "field": "FCRCOMPB",
+  "bits": "9:0",
+  "type": "rw",
+  "desc_en": "Fast Compare Ramp Compare Value B Defines the stop level of the generated ramp. FCRCOMPB is also used in alternate value mode while the gate is inactive (low).",
+  "coding_en": []
+ },
+ {
+  "reg": "FCxFCHYST",
+  "field": "DELTAMINUS",
+  "bits": "11:2",
+  "type": "rw",
+  "desc_en": "Lower Delta Value This value is subtracted from the reference value while the last result is 1",
+  "coding_en": []
+ },
+ {
+  "reg": "FCxFCHYST",
+  "field": "DELTAPLUS",
+  "bits": "27:18",
+  "type": "rw",
+  "desc_en": "Upper Delta Value This value is added to the reference value while the last result is 0",
+  "coding_en": []
+ },
+ {
+  "reg": "FCxFCBFL",
+  "field": "BFL",
+  "bits": "0",
+  "type": "rh",
+  "desc_en": "Boundary Flag",
+  "coding_en": [
+   "0B Passive state\nresult has not yet crossed the activation boundary (see bitfield\nBFA), or selected gate signal is inactive, or this boundary flag is\ndisabled",
+   "1B Active state\nresult has crossed the activation boundary"
+  ]
+ },
+ {
+  "reg": "FCxFCBFL",
+  "field": "BFA",
+  "bits": "4",
+  "type": "rw",
+  "desc_en": "Boundary Flag Activation Select",
+  "coding_en": [
+   "0B Set boundary flag BFL if new result FCR = 1 (input gets above the\ndefined band or compare value), clear if FCR = 0 (input below)",
+   "1B Set boundary flag BFL if new result FCR = 0 (input gets below the\ndefined band or compare value), clear if FCR = 1 (input above)"
+  ]
+ },
+ {
+  "reg": "FCxFCBFL",
+  "field": "BFI",
+  "bits": "8",
+  "type": "rw",
+  "desc_en": "Boundary Flag Inversion Control",
+  "coding_en": [
+   "0B Use BFL directly",
+   "1B Use inverted BFL"
+  ]
+ },
+ {
+  "reg": "FCxFCBFL",
+  "field": "BFS",
+  "bits": "13:12",
+  "type": "w",
+  "desc_en": "Boundary Flag Software Control",
+  "coding_en": [
+   "00B No action",
+   "01B Clear BFL",
+   "10B Set BFL",
+   "11B Toggle BFL"
+  ]
+ },
+ {
+  "reg": "FCxFCBFL",
+  "field": "BFM",
+  "bits": "16",
+  "type": "rw",
+  "desc_en": "Boundary Flag Mode Control",
+  "coding_en": [
+   "0B Disable boundary flag, BFL is not changed by FCR",
+   "1B Enable boundary flag\n(see also bitfield GTMODE in register CTRL)"
+  ]
+ },
+ {
+  "reg": "FCxFCBFL",
+  "field": "BFV",
+  "bits": "17",
+  "type": "rw",
+  "desc_en": "Boundary Flag Value Defines the logic value that replaces the compare result while the gate input is inactive (low) in lock mode (see also bitfield GTMODE in register FCxFCCTRL)",
+  "coding_en": []
+ },
+ {
+  "reg": "FCxFCBFL",
+  "field": "BFLNP",
+  "bits": "27:24",
+  "type": "rw",
+  "desc_en": "Boundary Flag Node Pointer Note: For shared service request lines see common groups in the product-specific appendix. Not listed combinations are reserved.",
+  "coding_en": [
+   "0H Select common boundary flag output 0",
+   "…",
+   "3H Select common boundary flag output 3",
+   "4H Select shared service request line 0",
+   "…",
+   "7H Select shared service request line 3",
+   "FH Disabled, no common output signal"
+  ]
+ },
+ {
+  "reg": "FCxFCBFL",
+  "field": "FCR",
+  "bits": "28",
+  "type": "rh",
+  "desc_en": "Fast Compare Result Indicates the last generated compare result Note: If the input signal equals the reference value the analog comparator will return either \"above\" or \"below\".",
+  "coding_en": [
+   "0B Signal level below reference value",
+   "1B Signal level above reference value"
+  ]
+ },
+ {
+  "reg": "FCxFCBFL",
+  "field": "VF",
+  "bits": "31",
+  "type": "rh",
+  "desc_en": "Valid Flag Indicates a new result in bit FCR. Note: Bit VF is automatically cleared upon reading register FCxFCBFL.",
+  "coding_en": [
+   "0B No new result available",
+   "1B Bit FCR has been updated with new value and has not yet been read"
+  ]
+ },
+ {
+  "reg": "GxRCRy",
+  "field": "DRCTR",
+  "bits": "19:16",
+  "type": "rw",
+  "desc_en": "Data Reduction Control Defines how result values are stored/accumulated in this register for the final result. The data reduction counter DRC can be loaded from this bitfield. The function of bitfield DRCTR is determined by bitfield DMM.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxRCRy",
+  "field": "DMM",
+  "bits": "21:20",
+  "type": "rw",
+  "desc_en": "Data Modification Mode See “Data Modification” on Page 101",
+  "coding_en": [
+   "00B Standard data reduction (accumulation)",
+   "01B Result filtering mode\nThe filter registers are cleared while bitfield DMM ≠ 01B.",
+   "10B Difference mode",
+   "11B Reserved"
+  ]
+ },
+ {
+  "reg": "GxRCRy",
+  "field": "WFR",
+  "bits": "24",
+  "type": "rw",
+  "desc_en": "Wait-for-Read Mode Enable",
+  "coding_en": [
+   "0B Overwrite mode",
+   "1B Wait-for-read mode enabled for this register"
+  ]
+ },
+ {
+  "reg": "GxRCRy",
+  "field": "FEN",
+  "bits": "26:25",
+  "type": "rw",
+  "desc_en": "FIFO Mode Enable",
+  "coding_en": [
+   "00B Separate result register",
+   "01B Part of a FIFO structure: copy each new valid result",
+   "10B Maximum mode: copy new result if bigger",
+   "11B Minimum mode: copy new result if smaller"
+  ]
+ },
+ {
+  "reg": "GxRCRy",
+  "field": "SRGEN",
+  "bits": "31",
+  "type": "rw",
+  "desc_en": "Service Request Generation Enable",
+  "coding_en": [
+   "0B No service request",
+   "1B Service request after a result event"
+  ]
+ },
+ {
+  "reg": "GxRESy",
+  "field": "RESULT",
+  "bits": "15:0",
+  "type": "rwh",
+  "desc_en": "Result of Most Recent Conversion The position of the result bits within this bitfield depends on the configured operating mode. Refer to Section 32.10.2. Bitfield RESULT is writeable by the application to set the initial value for min/max detection.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxRESy",
+  "field": "DRC",
+  "bits": "19:16",
+  "type": "rh",
+  "desc_en": "Data Reduction Counter Indicates the number of values still to be accumulated for the final result. The final result is available and valid flag VF is set when bitfield DRC becomes zero (by decrementing or by reload). See “Data Modification” on Page 101",
+  "coding_en": []
+ },
+ {
+  "reg": "GxRESy",
+  "field": "CHNR",
+  "bits": "24:20",
+  "type": "rh",
+  "desc_en": "Channel Number Indicates the channel number corresponding to the value in bitfield RESULT.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxRESy",
+  "field": "EMUX",
+  "bits": "27:25",
+  "type": "rh",
+  "desc_en": "External Multiplexer Setting Indicates the setting of the external multiplexer, corresponding to the value in bitfield RESULT. Note: Available in GxRES0 only. Use GxRES0 if EMUX information is required.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxRESy",
+  "field": "CRS",
+  "bits": "29:28",
+  "type": "rh",
+  "desc_en": "Converted Request Source Indicates the request source that as requested the conversion to which the result value in bitfield RESULT belongs.",
+  "coding_en": [
+   "00B Request source 0",
+   "01B Request source 1",
+   "10B Request source 2",
+   "11B Synchronized conversion"
+  ]
+ },
+ {
+  "reg": "GxRESy",
+  "field": "VF",
+  "bits": "31",
+  "type": "rh",
+  "desc_en": "Valid Flag Indicates a new result in bitfield RESULT. Note: Bit VF is automatically cleared upon reading register GxRESy.",
+  "coding_en": [
+   "0B No new result available",
+   "1B Bitfield RESULT has been updated with new result value and has\nnot yet been read"
+  ]
+ },
+ {
+  "reg": "GxRESDy",
+  "field": "RESULT",
+  "bits": "15:0",
+  "type": "rh",
+  "desc_en": "Result of Most Recent Conversion The position of the result bits within this bitfield depends on the configured operating mode. Refer to Section 32.10.2.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxRESDy",
+  "field": "DRC",
+  "bits": "19:16",
+  "type": "rh",
+  "desc_en": "Data Reduction Counter Indicates the number of values still to be accumulated for the final result. The final result is available and valid flag VF is set when bitfield DRC becomes zero (by decrementing or by reload). See “Data Modification” on Page 101",
+  "coding_en": []
+ },
+ {
+  "reg": "GxRESDy",
+  "field": "CHNR",
+  "bits": "24:20",
+  "type": "rh",
+  "desc_en": "Channel Number Indicates the channel number corresponding to the value in bitfield RESULT.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxRESDy",
+  "field": "EMUX",
+  "bits": "27:25",
+  "type": "rh",
+  "desc_en": "External Multiplexer Setting Indicates the setting of the external multiplexer, corresponding to the value in bitfield RESULT. Note: Available in GxRESD0 only. Use GxRESD0 if EMUX information is required.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxRESDy",
+  "field": "CRS",
+  "bits": "29:28",
+  "type": "rh",
+  "desc_en": "Converted Request Source Indicates the request source that as requested the conversion to which the result value in bitfield RESULT belongs.",
+  "coding_en": [
+   "00B Request source 0",
+   "01B Request source 1",
+   "10B Request source 2",
+   "11B Synchronized conversion"
+  ]
+ },
+ {
+  "reg": "GxRESDy",
+  "field": "VF",
+  "bits": "31",
+  "type": "rh",
+  "desc_en": "Valid Flag Indicates a new result in bitfield RESULT.",
+  "coding_en": [
+   "0B No new result available",
+   "1B Bitfield RESULT has been updated with new result value and has\nnot yet been read (via GxRESy)"
+  ]
+ },
+ {
+  "reg": "GLOBRCR",
+  "field": "DRCTR",
+  "bits": "19:16",
+  "type": "rw",
+  "desc_en": "Data Reduction Control Defines how result values are stored/accumulated in this register for the final result. The data reduction counter DRC can be loaded from this bitfield. Coding see “Function of Bitfield DRCTR” on Page 1011)",
+  "coding_en": [
+   "0H Data reduction disabled"
+  ]
+ },
+ {
+  "reg": "GLOBRCR",
+  "field": "WFR",
+  "bits": "24",
+  "type": "rw",
+  "desc_en": "Wait-for-Read Mode Enable Refer also to \"Wait-for-Read Mode\".",
+  "coding_en": [
+   "0B Overwrite mode",
+   "1B Wait-for-read mode enabled for this register ###"
+  ]
+ },
+ {
+  "reg": "GLOBRCR",
+  "field": "SRGEN",
+  "bits": "31",
+  "type": "rw",
+  "desc_en": "Service Request Generation Enable",
+  "coding_en": [
+   "0B No service request",
+   "1B Service request after a result event"
+  ]
+ },
+ {
+  "reg": "GLOBRES",
+  "field": "RESULT",
+  "bits": "15:0",
+  "type": "rwh",
+  "desc_en": "Result of most recent conversion The position of the result bits within this bitfield depends on the configured operating mode. Refer to Section 32.10.2.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBRES",
+  "field": "GNR",
+  "bits": "19:16",
+  "type": "rh",
+  "desc_en": "Group Number Indicates the group to which the channel number in bitfield CHNR refers.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBRES",
+  "field": "CHNR",
+  "bits": "24:20",
+  "type": "rh",
+  "desc_en": "Channel Number Indicates the channel number corresponding to the value in bitfield RESULT.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBRES",
+  "field": "EMUX",
+  "bits": "27:25",
+  "type": "rh",
+  "desc_en": "External Multiplexer Setting Indicates the setting of the external multiplexer, corresponding to the value in bitfield RESULT.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBRES",
+  "field": "CRS",
+  "bits": "29:28",
+  "type": "rh",
+  "desc_en": "Converted Request Source Indicates the request source that as requested the conversion to which the result value in bitfield RESULT belongs.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBRES",
+  "field": "VF",
+  "bits": "31",
+  "type": "rwh",
+  "desc_en": "Valid Flag Indicates a new result in bitfield RESULT.",
+  "coding_en": [
+   "0B No new valid data available\nWrite access: No effect",
+   "1B Bitfield RESULT contains valid data and has not yet been read\nWrite access: Clear this valid flag and the data reduction counter\n(overrides a hardware set action)"
+  ]
+ },
+ {
+  "reg": "GLOBRESD",
+  "field": "RESULT",
+  "bits": "15:0",
+  "type": "rh",
+  "desc_en": "Result of most recent conversion The position of the result bits within this bitfield depends on the configured operating mode. Refer to Section 32.10.2.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBRESD",
+  "field": "GNR",
+  "bits": "19:16",
+  "type": "rh",
+  "desc_en": "Group Number Indicates the group to which the channel number in bitfield CHNR refers.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBRESD",
+  "field": "CHNR",
+  "bits": "24:20",
+  "type": "rh",
+  "desc_en": "Channel Number Indicates the channel number corresponding to the value in bitfield RESULT.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBRESD",
+  "field": "EMUX",
+  "bits": "27:25",
+  "type": "rh",
+  "desc_en": "External Multiplexer Setting Indicates the setting of the external multiplexer, corresponding to the value in bitfield RESULT.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBRESD",
+  "field": "CRS",
+  "bits": "29:28",
+  "type": "rh",
+  "desc_en": "Converted Request Source Indicates the request source that as requested the conversion to which the result value in bitfield RESULT belongs.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBRESD",
+  "field": "VF",
+  "bits": "31",
+  "type": "rh",
+  "desc_en": "Valid Flag Indicates a new result in bitfield RESULT.",
+  "coding_en": [
+   "0B No new valid data available",
+   "1B Bitfield RESULT contains valid data and has not yet been read"
+  ]
+ },
+ {
+  "reg": "GxVFR",
+  "field": "VFy (y=0-15)",
+  "bits": "y",
+  "type": "rwh",
+  "desc_en": "Valid Flag of Result Register x Indicates a new result in bitfield RESULT.",
+  "coding_en": [
+   "0B No new valid data available\nWrite access: No effect",
+   "1B Result register x contains valid data and has not yet been read\nWrite access: Clear this valid flag and bitfield DRC in register\nGxRESy (overrides a hardware set action)."
+  ]
+ },
+ {
+  "reg": "GxSYNCTR",
+  "field": "STSEL",
+  "bits": "1:0",
+  "type": "rw",
+  "desc_en": "Start Selection Controls the synchronization mechanism of the ADC kernel. Note: Control inputs CIx see Figure 272, connected kernels see product-specific appendix.",
+  "coding_en": [
+   "00B Kernel is synchronization master\nUse own bitfield GxARBCFG.ANONC.",
+   "01B Kernel is synchronization slave\nControl information from input CI1.",
+   "10B Kernel is synchronization slave\nControl information from input CI2.",
+   "11B Kernel is synchronization slave\nControl information from input CI3."
+  ]
+ },
+ {
+  "reg": "GxSYNCTR",
+  "field": "EVALRi (i=1-3)",
+  "bits": "i+3",
+  "type": "rw",
+  "desc_en": "Evaluate Ready Input Ri Enables the ready input signal for a kernel of a synchronization group.",
+  "coding_en": [
+   "0B No ready input control",
+   "1B Ready input Ri is considered\nfor the start of a parallel conversion of this synchronization group"
+  ]
+ },
+ {
+  "reg": "GLOBTF",
+  "field": "CDCH",
+  "bits": "3:0",
+  "type": "rw",
+  "desc_en": "Conversion Diagnostics Channel Defines the channel number to be used for diagnostic conversions. Applies to MDPD, MDPU.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBTF",
+  "field": "CDGR",
+  "bits": "7:4",
+  "type": "rw",
+  "desc_en": "Conversion Diagnostics Group Defines the group number to be used for diagnostic conversions. Applies to all test functions of primary and secondary groups.",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBTF",
+  "field": "CDEN",
+  "bits": "8",
+  "type": "rw",
+  "desc_en": "Converter Diagnostics Enable",
+  "coding_en": [
+   "0B All diagnostic pull devices are disconnected",
+   "1B Diagnostic pull devices connected as selected by bitfield CDSEL"
+  ]
+ },
+ {
+  "reg": "GLOBTF",
+  "field": "CDSEL",
+  "bits": "10:9",
+  "type": "rw",
+  "desc_en": "Converter Diagnostics Pull-Devices Select",
+  "coding_en": [
+   "00B Connected to VDDM",
+   "01B Connected to VSSM",
+   "10B Connected to 1/2 VDDM",
+   "11B Connected to 2/3rd VDDM"
+  ]
+ },
+ {
+  "reg": "GLOBTF",
+  "field": "CDWC",
+  "bits": "15",
+  "type": "w",
+  "desc_en": "Write Control for Conversion Diagnostics",
+  "coding_en": [
+   "0B No write access to parameters",
+   "1B Bitfields CDSEL, CDEN, CDGR, CDCH can be written"
+  ]
+ },
+ {
+  "reg": "GLOBTF",
+  "field": "PDD",
+  "bits": "16",
+  "type": "rw",
+  "desc_en": "Pull-Down Diagnostics Enable Note: Channels with pull-down diagnostics device are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The pull-down diagnostics device is active"
+  ]
+ },
+ {
+  "reg": "GLOBTF",
+  "field": "MDPD",
+  "bits": "17",
+  "type": "rw",
+  "desc_en": "Multiplexer Diagnostics Pull-Down-Devices Enable Connecting combinations of pull-up and/or pull-down devices generate various loads for testing. Note: Channels with pull-down diagnostics device are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The respective pull-down device is active"
+  ]
+ },
+ {
+  "reg": "GLOBTF",
+  "field": "MDPU",
+  "bits": "18",
+  "type": "rw",
+  "desc_en": "Multiplexer Diagnostics Pull-Up-Devices Enable Connecting combinations of pull-up and/or pull-down devices generate various loads for testing. Note: Channels with pull-up diagnostics device are marked in the product-specific appendix.",
+  "coding_en": [
+   "0B Disconnected",
+   "1B The respective pull-up device is active"
+  ]
+ },
+ {
+  "reg": "GLOBTF",
+  "field": "MDWC",
+  "bits": "23",
+  "type": "w",
+  "desc_en": "Write Control for Multiplexer Diagnostics",
+  "coding_en": [
+   "0B No write access to parameters",
+   "1B Bitfields MDPD, MDPU, PDD can be written"
+  ]
+ },
+ {
+  "reg": "GLOBTE",
+  "field": "TFEP",
+  "bits": "7:0",
+  "type": "rw",
+  "desc_en": "Test Function Enable, Primary Groups Each bit of this bitfield is associated with the corresponding group. 0: No test functions for group x sequences 1: Test functions can be activated by group x sequences",
+  "coding_en": []
+ },
+ {
+  "reg": "GLOBTE",
+  "field": "TFES",
+  "bits": "11:8",
+  "type": "rw",
+  "desc_en": "Test Function Enable, Secondary Groups Each bit of this bitfield is associated with the corresponding group. 0: No test functions for group x sequences 1: Test functions can be activated by group x sequences",
+  "coding_en": []
+ },
+ {
+  "reg": "GxEMUXCTR",
+  "field": "EMUXSET",
+  "bits": "2:0",
+  "type": "rw",
+  "desc_en": "External Multiplexer Start Selection Defines the initial selection for the external multiplexer.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxEMUXCTR",
+  "field": "EMUXMODE",
+  "bits": "6:4",
+  "type": "rw",
+  "desc_en": "External Multiplexer Mode Not listed combinations are reserved.1) 000B Software control (no hardware action) 001B Steady mode (use EMUXSET value) 010B Single-step mode2) 011B Sequence mode 100B Block mode",
+  "coding_en": []
+ },
+ {
+  "reg": "GxEMUXCTR",
+  "field": "EMXCOD",
+  "bits": "12",
+  "type": "rw",
+  "desc_en": "External Multiplexer Coding Scheme",
+  "coding_en": [
+   "0B Output the channel number in binary code",
+   "1B Output the channel number in Gray code"
+  ]
+ },
+ {
+  "reg": "GxEMUXCTR",
+  "field": "EMXST",
+  "bits": "13",
+  "type": "rw",
+  "desc_en": "External Multiplexer Sample Time Control",
+  "coding_en": [
+   "0B Use STCE whenever the external channel selection changes",
+   "1B Use STCE for each conversion of an external channel"
+  ]
+ },
+ {
+  "reg": "GxEMUXCTR",
+  "field": "EMXCSS",
+  "bits": "14",
+  "type": "rw",
+  "desc_en": "External Multiplexer Channel Selection Style",
+  "coding_en": [
+   "0B Channel number\nBitfield EMUXCH selects an arbitrary channel",
+   "1B Channel enable\nEach bit of bitfield EMUXCH selects the associated channel for\nEMUX control"
+  ]
+ },
+ {
+  "reg": "GxEMUXCTR",
+  "field": "EMXWC",
+  "bits": "15",
+  "type": "w",
+  "desc_en": "Write Control for EMUX Configuration",
+  "coding_en": [
+   "0B No write access to EMUX cfg.",
+   "1B Bitfields EMXMODE, EMXCOD, EMXST, EMXCSS can be written"
+  ]
+ },
+ {
+  "reg": "GxEMUXCTR",
+  "field": "EMUXACT",
+  "bits": "18:16",
+  "type": "rh",
+  "desc_en": "External Multiplexer Actual Selection Defines the current value for the external multiplexer selection. This bitfield is loaded from bitfield EMUXSET and modified according to the operating mode selected by bitfield EMUXMODE.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxEMUXCTR",
+  "field": "EMUXCCB",
+  "bits": "24:20",
+  "type": "rw",
+  "desc_en": "External Multiplexer Channel Selection for Block Mode Defines the channel that switches EMUXACT when converted. In block mode, all EMUX channels use the same control value.",
+  "coding_en": []
+ },
+ {
+  "reg": "GxEMUXCS",
+  "field": "EMUXCH",
+  "bits": "15:0",
+  "type": "rw",
+  "desc_en": "External Multiplexer Channel Select Defines the channel(s) to which the external multiplexer control is applied. EMXCSS = 0: Channel number the lower 5 bits select an arbitrary channel (valid numbers are limited by the number of available channels, unused bits shall be 0) EMXCSS = 1: Channel enable each bit enables the associated channel (multiple channels can be selected/enabled)",
+  "coding_en": []
+ },
+ {
+  "reg": "EMUXSEL",
+  "field": "EMUXGRP0",
+  "bits": "3:0",
+  "type": "rw",
+  "desc_en": "External Multiplexer Group for Interface 0 Defines the group whose external multiplexer control signals are routed to EMUX interface 0 (pins EMUX0x).",
+  "coding_en": []
+ },
+ {
+  "reg": "EMUXSEL",
+  "field": "EMUXGRP1",
+  "bits": "7:4",
+  "type": "rw",
+  "desc_en": "External Multiplexer Group for Interface 1 Defines the group whose external multiplexer control signals are routed to EMUX interface 1 (pins EMUX1x).",
+  "coding_en": []
+ },
+ {
+  "reg": "GxSEFLAG",
+  "field": "SEVi (i=0-2)",
+  "bits": "i",
+  "type": "rwh",
+  "desc_en": "Source Event i",
+  "coding_en": [
+   "0B No source event",
+   "1B A source event has occurred"
+  ]
+ },
+ {
+  "reg": "GxSEFCLR",
+  "field": "SEVi (i=0-2)",
+  "bits": "i",
+  "type": "w",
+  "desc_en": "Clear Source Event i",
+  "coding_en": [
+   "0B No action",
+   "1B Clear the source event flag in GxSEFLAG"
+  ]
+ },
+ {
+  "reg": "GxSEVNP",
+  "field": "SEViNP (i=0-2)",
+  "bits": "4*i+3:4*i",
+  "type": "rw",
+  "desc_en": "Service Request Node Pointer Source Event i Routes the corresponding event trigger to one of the service request lines (nodes). Note: For shared service request lines see common groups in the product-specific appendix. Not listed combinations are reserved.",
+  "coding_en": [
+   "0H Select service request line 0 of group x",
+   "…",
+   "3H Select service request line 3 of group x",
+   "4H Select shared service request line 0",
+   "…",
+   "7H Select shared service request line 3",
+   "FH No service request line selected"
+  ]
+ },
+ {
+  "reg": "GxCEFLAG",
+  "field": "CEVy (y=0-15)",
+  "bits": "y",
+  "type": "rwh",
+  "desc_en": "Channel Event for Channel y",
+  "coding_en": [
+   "0B No channel event",
+   "1B A channel event has occurred"
+  ]
+ },
+ {
+  "reg": "GxCEFLAG",
+  "field": "CEVy (y=0-7)",
+  "bits": "y",
+  "type": "rwh",
+  "desc_en": "Channel Event for Channel y",
+  "coding_en": [
+   "0B No channel event",
+   "1B A channel event has occurred"
+  ]
+ },
+ {
+  "reg": "GxCEFCLR",
+  "field": "CEVy (y=0-15)",
+  "bits": "y",
+  "type": "w",
+  "desc_en": "Clear Channel Event for Channel y",
+  "coding_en": [
+   "0B No action",
+   "1B Clear the channel event flag in GxCEFLAG"
+  ]
+ },
+ {
+  "reg": "GxCEFCLR",
+  "field": "CEVy (y=0-7)",
+  "bits": "y",
+  "type": "w",
+  "desc_en": "Clear Channel Event for Channel y",
+  "coding_en": [
+   "0B No action",
+   "1B Clear the channel event flag in GxCEFLAG"
+  ]
+ },
+ {
+  "reg": "GxCEVNP0",
+  "field": "CEViNP (i=0-7)",
+  "bits": "4*i+3:4*i",
+  "type": "rw",
+  "desc_en": "Service Request Node Pointer Channel Event i Routes the corresponding event trigger to one of the service request lines (nodes). Note: For shared service request lines see common groups in the product-specific appendix. Not listed combinations are reserved.",
+  "coding_en": [
+   "0H Select service request line 0 of group x",
+   "…",
+   "3H Select service request line 3 of group x",
+   "4H Select shared service request line 0",
+   "…",
+   "7H Select shared service request line 3"
+  ]
+ },
+ {
+  "reg": "GxCEVNP1",
+  "field": "CEViNP (i=8-15)",
+  "bits": "4*i-29:4*i-32",
+  "type": "rw",
+  "desc_en": "Service Request Node Pointer Channel Event i Routes the corresponding event trigger to one of the service request lines (nodes).",
+  "coding_en": [
+   "0H Select service request line 0 of group x",
+   "…",
+   "3H Select service request line 3 of group x",
+   "4H Select shared service request line 0",
+   "…",
+   "7H Select shared service request line 3"
+  ]
+ },
+ {
+  "reg": "GxREFLAG",
+  "field": "REVy (y=0-15)",
+  "bits": "y",
+  "type": "rwh",
+  "desc_en": "Result Event for Result Register y",
+  "coding_en": [
+   "0B No result event",
+   "1B New result was stored in register GxRESy"
+  ]
+ },
+ {
+  "reg": "GxREFCLR",
+  "field": "REVy (y=0-15)",
+  "bits": "y",
+  "type": "w",
+  "desc_en": "Clear Result Event for Result Register y",
+  "coding_en": [
+   "0B No action",
+   "1B Clear the result event flag in GxREFLAG"
+  ]
+ },
+ {
+  "reg": "GxREVNP0",
+  "field": "REViNP (i=0-7)",
+  "bits": "4*i+3:4*i",
+  "type": "rw",
+  "desc_en": "Service Request Node Pointer Result Event i Routes the corresponding event trigger to one of the service request lines (nodes).",
+  "coding_en": [
+   "0H Select service request line 0 of group x",
+   "…",
+   "3H Select service request line 3 of group x",
+   "4H Select shared service request line 0",
+   "…",
+   "7H Select shared service request line 3"
+  ]
+ },
+ {
+  "reg": "GxREVNP1",
+  "field": "REViNP (i=8-15)",
+  "bits": "4*i-29:4*i-32",
+  "type": "rw",
+  "desc_en": "Service Request Node Pointer Result Event i Routes the corresponding event trigger to one of the service request lines (nodes).",
+  "coding_en": [
+   "0H Select service request line 0 of group x",
+   "…",
+   "3H Select service request line 3 of group x",
+   "4H Select shared service request line 0",
+   "…",
+   "7H Select shared service request line 3"
+  ]
+ },
+ {
+  "reg": "GLOBEFLAG",
+  "field": "REVGLB",
+  "bits": "8",
+  "type": "rwh",
+  "desc_en": "Global Result Event",
+  "coding_en": [
+   "0B No result event",
+   "1B New result was stored in register GLOBRES"
+  ]
+ },
+ {
+  "reg": "GLOBEFLAG",
+  "field": "REVGLBCLR",
+  "bits": "24",
+  "type": "w",
+  "desc_en": "Clear Global Result Event",
+  "coding_en": [
+   "0B No action",
+   "1B Clear the result event flag REVGLB"
+  ]
+ },
+ {
+  "reg": "GLOBEVNP",
+  "field": "REV0NP",
+  "bits": "19:16",
+  "type": "rw",
+  "desc_en": "Service Request Node Pointer Global Result Routes the corresponding event trigger to one of the service request lines (nodes). Note: For shared service request lines see common groups in the product-specific appendix. Not listed combinations are reserved.",
+  "coding_en": [
+   "0H Select shared service request line 0 of common service request\ngroup 0",
+   "…",
+   "3H Select shared service request line 3 of common service request\ngroup 0",
+   "4H Select shared service request line 0 of common service request\ngroup 1",
+   "…",
+   "7H Select shared service request line 3 of common service request\ngroup 1"
+  ]
+ },
+ {
+  "reg": "GxSRACT",
+  "field": "AGSRy (y=0-3)",
+  "bits": "y",
+  "type": "w",
+  "desc_en": "Activate Group Service Request Node y",
+  "coding_en": [
+   "0B No action",
+   "1B Activate the associated service request line"
+  ]
+ },
+ {
+  "reg": "GxSRACT",
+  "field": "ASSRy (y=0-3)",
+  "bits": "y+8",
+  "type": "w",
+  "desc_en": "Activate Shared Service Request Node y",
+  "coding_en": [
+   "0B No action",
+   "1B Activate the associated service request line"
+  ]
+ }
+]

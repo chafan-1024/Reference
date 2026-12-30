@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Office 临时文件
+~$*
+
+# Windows 保留设备名（在 Git Bash 里跑 CMD 写法的 `> nul` 会生成这种文件，git 打不开）
+nul
+
+# 编译中间产物（沿用原项目 ignore.conf）
+*.o
+*.d
+*.elf
+*.map
+*.lst
+*.mdf
+*.src
+
+# Plastic SCM 元数据
+.plastic/
+hidden_changes.conf
+ignore.conf

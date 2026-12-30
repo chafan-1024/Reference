@@ -1,0 +1,1917 @@
+term_en,term_zh,category,rule,notes,source_hint
+CompuMethod,CompuMethod,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p4
+CompuMethods,CompuMethods,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p57, p91"
+CompuScale,CompuScale,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p98, p112"
+CompuScales,CompuScales,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p91
+ApplicationDataType,ApplicationDataType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p4, p87"
+ApplicationDataTypes,ApplicationDataTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p76
+ApplicationPrimitiveDataType,ApplicationPrimitiveDataType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p32, p77"
+ApplicationPrimitiveDataTypes,ApplicationPrimitiveDataTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p76, p77"
+ApplicationCompositeDataType,ApplicationCompositeDataType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p79
+ApplicationCompositeDataTypes,ApplicationCompositeDataTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p79, p80"
+ApplicationRecordDataType,ApplicationRecordDataType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p79
+ApplicationRecordDataTypes,ApplicationRecordDataTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p79
+ApplicationArrayDataType,ApplicationArrayDataType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p79
+ApplicationArrayDataTypes,ApplicationArrayDataTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p79
+ApplicationArrayElement,ApplicationArrayElement,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p79
+ImplementationDataType,ImplementationDataType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p73, p84"
+ImplementationDataTypes,ImplementationDataTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p4, p81"
+DataType,DataType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p71, p137"
+DataTypes,DataTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p4, p78"
+DataTypeMapping,DataTypeMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p138
+DataTypeMappingSet,DataTypeMappingSet,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p87, p138"
+DataTypeMappingSets,DataTypeMappingSets,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p71, p87"
+DataTypeElement,DataTypeElement,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p84
+IncludedDataTypeSet,IncludedDataTypeSet,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p120
+SwBaseType,SwBaseType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p73
+SwBaseTypes,SwBaseTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p85
+BaseType,BaseType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p85
+BaseTypes,BaseTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p4, p85"
+PlatformTypes,PlatformTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p691
+SwDataDefProps,SwDataDefProps,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p25
+SwDataDefPropsConditional,SwDataDefPropsConditional,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p25, p26"
+SwComponentType,SwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p203
+SwComponentTypes,SwComponentTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p494
+ApplicationSwComponentType,ApplicationSwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p384
+ApplicationSwComponent,ApplicationSwComponent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p24, p420"
+ApplicationComponentType,ApplicationComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p187
+AtomicSwComponentType,AtomicSwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p145, p148"
+AtomicSwComponentTypes,AtomicSwComponentTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p141
+CompositionSwComponentType,CompositionSwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p166
+CompositionSwComponentTypes,CompositionSwComponentTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p166, p494"
+ServiceSwComponentType,ServiceSwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p384
+ServiceProxySwComponentType,ServiceProxySwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p352
+ComplexDeviceDriverSwComponentType,ComplexDeviceDriverSwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p384
+EcuAbstractionSwComponentType,EcuAbstractionSwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p384
+NvBlockSwComponentType,NvBlockSwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p384
+NvBlockSwComponentTypes,NvBlockSwComponentTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p141
+SensorActuatorSwComponentType,SensorActuatorSwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p384
+ParameterSwComponentType,ParameterSwComponentType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p352
+SwComponentPrototype,SwComponentPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p193, p194"
+SwComponentPrototypes,SwComponentPrototypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p494
+SwComposition,SwComposition,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+SwCompositionType,SwCompositionType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p701
+RootSwCompositionPrototype,RootSwCompositionPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p341, p350"
+RootSwCompositionType,RootSwCompositionType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p393
+RootSwComposition,RootSwComposition,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p565
+ComponentPrototype,ComponentPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p203
+ComponentPrototypes,ComponentPrototypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p501
+CompositionSwPrototype,CompositionSwPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p500
+SubComposition,SubComposition,autosar_metamodel,keep_en,保留英文原样；与文档中的 Sub-Composition 指同一概念；前者是元模型元素名，保留英文原样,p542
+PortPrototype,PortPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名。文档正文多以子类形式出现（PPortPrototype / RPortPrototype / PRPortPrototype）或带空格的 “Port Prototype”（见 p391、目录 p8），均保留英文原样,p160
+PortPrototypes,PortPrototypes,autosar_metamodel,keep_en,保留英文原样；文档中亦写作小写开头的 portPrototypes（见 p166/167）；均保留英文原样,p166
+PPortPrototype,PPortPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p155, p396"
+RPortPrototype,RPortPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p145, p400"
+PRPortPrototype,PRPortPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p396
+SwConnector,SwConnector,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p176
+SwConnectors,SwConnectors,autosar_metamodel,keep_en,保留英文原样；ECU Extract 章节中的复数形式；保留英文原样,p8
+PortInterface,PortInterface,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p378
+PortInterfaces,PortInterfaces,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p155, p561"
+PortInterfaceMappingSet,PortInterfaceMappingSet,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p8
+ClientServerInterface,ClientServerInterface,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p176, p396"
+ModeSwitchInterface,ModeSwitchInterface,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p396
+TriggerInterface,TriggerInterface,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p396
+SwcInternalBehavior,SwcInternalBehavior,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p187
+BswInternalBehavior,BswInternalBehavior,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p187
+InternalBehavior,InternalBehavior,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p183
+SwcToImplMapping,SwcToImplMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p393
+SwcToImplMappings,SwcToImplMappings,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p615
+SwcToEcuMapping,SwcToEcuMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p345, p353"
+SwcToECUMapping,SwcToECUMapping,autosar_metamodel,keep_en,保留英文原样；文档中的大小写变体，与 SwcToEcuMapping 同指；两者均保留英文原样,p413
+SWCToECUMapping,SWCToECUMapping,autosar_metamodel,keep_en,保留英文原样；文档中的全大写变体，与 SwcToEcuMapping 同指；两者均保留英文原样,p353
+SwcImplMapping,SwcImplMapping,autosar_metamodel,keep_en,保留英文原样；文档中与 SwcToImplMapping 并用的写法；保留英文原样,p399
+SystemMapping,SystemMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p350
+DataMapping,DataMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p393
+DataMappings,DataMappings,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p364
+MappingSets,MappingSets,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p4, p88"
+MappingType,MappingType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p607
+EventToTaskMapping,EventToTaskMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p5
+Entity2Task,Entity2Task,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p205, p212"
+Event2Task,Event2Task,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p205
+RunnableToTaskMapping,RunnableToTaskMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p704
+RteEventToTaskMappingContainer,RteEventToTaskMappingContainer,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p203
+RteEvent,RteEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p570
+PositionInTask,PositionInTask,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p190
+EventToTask,EventToTask,autosar_metamodel,keep_en,保留英文原样；文档中与 EventToTaskMapping 并用的写法；保留英文原样,p194
+EOCExecutableEntityRef,EOCExecutableEntityRef,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p324, p332"
+EOCEventRef,EOCEventRef,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p327, p332"
+SenderReceiverToSignalMapping,SenderReceiverToSignalMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p399, p607"
+SenderReceiverToSignalGroupMapping,SenderReceiverToSignalGroupMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p399
+SenderReceiverCompositeElementToSignalMapping,SenderReceiverCompositeElementToSignalMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p607
+ClientServerToSignalMapping,ClientServerToSignalMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p399
+ClientServerInterfaceMapping,ClientServerInterfaceMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p177
+ClientServerOperationMapping,ClientServerOperationMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p177
+DataPrototypeMapping,DataPrototypeMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p177
+TriggerToSignalMapping,TriggerToSignalMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p399, p607"
+ServiceNeeds,ServiceNeeds,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p141, p148"
+NvBlockNeeds,NvBlockNeeds,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p375
+NvBlockServiceNeeds,NvBlockServiceNeeds,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p377
+SwcNvBlockNeeds,SwcNvBlockNeeds,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p183
+NvBlockDescriptor,NvBlockDescriptor,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p369, p377"
+NvBlockDataMapping,NvBlockDataMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p378
+NvBlockComponent,NvBlockComponent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p377
+NVBlock,NVBlock,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p7, p368"
+NVBlockNeeds,NVBlockNeeds,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p368, p375"
+NvData,NvData,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p171
+NvDataPort,NvDataPort,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p376
+EndToEndProtection,EndToEndProtection,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p7, p362"
+EndToEndProtectionSet,EndToEndProtectionSet,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p364
+EndToEndProtectionVariablePrototype,EndToEndProtectionVariablePrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p363
+PostBuildCriterion,PostBuildCriterion,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p62, p63"
+PostBuildCriterionValueSet,PostBuildCriterionValueSet,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p64
+PostBuildCriterionValuesSet,PostBuildCriterionValuesSet,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p64
+PredefinedVariant,PredefinedVariant,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p61, p64"
+PreDefinedVariants,PreDefinedVariants,autosar_metamodel,keep_en,保留英文原样；AR Explorer 模板分组中的写法，与 PredefinedVariant 同指；保留英文原样,p24
+VariationPoint,VariationPoint,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p69, p422"
+SystemConstant,SystemConstant,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p62
+SystemConstants,SystemConstants,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p24, p63"
+SystemConstantValueSet,SystemConstantValueSet,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p63
+SystemConstantValueSets,SystemConstantValueSets,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+SwSystemConstant,SwSystemConstant,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p61, p64"
+SwSystemConstantValueSet,SwSystemConstantValueSet,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p63, p64"
+EcucPostBuildVariant,EcucPostBuildVariant,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p61
+EcucPostBuildVariantRef,EcucPostBuildVariantRef,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p260
+EcucValueCollection,EcucValueCollection,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p24, p222"
+EcucModuleConfigurationValues,EcucModuleConfigurationValues,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+EcucPartition,EcucPartition,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p224, p510"
+EcucPartitions,EcucPartitions,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p509, p511"
+EcucPartitionCollection,EcucPartitionCollection,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p227
+EcucCore,EcucCore,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p510, p511"
+EcucCores,EcucCores,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p510
+EcucValues,EcucValues,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p677
+EcuInstance,EcuInstance,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p24, p353"
+EcuPartition,EcuPartition,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p5, p194"
+EcuPartitions,EcuPartitions,autosar_metamodel,keep_en,保留英文原样；文档中的复数形式；保留英文原样,"p192, p512"
+EcuTopLevelCompositionPrototype,EcuTopLevelCompositionPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p141, p142"
+EcuExtract,EcuExtract,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p182, p679"
+ECUExtract,ECUExtract,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p8, p407"
+ISignal,ISignal,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p26, p358"
+ISignalIPdu,ISignalIPdu,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p303, p304"
+ISignalMapping,ISignalMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p308
+IPduMapping,IPduMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p308
+MultiplexedIPdu,MultiplexedIPdu,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p305
+NmPdu,NmPdu,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p303
+NmCluster,NmCluster,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p313
+NmNode,NmNode,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p314
+NmEcu,NmEcu,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p313
+NmConfig,NmConfig,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p312, p313"
+TpNode,TpNode,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p312
+TpConnection,TpConnection,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p312
+PhysicalChannel,PhysicalChannel,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p310
+CanCluster,CanCluster,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p449
+J1939Cluster,J1939Cluster,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p449
+SignalGroup,SignalGroup,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p301, p364"
+SignalGroups,SignalGroups,autosar_metamodel,keep_en,保留英文原样；文档中的复数形式；保留英文原样,p301
+SystemSignal,SystemSignal,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p358
+SystemGroupSignal,SystemGroupSignal,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p358
+ComSignal,ComSignal,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p358
+ComGroupSignal,ComGroupSignal,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p358
+FrameMapping,FrameMapping,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p308
+CANID,CANID,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（亦见 p468 界面字段 CANID）；保留英文原样,"p468, p469"
+FlatMap,FlatMap,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p8
+FlatInstanceDescriptor,FlatInstanceDescriptor,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p400
+FlatInstanceDescriptors,FlatInstanceDescriptors,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p393, p401"
+FlatMapDescriptors,FlatMapDescriptors,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p393
+FlatView,FlatView,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p286, p396"
+HwCategory,HwCategory,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+HwElement,HwElement,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+HwType,HwType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+FMFeature,FMFeature,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+FMFeatureMap,FMFeatureMap,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+FMFeatureModel,FMFeatureModel,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+ViewMap,ViewMap,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+SystemTiming,SystemTiming,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+ECUTiming,ECUTiming,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+SWCTiming,SWCTiming,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+OsTask,OsTask,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p179, p180"
+OSTask,OSTask,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p182, p189"
+OsTasks,OsTasks,autosar_metamodel,keep_en,保留英文原样；文档中的复数形式；保留英文原样,p193
+OsApplication,OsApplication,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p179, p229"
+OsApplications,OsApplications,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p191, p192"
+OsAppMode,OsAppMode,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p185
+OSDEFAULTAPPMODE,OSDEFAULTAPPMODE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p185
+CoreDefinition,CoreDefinition,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p179, p230"
+OsTaskAccessingApplication,OsTaskAccessingApplication,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p510
+BswModuleDescription,BswModuleDescription,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p24, p193"
+BswModuleImplementation,BswModuleImplementation,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+BswModuleEntry,BswModuleEntry,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p24
+BswImplementation,BswImplementation,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p5, p186"
+RteBswModuleInstance,RteBswModuleInstance,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p186
+RteSwComponentInstance,RteSwComponentInstance,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p203
+RteSwInstance,RteSwInstance,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p183
+SwInstance,SwInstance,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p182
+ModuleInstance,ModuleInstance,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p182
+ArPackage,ArPackage,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p75, p676"
+ARPackage,ARPackage,autosar_metamodel,keep_en,保留英文原样；文档中的大写变体，与 ArPackage 同指；两者均保留英文原样,"p52, p55"
+ARFile,ARFile,autosar_metamodel,keep_en,保留英文原样；文档中的大写变体，与 ArFile 同指；两者均保留英文原样,p152
+ArFile,ArFile,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p152
+ARElement,ARElement,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p56, p578"
+ARRoot,ARRoot,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p52
+SubPackage,SubPackage,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p561
+ShortName,ShortName,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p27, p56"
+LongName,LongName,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p62
+ObjectType,ObjectType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p447
+InstanceRef,InstanceRef,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p42, p350"
+ComponentInSystemInstanceRef,ComponentInSystemInstanceRef,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p341
+VariableDataPrototype,VariableDataPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p148, p401"
+ParameterDataPrototype,ParameterDataPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p400, p401"
+DataPrototype,DataPrototype,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p399
+DataElement,DataElement,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,"p362, p363"
+DataElements,DataElements,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p354
+DataElementPrototypes,DataElementPrototypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p529
+OperationInvokedEvent,OperationInvokedEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p127
+SwcModeSwitchEvent,SwcModeSwitchEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p127
+SwcModeManagerErrorEvent,SwcModeManagerErrorEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p127
+DataSendCompletedEvent,DataSendCompletedEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p129
+DataRecieveErrorEvent,DataRecieveErrorEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p127
+DataRecievedEvent,DataRecievedEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p127
+DataWriteCompletedEvent,DataWriteCompletedEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p129
+ModeSwitchedAckEvent,ModeSwitchedAckEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p129
+ModeSwitchEvent,ModeSwitchEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p554
+InternalTriggerOccuredEvent,InternalTriggerOccuredEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p129
+ExternalTriggerOccuredEvent,ExternalTriggerOccuredEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p127
+AsynchronousServerCallReturnsEvent,AsynchronousServerCallReturnsEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p129
+CallbackInitMonitorForEvent,CallbackInitMonitorForEvent,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型元素名，禁止翻译/意译/自造译名,p160
+LINEAR,LINEAR,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值，释义为「线性」；作为枚举值一律保留英文，不译为中文。界面中的 “Linear CompuScale” 见 autosar_concept 条目,p91
+RAT_FUNC,RAT_FUNC,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,"p91, p107"
+TEXTTABLE,TEXTTABLE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值，释义为「文本表」；作为枚举值一律保留英文，不译为中文,"p91, p113"
+IDENTICAL,IDENTICAL,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,"p91, p101"
+BITFIELD_TEXTTABLE,BITFIELD_TEXTTABLE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,"p4, p116"
+SCALE_LINEAR,SCALE_LINEAR,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,"p4, p104"
+SCALE_LINEAR_AND_TEXTTABLE,SCALE_LINEAR_AND_TEXTTABLE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p4
+SCALE_RAT_FUNC,SCALE_RAT_FUNC,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,"p4, p109"
+SCALE_RATIONAL_AND_TEXTTABLE,SCALE_RATIONAL_AND_TEXTTABLE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,"p4, p111"
+TAB_NOINTP,TAB_NOINTP,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,"p4, p114"
+RATIONAL_AND_TEXTABLE,RATIONAL_AND_TEXTABLE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p91
+LINEAR_AND_TEXTTABLE,LINEAR_AND_TEXTTABLE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p91
+SCALE,SCALE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p91
+VALUE,VALUE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值；一律保留英文。普通叙述中的 Value 另见 general_tech 条目（译「值」）,p77
+MAP,MAP,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p77
+READ,READ,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p78
+WRITE,WRITE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p78
+ONLY,ONLY,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p78
+MEASUREMENT,MEASUREMENT,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值（p78 写作 MEASUREMENT-POINT）；一律保留英文。普通叙述中的 Measurement（p401 “Measurement and Calibration Spec”）另见 general_tech 条目（译「测量」）,p78
+POINT,POINT,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p78
+BOOLEAN,BOOLEAN,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p77
+STRING,STRING,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p77
+VAL_BLK,VAL_BLK,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p77
+COM_AXIS,COM_AXIS,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p77
+RES_AXIS,RES_AXIS,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p77
+CURVE,CURVE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p77
+UNION,UNION,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p84
+ARRAY,ARRAY,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p79
+STRUCTURE,STRUCTURE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p79
+ENUM,ENUM,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,"p446, p448"
+FIXED_LENGTH,FIXED_LENGTH,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p85
+VARIABLE_LENGTH,VARIABLE_LENGTH,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,"p85, p86"
+OPEN,OPEN,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p103
+CLOSED,CLOSED,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p103
+INFINITE,INFINITE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p103
+TRUE,TRUE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p607
+FALSE,FALSE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p607
+ACCESSIBLE,ACCESSIBLE,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p335
+STANDARD,STANDARD,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p448
+EXTENDED,EXTENDED,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型枚举值/属性取值，正文中不得译为中文,p448
+baseTypeSize,baseTypeSize,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p85
+maxBaseTypeSize,maxBaseTypeSize,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p85
+upperMultiplicity,upperMultiplicity,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p261
+lowerMultiplicity,lowerMultiplicity,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p261
+shortName,shortName,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p194
+compuScale,compuScale,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,"p91, p108"
+compuScales,compuScales,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p106
+compuMethod,compuMethod,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p96
+compuMethods,compuMethods,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p95
+dataTypes,dataTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p71
+dataTypeMappingSets,dataTypeMappingSets,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p88
+swBaseTypes,swBaseTypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p86
+portPrototypes,portPrototypes,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p167
+isSplitable,isSplitable,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p154
+isProvider,isProvider,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p153
+isRequestor,isRequestor,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p153
+isService,isService,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,"p157, p172"
+isSelfContained,isSelfContained,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p577
+initValue,initValue,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p28
+externalTriggeringPoints,externalTriggeringPoints,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p28
+mappingType,mappingType,autosar_metamodel,keep_en,保留英文原样；AUTOSAR 元模型属性名（小写开头），正文中不得译为中文,p607
+ISOLAR-A,ISOLAR-A,isolar_ui,keep_en,产品名，不译；全称 Integrated SOLution for AutosaR – Application Software（见 p15）,"p1, p15；上下文：“ISOLAR-A 10.3 Help Reference Manual”"
+ISOLAR-A.exe,ISOLAR-A.exe,isolar_ui,keep_en,保留英文原样；可执行文件名,"p595；上下文：“With Default settings D:\Proj_Location>ISOLAR-A.exe ""D:\Proj_Location\runtimeP”"
+AUTOSAR,AUTOSAR,isolar_ui,keep_en,组织与标准专有名词，不译；第 16 页给出全称 AUTomotive Open System ARchitecture,"p8, p268；上下文：“ure Project Creation Points to Remember AUTOSAR Model Update Introduction Crea”"
+AR,AR,isolar_ui,keep_en,AUTOSAR 的缩写（第 16 页缩写表）；AR Element、AR Package 等复合词中的 AR 保留英文,"p3, p25；上下文：“ronyms and Abbreviations ISOLAR-A Views AR Explorer AR Explorer Layout ADAPTIV”"
+ETAS,ETAS,isolar_ui,keep_en,公司名，不译,"p2, p703；上下文：“ended without special notification from ETAS GmbH. ETAS GmbH undertakes no fur”"
+AR Explorer,AR 浏览器,isolar_ui,translate,首现写作「AR 浏览器（AR Explorer）」，其后用中文；文档 2.1 节主视图；释义参考「AR 资源管理器」，按用户口径定名「浏览器」,"p3, p48"
+AR Explorer View,AR 浏览器视图,isolar_ui,translate,首现写作「AR 浏览器视图（AR Explorer View）」，其后用中文,p17
+AUTOSAR Explorer,AUTOSAR 浏览器,isolar_ui,translate,首现写作「AUTOSAR 浏览器（AUTOSAR Explorer）」，其后用中文,p27
+AUTOSAR Model Navigator,AUTOSAR 模型导航器,isolar_ui,translate,首现写作「AUTOSAR 模型导航器（AUTOSAR Model Navigator）」，其后用中文,p27
+Properties View,属性视图,isolar_ui,translate,首现写作「属性视图（Properties View）」，其后用中文,"p3, p28"
+Description view,描述视图,isolar_ui,translate,首现写作「描述视图（Description view）」，其后用中文；与 Description View 同指，统一此译名,"p23, p28"
+Description View,描述视图,isolar_ui,translate,首现写作「描述视图（Description View）」，其后用中文,"p3, p50"
+Documentation View,文档视图,isolar_ui,translate,首现写作「文档视图（Documentation View）」，其后用中文,p3
+Splitable Explorer,可拆分浏览器,isolar_ui,translate,首现写作「可拆分浏览器（Splitable Explorer）」，其后用中文；原文拼写即 Splitable（非 Splittable），中文名按用户口径,"p3, p52"
+Element Navigator,元素导航器,isolar_ui,translate,首现写作「元素导航器（Element Navigator）」，其后用中文,"p3, p57"
+Element Navigator View,元素导航器视图,isolar_ui,translate,首现写作「元素导航器视图（Element Navigator View）」，其后用中文,p57
+System Elements Navigator,系统元素导航器,isolar_ui,translate,首现写作「系统元素导航器（System Elements Navigator）」，其后用中文,p298
+Reference View,引用视图,isolar_ui,translate,首现写作「引用视图（Reference View）」，其后用中文,p31
+Problems Log,问题日志,isolar_ui,translate,首现写作「问题日志（Problems Log）」，其后用中文,p69
+Variant Overview,变体概览,isolar_ui,translate,首现写作「变体概览（Variant Overview）」，其后用中文,"p3, p61"
+Composition Overview,组合概览,isolar_ui,translate,首现写作「组合概览（Composition Overview）」，其后用中文,"p9, p494"
+Multicore Overview,多核概览,isolar_ui,translate,首现写作「多核概览（Multicore Overview）」，其后用中文,"p10, p510"
+System Graphical Overview,系统图形概览,isolar_ui,translate,首现写作「系统图形概览（System Graphical Overview）」，其后用中文,p10
+AutoSignal Overview Page,AutoSignal 概览页面,isolar_ui,translate,首现写作「AutoSignal 概览页面（AutoSignal Overview Page）」，其后用中文；AutoSignal 为功能名的一部分，保留英文,p10
+E2E Overview,E2E 概览,isolar_ui,translate,首现写作「E2E 概览（E2E Overview）」，其后用中文,p7
+Filesystem Navigator,文件系统导航器,isolar_ui,translate,首现写作「文件系统导航器（Filesystem Navigator）」，其后用中文；与 AR Explorer 并列的导航视图,p58
+Primary View,主视图,isolar_ui,translate,首现写作「主视图（Primary View）」，其后用中文,p17
+Generic Editor,通用编辑器,isolar_ui,translate,首现写作「通用编辑器（Generic Editor）」，其后用中文,p20
+Component Editor,组件编辑器,isolar_ui,translate,首现写作「组件编辑器（Component Editor）」，其后用中文,"p4, p368"
+Composition Editor,组合编辑器,isolar_ui,translate,首现写作「组合编辑器（Composition Editor）」，其后用中文,"p5, p162"
+RTE Editor,RTE 编辑器,isolar_ui,translate,首现写作「RTE 编辑器（RTE Editor）」，其后用中文,"p5, p180"
+RTE Mapping Editor,RTE 映射编辑器,isolar_ui,translate,首现写作「RTE 映射编辑器（RTE Mapping Editor）」，其后用中文,"p5, p179"
+RTE RunConfiguration Editor,RTE 运行配置编辑器,isolar_ui,translate,首现写作「RTE 运行配置编辑器（RTE RunConfiguration Editor）」，其后用中文,p6
+Align RTE Editor,对齐 RTE 编辑器,isolar_ui,translate,首现写作「对齐 RTE 编辑器（Align RTE Editor）」，其后用中文,"p6, p235"
+Task Mapping Editor,任务映射编辑器,isolar_ui,translate,首现写作「任务映射编辑器（Task Mapping Editor）」，其后用中文,p179
+Entity to Task Mapping Editor,实体到任务映射编辑器,isolar_ui,translate,首现写作「实体到任务映射编辑器（Entity to Task Mapping Editor）」，其后用中文,p179
+Mapping Editor,映射编辑器,isolar_ui,translate,首现写作「映射编辑器（Mapping Editor）」，其后用中文,"p5, p179"
+SWC To ECU Mapping Editor,SWC 到 ECU 映射编辑器,isolar_ui,translate,首现写作「SWC 到 ECU 映射编辑器（SWC To ECU Mapping Editor）」，其后用中文,p7
+System Data Mapping Editor,系统数据映射编辑器,isolar_ui,translate,首现写作「系统数据映射编辑器（System Data Mapping Editor）」，其后用中文,"p7, p354"
+System Editor,系统编辑器,isolar_ui,translate,首现写作「系统编辑器（System Editor）」，其后用中文,"p7, p298"
+Data dictionary Editor,数据字典编辑器,isolar_ui,translate,首现写作「数据字典编辑器（Data dictionary Editor）」，其后用中文；与 Data Dictionary Editor 同指，统一此译名,p4
+Data Dictionary Editor,数据字典编辑器,isolar_ui,translate,首现写作「数据字典编辑器（Data Dictionary Editor）」，其后用中文,"p74, p94"
+Service Needs Editor,服务需求编辑器,isolar_ui,translate,首现写作「服务需求编辑器（Service Needs Editor）」，其后用中文,p5
+ECU Partition Editor,ECU 分区编辑器,isolar_ui,translate,首现写作「ECU 分区编辑器（ECU Partition Editor）」，其后用中文,p5
+Execution Order Constraint Editor,执行顺序约束编辑器,isolar_ui,translate,首现写作「执行顺序约束编辑器（Execution Order Constraint Editor）」，其后用中文,"p7, p324"
+EndToEndProtection Configuration Editor,EndToEndProtection 配置编辑器,isolar_ui,translate,首现写作「EndToEndProtection 配置编辑器（EndToEndProtection Configuration Editor）」，其后用中文,"p7, p362"
+Variant Configuration Editor,变体配置编辑器,isolar_ui,translate,首现写作「变体配置编辑器（Variant Configuration Editor）」，其后用中文,"p6, p242"
+Nv Block Component Editor,NvBlock 组件编辑器,isolar_ui,translate,首现写作「NvBlock 组件编辑器（Nv Block Component Editor）」，其后用中文,p7
+NVBlock Component Editor,NVBlock 组件编辑器,isolar_ui,translate,首现写作「NVBlock 组件编辑器（NVBlock Component Editor）」，其后用中文,"p7, p368"
+ISOLAR-A Compare/Merge Editor,ISOLAR-A 比较/合并编辑器,isolar_ui,translate,首现写作「ISOLAR-A 比较/合并编辑器（ISOLAR-A Compare/Merge Editor）」，其后用中文,p6
+ISOLAR-A Compare Editor,ISOLAR-A 比较编辑器,isolar_ui,translate,首现写作「ISOLAR-A 比较编辑器（ISOLAR-A Compare Editor）」，其后用中文,"p268, p269"
+Merge Editor,合并编辑器,isolar_ui,translate,首现写作「合并编辑器（Merge Editor）」，其后用中文,"p6, p268"
+ThreePointMerge Editor,三点合并编辑器,isolar_ui,translate,首现写作「三点合并编辑器（ThreePointMerge Editor）」，其后用中文,p6
+DiffMerge Table based Editor,基于表格的 DiffMerge 编辑器,isolar_ui,translate,首现写作「基于表格的 DiffMerge 编辑器（DiffMerge Table based Editor）」，其后用中文,p9
+Diagnostic Extract Diff Analyzer,诊断提取差异分析器,isolar_ui,translate,首现写作「诊断提取差异分析器（Diagnostic Extract Diff Analyzer）」，其后用中文,p6
+New AR Element Creation,新建 AR 元素,isolar_ui,translate,首现写作「新建 AR 元素（New AR Element Creation）」，其后用中文,p25
+Create IB Dialog,创建 IB 对话框,isolar_ui,translate,首现写作「创建 IB 对话框（Create IB Dialog）」，其后用中文,p5
+Port Assignment Dialog,端口分配对话框,isolar_ui,translate,首现写作「端口分配对话框（Port Assignment Dialog）」，其后用中文,p5
+ServiceNeeds Configuration Dialog,ServiceNeeds 配置对话框,isolar_ui,translate,首现写作「ServiceNeeds 配置对话框（ServiceNeeds Configuration Dialog）」，其后用中文,p144
+Add Port Assignment Dialog,添加端口分配对话框,isolar_ui,translate,首现写作「添加端口分配对话框（Add Port Assignment Dialog）」，其后用中文,p144
+Service Ports Creation Dialog,服务端口创建对话框,isolar_ui,translate,首现写作「服务端口创建对话框（Service Ports Creation Dialog）」，其后用中文,"p151, p153"
+Variant Configuration Dialog,变体配置对话框,isolar_ui,translate,首现写作「变体配置对话框（Variant Configuration Dialog）」，其后用中文,"p6, p256"
+Configure Post-Build Variant,配置构建后变体,isolar_ui,translate,首现写作「配置构建后变体（Configure Post-Build Variant）」，其后用中文,p261
+Intelligent Delete Dialog,智能删除对话框,isolar_ui,translate,首现写作「智能删除对话框（Intelligent Delete Dialog）」，其后用中文,p10
+External Generator Run Configuration,外部生成器运行配置,isolar_ui,translate,首现写作「外部生成器运行配置（External Generator Run Configuration）」，其后用中文,p12
+EHP Dialog,EHP 对话框,isolar_ui,translate,首现写作「EHP 对话框（EHP Dialog）」，其后用中文,"p11, p578"
+Auto Signal Mapping Wizard,自动信号映射向导,isolar_ui,translate,首现写作「自动信号映射向导（Auto Signal Mapping Wizard）」，其后用中文,p10
+Sub-Composition wizard,子组合向导,isolar_ui,translate,首现写作「子组合向导（Sub-Composition wizard）」，其后用中文,p11
+System Extract Wizard,系统提取向导,isolar_ui,translate,首现写作「系统提取向导（System Extract Wizard）」，其后用中文,p8
+Report Generation Wizard,报告生成向导,isolar_ui,translate,首现写作「报告生成向导（Report Generation Wizard）」，其后用中文,p14
+Splitable Element Creation Wizard,可拆分元素创建向导,isolar_ui,translate,首现写作「可拆分元素创建向导（Splitable Element Creation Wizard）」，其后用中文,p3
+AR-Element creation dialog,AR 元素创建对话框,isolar_ui,translate,首现写作「AR 元素创建对话框（AR-Element creation dialog）」，其后用中文,p11
+Select Window,选择窗口,isolar_ui,translate,首现写作「选择窗口（Select Window）」，其后用中文,p52
+DataTypes Page,DataTypes 页面,isolar_ui,translate,首现写作「DataTypes 页面（DataTypes Page）」，其后用中文,"p4, p71"
+DataTypes Tab,DataTypes 选项卡,isolar_ui,translate,首现写作「DataTypes 选项卡（DataTypes Tab）」，其后用中文,p71
+ApplicationDataType Tab,ApplicationDataType 选项卡,isolar_ui,translate,首现写作「ApplicationDataType 选项卡（ApplicationDataType Tab）」，其后用中文,p4
+ImplementationDataTypes Tab,ImplementationDataTypes 选项卡,isolar_ui,translate,首现写作「ImplementationDataTypes 选项卡（ImplementationDataTypes Tab）」，其后用中文,p4
+BaseTypes Tab,BaseTypes 选项卡,isolar_ui,translate,首现写作「BaseTypes 选项卡（BaseTypes Tab）」，其后用中文,p4
+Non AR Category Tab,非 AR 类别选项卡,isolar_ui,translate,首现写作「非 AR 类别选项卡（Non AR Category Tab）」，其后用中文,p4
+MappingSets Tab,MappingSets 选项卡,isolar_ui,translate,首现写作「MappingSets 选项卡（MappingSets Tab）」，其后用中文,p4
+IRV Tab,IRV 选项卡,isolar_ui,translate,首现写作「IRV 选项卡（IRV Tab）」，其后用中文,p130
+CompuMethod Page,CompuMethod 页面,isolar_ui,translate,首现写作「CompuMethod 页面（CompuMethod Page）」，其后用中文,p91
+System Constants Page,系统常量页面,isolar_ui,translate,首现写作「系统常量页面（System Constants Page）」，其后用中文,"p6, p252"
+Post Build Criterion Page,构建后判据页面,isolar_ui,translate,首现写作「构建后判据页面（Post Build Criterion Page）」，其后用中文,"p6, p252"
+Componenet Prototype Filter Page,组件原型过滤页面,isolar_ui,translate,首现写作「组件原型过滤页面（Componenet Prototype Filter Page）」，其后用中文；原文拼写即 Componenet（笔误），中文名不含该笔误,p10
+AutoSignal Mapping Page,AutoSignal 映射页面,isolar_ui,translate,首现写作「AutoSignal 映射页面（AutoSignal Mapping Page）」，其后用中文；AutoSignal 为功能名的一部分，保留英文,p10
+Parameter Possible Values,参数可选值,isolar_ui,translate,首现写作「参数可选值（Parameter Possible Values）」，其后用中文,p611
+Component Prototype Section,组件原型区域,isolar_ui,translate,首现写作「组件原型区域（Component Prototype Section）」，其后用中文,"p170, p171"
+Source Component Prototype Section,源组件原型区域,isolar_ui,translate,首现写作「源组件原型区域（Source Component Prototype Section）」，其后用中文,p172
+Existing Connections Table,现有连接表格,isolar_ui,translate,首现写作「现有连接表格（Existing Connections Table）」，其后用中文,"p170, p171"
+Unmapped Table Section,未映射表格区域,isolar_ui,translate,首现写作「未映射表格区域（Unmapped Table Section）」，其后用中文,"p5, p231"
+Signal Mapping Computation Options Page,信号映射计算选项页面,isolar_ui,translate,首现写作「信号映射计算选项页面（Signal Mapping Computation Options Page）」，其后用中文,p10
+Composition Customization page,组合定制页面,isolar_ui,translate,首现写作「组合定制页面（Composition Customization page）」，其后用中文,p14
+Preference Page,首选项页面,isolar_ui,translate,首现写作「首选项页面（Preference Page）」，其后用中文,p9
+File Merge preferences,文件合并首选项,isolar_ui,translate,首现写作「文件合并首选项（File Merge preferences）」，其后用中文,"p9, p476"
+RTE Configuration,RTE 配置,isolar_ui,translate,首现写作「RTE 配置（RTE Configuration）」，其后用中文,"p177, p235"
+Show In AUTOSAR Explorer,在 AUTOSAR 浏览器中显示,isolar_ui,translate,首现写作「在 AUTOSAR 浏览器中显示（Show In AUTOSAR Explorer）」，其后用中文,p27
+Show in AR Explorer,在 AR 浏览器中显示,isolar_ui,translate,首现写作「在 AR 浏览器中显示（Show in AR Explorer）」，其后用中文,p58
+Show in Filesystem Navigator,在文件系统导航器中显示,isolar_ui,translate,首现写作「在文件系统导航器中显示（Show in Filesystem Navigator）」，其后用中文,p58
+Show Abstraction Group Only,仅显示抽象分组,isolar_ui,translate,首现写作「仅显示抽象分组（Show Abstraction Group Only）」，其后用中文,p37
+Show Abstraction Group,显示抽象分组,isolar_ui,translate,首现写作「显示抽象分组（Show Abstraction Group）」，其后用中文,"p18, p25"
+Show Package Abstraction Group,显示包抽象分组,isolar_ui,translate,首现写作「显示包抽象分组（Show Package Abstraction Group）」，其后用中文,"p17, p25"
+Show AR Package only,仅显示 AR 包,isolar_ui,translate,首现写作「仅显示 AR 包（Show AR Package only）」，其后用中文,p18
+Show DataTypes,显示 DataTypes,isolar_ui,translate,首现写作「显示 DataTypes（Show DataTypes）」，其后用中文,p78
+Show MappingSets,显示 MappingSets,isolar_ui,translate,首现写作「显示 MappingSets（Show MappingSets）」，其后用中文,p88
+Open With,打开方式,isolar_ui,translate,首现写作「打开方式（Open With）」，其后用中文,"p72, p223"
+Find Reference,查找引用,isolar_ui,translate,首现写作「查找引用（Find Reference）」，其后用中文,"p28, p31"
+Format Names,格式化名称,isolar_ui,translate,首现写作「格式化名称（Format Names）」，其后用中文,p258
+All Mappings,全部映射,isolar_ui,translate,首现写作「全部映射（All Mappings）」，其后用中文,p342
+Highlight Nets,高亮互联,isolar_ui,translate,首现写作「高亮互联（Highlight Nets）」，其后用中文,p360
+Compute Nets,计算互联,isolar_ui,translate,首现写作「计算互联（Compute Nets）」，其后用中文,"p359, p360"
+Remove Mapping,移除映射,isolar_ui,translate,首现写作「移除映射（Remove Mapping）」，其后用中文,"p344, p349"
+Remove System Mapping,移除系统映射,isolar_ui,translate,首现写作「移除系统映射（Remove System Mapping）」，其后用中文,"p344, p346"
+Remove ECU Instance,移除 ECU 实例,isolar_ui,translate,首现写作「移除 ECU 实例（Remove ECU Instance）」，其后用中文,"p344, p347"
+Remove ECU Partition,移除 ECU 分区,isolar_ui,translate,首现写作「移除 ECU 分区（Remove ECU Partition）」，其后用中文,"p344, p348"
+Remove Reference,移除引用,isolar_ui,translate,首现写作「移除引用（Remove Reference）」，其后用中文,"p64, p249"
+Add Link,添加链接,isolar_ui,translate,首现写作「添加链接（Add Link）」，其后用中文,"p77, p79"
+Add Data Assignment,添加数据分配,isolar_ui,translate,首现写作「添加数据分配（Add Data Assignment）」，其后用中文,p146
+Add Port Assignment,添加端口分配,isolar_ui,translate,首现写作「添加端口分配（Add Port Assignment）」，其后用中文,p144
+Add Service Ports,添加服务端口,isolar_ui,translate,首现写作「添加服务端口（Add Service Ports）」，其后用中文,p143
+Create ECU Instance,创建 ECU 实例,isolar_ui,translate,首现写作「创建 ECU 实例（Create ECU Instance）」，其后用中文,"p344, p348"
+Create ECU Partition,创建 ECU 分区,isolar_ui,translate,首现写作「创建 ECU 分区（Create ECU Partition）」，其后用中文,"p344, p347"
+Create System Mapping,创建系统映射,isolar_ui,translate,首现写作「创建系统映射（Create System Mapping）」，其后用中文,"p344, p348"
+Create Alternate Mappings,创建备选映射,isolar_ui,translate,首现写作「创建备选映射（Create Alternate Mappings）」，其后用中文,p204
+Create New File,新建文件,isolar_ui,translate,首现写作「新建文件（Create New File）」，其后用中文,p56
+Create Packageable Element,创建可打包元素,isolar_ui,translate,首现写作「创建可打包元素（Create Packageable Element）」，其后用中文,p662
+Select/Create Packageable Element,选择/创建可打包元素,isolar_ui,translate,首现写作「选择/创建可打包元素（Select/Create Packageable Element）」，其后用中文,p662
+Select Row For Bulk Edit,选择行以批量编辑,isolar_ui,translate,首现写作「选择行以批量编辑（Select Row For Bulk Edit）」，其后用中文,p367
+Manual Merge,手动合并,isolar_ui,translate,首现写作「手动合并（Manual Merge）」，其后用中文,p463
+Editor Filters,编辑器过滤器,isolar_ui,translate,首现写作「编辑器过滤器（Editor Filters）」，其后用中文,p357
+Use Naming Rules,使用命名规则,isolar_ui,translate,首现写作「使用命名规则（Use Naming Rules）」，其后用中文,p174
+Use AR Compatibility algorithm,使用 AR 兼容性算法,isolar_ui,translate,首现写作「使用 AR 兼容性算法（Use AR Compatibility algorithm）」，其后用中文,p174
+Use Existing Communication Description,使用现有通信描述,isolar_ui,translate,首现写作「使用现有通信描述（Use Existing Communication Description）」，其后用中文,p415
+Maintain Existing Folder Structure,保持现有文件夹结构,isolar_ui,translate,首现写作「保持现有文件夹结构（Maintain Existing Folder Structure）」，其后用中文,p415
+Extract only for selected ECU,仅为选定的 ECU 提取,isolar_ui,translate,首现写作「仅为选定的 ECU 提取（Extract only for selected ECU）」，其后用中文,p415
+Customize Extract Version,定制提取版本,isolar_ui,translate,首现写作「定制提取版本（Customize Extract Version）」，其后用中文,p414
+Use default templates,使用默认模板,isolar_ui,translate,首现写作「使用默认模板（Use default templates）」，其后用中文,p385
+Ignore configuration from generated arxml files,忽略生成的 arxml 文件中的配置,isolar_ui,translate,首现写作「忽略生成的 arxml 文件中的配置（Ignore configuration from generated arxml files）」，其后用中文,p219
+Resolve Proxies by shortname,按 shortname 解析代理,isolar_ui,translate,首现写作「按 shortname 解析代理（Resolve Proxies by shortname）」，其后用中文,p218
+Prepare Input Properties,准备输入属性,isolar_ui,translate,首现写作「准备输入属性（Prepare Input Properties）」，其后用中文,p559
+Prepare Config,准备配置,isolar_ui,translate,首现写作「准备配置（Prepare Config）」，其后用中文,p11
+Prepare Config ext,准备配置（扩展）,isolar_ui,translate,首现写作「准备配置（扩展）（Prepare Config ext）」，其后用中文,p11
+Prepare Input Configuration,准备输入配置,isolar_ui,translate,首现写作「准备输入配置（Prepare Input Configuration）」，其后用中文,p11
+AR Validation BAMF,AR 校验 BAMF,isolar_ui,translate,首现写作「AR 校验 BAMF（AR Validation BAMF）」，其后用中文,"p619, p620"
+Ignore open RPortPrototype for flat map generation,扁平映射生成时忽略未连接的 RPortPrototype,isolar_ui,translate,首现写作「扁平映射生成时忽略未连接的 RPortPrototype（Ignore open RPortPrototype for flat map generation）」，其后用中文；RPortPrototype 为元模型元素名，保留英文,p400
+Ignore N:1 connection for flat map generation,扁平映射生成时忽略 N:1 连接,isolar_ui,translate,首现写作「扁平映射生成时忽略 N:1 连接（Ignore N:1 connection for flat map generation）」，其后用中文,p400
+Group Double Definitions,组内重复定义,isolar_ui,translate,首现写作「组内重复定义（Group Double Definitions）」，其后用中文,"p3, p29"
+Grouping Double Definitions,组内重复定义,isolar_ui,translate,首现写作「组内重复定义（Grouping Double Definitions）」，其后用中文；与 Group Double Definitions 同一功能，统一此译名,p30
+Synchronization with Generic Editor,与通用编辑器同步,isolar_ui,translate,首现写作「与通用编辑器同步（Synchronization with Generic Editor）」，其后用中文,"p20, p51"
+Default Package,默认包,isolar_ui,translate,首现写作「默认包（Default Package）」，其后用中文,p4
+Sub-Composition Generation,子组合生成,isolar_ui,translate,首现写作「子组合生成（Sub-Composition Generation）」，其后用中文,p10
+Auto Configure Composition,自动配置组合,isolar_ui,translate,首现写作「自动配置组合（Auto Configure Composition）」，其后用中文,"p14, p699"
+Auto Connection,自动连接,isolar_ui,translate,首现写作「自动连接（Auto Connection）」，其后用中文,"p12, p598"
+Auto SwcToImpl Mapping,自动 SwcToImpl 映射,isolar_ui,translate,首现写作「自动 SwcToImpl 映射（Auto SwcToImpl Mapping）」，其后用中文；SwcToImpl 为元模型标识符，保留英文,"p13, p603"
+Auto SwcToEcu Mapping,自动 SwcToEcu 映射,isolar_ui,translate,首现写作「自动 SwcToEcu 映射（Auto SwcToEcu Mapping）」，其后用中文；SwcToEcu 为元模型标识符，保留英文,"p12, p599"
+Auto Update,自动更新,isolar_ui,translate,首现写作「自动更新（Auto Update）」，其后用中文,p454
+Auto Generation,自动生成,isolar_ui,translate,首现写作「自动生成（Auto Generation）」，其后用中文,"p13, p603"
+Adapter Generation,适配器生成,isolar_ui,translate,首现写作「适配器生成（Adapter Generation）」，其后用中文,"p11, p571"
+Generate Adapter,生成适配器,isolar_ui,translate,首现写作「生成适配器（Generate Adapter）」，其后用中文,"p573, p576"
+SWC Decompose,SWC 分解,isolar_ui,translate,首现写作「SWC 分解（SWC Decompose）」，其后用中文,p11
+Intelligent Delete,智能删除,isolar_ui,translate,首现写作「智能删除（Intelligent Delete）」，其后用中文,p10
+Guided Configuration,引导式配置,isolar_ui,translate,首现写作「引导式配置（Guided Configuration）」，其后用中文,p14
+Table Customization and Persistence,表格定制与持久化,isolar_ui,translate,首现写作「表格定制与持久化（Table Customization and Persistence）」，其后用中文,p14
+Table Customization,表格定制,isolar_ui,translate,首现写作「表格定制（Table Customization）」，其后用中文,"p5, p697"
+Service Port Switch,服务端口切换,isolar_ui,translate,首现写作「服务端口切换（Service Port Switch）」，其后用中文,p14
+Fast Init Generation,快速初始化生成,isolar_ui,translate,首现写作「快速初始化生成（Fast Init Generation）」，其后用中文,"p11, p554"
+ECU Extract,ECU 提取,isolar_ui,translate,首现写作「ECU 提取（ECU Extract）」，其后用中文,"p8, p594"
+ECU Flattening,ECU 扁平化,isolar_ui,translate,首现写作「ECU 扁平化（ECU Flattening）」，其后用中文,"p8, p393"
+Generate FlatMap,生成扁平映射,isolar_ui,translate,首现写作「生成扁平映射（Generate FlatMap）」，其后用中文；FlatMap 为元模型元素名；此处指生成扁平映射的功能,p8
+System Extract,系统提取,isolar_ui,translate,首现写作「系统提取（System Extract）」，其后用中文,"p8, p680"
+AUTOSAR Model Update,AUTOSAR 模型更新,isolar_ui,translate,首现写作「AUTOSAR 模型更新（AUTOSAR Model Update）」，其后用中文,"p8, p423"
+Export Component(s),导出组件,isolar_ui,translate,首现写作「导出组件（Export Component(s)）」，其后用中文,"p9, p429"
+Import EcuCParamDef,导入 ECU 配置参数定义,isolar_ui,translate,首现写作「导入 ECU 配置参数定义（Import EcuCParamDef）」，其后用中文；EcuCParamDef 为标识符，保留英文,p28
+Delete Erroneous Connection,删除错误连接,isolar_ui,translate,首现写作「删除错误连接（Delete Erroneous Connection）」，其后用中文,"p12, p597"
+RTTM Import,RTTM 导入,isolar_ui,translate,首现写作「RTTM 导入（RTTM Import）」，其后用中文,"p5, p600"
+Variant Export,变体导出,isolar_ui,translate,首现写作「变体导出（Variant Export）」，其后用中文,"p4, p67"
+Variant Info,变体信息,isolar_ui,translate,首现写作「变体信息（Variant Info）」，其后用中文,p24
+Script Library,脚本库,isolar_ui,translate,首现写作「脚本库（Script Library）」，其后用中文,"p9, p438"
+Component Code Frame Generation,组件代码框架生成,isolar_ui,translate,首现写作「组件代码框架生成（Component Code Frame Generation）」，其后用中文,p8
+Auto Signal Mapping,自动信号映射,isolar_ui,translate,首现写作「自动信号映射（Auto Signal Mapping）」，其后用中文,"p10, p606"
+ThreePointMerge,三点合并,isolar_ui,translate,首现写作「三点合并（ThreePointMerge）」，其后用中文,p6
+SVN Integration,SVN 集成,isolar_ui,translate,首现写作「SVN 集成（SVN Integration）」，其后用中文,p13
+BAMF Integration,BAMF 集成,isolar_ui,translate,首现写作「BAMF 集成（BAMF Integration）」，其后用中文,p13
+System Requirements,系统需求,isolar_ui,translate,首现写作「系统需求（System Requirements）」，其后用中文,p14
+Patch Details,补丁详情,isolar_ui,translate,首现写作「补丁详情（Patch Details）」，其后用中文,"p14, p698"
+Dash-Board,仪表板,isolar_ui,translate,首现写作「仪表板（Dash-Board）」，其后用中文,p14
+Workflow,工作流,isolar_ui,translate,首现写作「工作流（Workflow）」，其后用中文,"p9, p14"
+ISOLAR-A Search,ISOLAR-A 搜索,isolar_ui,translate,首现写作「ISOLAR-A 搜索（ISOLAR-A Search）」，其后用中文,"p11, p547"
+AUTOSAR Search,AUTOSAR 搜索,isolar_ui,translate,首现写作「AUTOSAR 搜索（AUTOSAR Search）」，其后用中文,p11
+ISOLAR-A Examples,ISOLAR-A 示例,isolar_ui,translate,首现写作「ISOLAR-A 示例（ISOLAR-A Examples）」，其后用中文,p11
+User Defined Validations,用户自定义校验,isolar_ui,translate,首现写作「用户自定义校验（User Defined Validations）」，其后用中文,"p13, p607"
+User Naming Conventions,用户命名约定,isolar_ui,translate,首现写作「用户命名约定（User Naming Conventions）」，其后用中文,p14
+Report Generation,报告生成,isolar_ui,translate,首现写作「报告生成（Report Generation）」，其后用中文,"p12, p14"
+Headless Validation,无界面校验,isolar_ui,translate,首现写作「无界面校验（Headless Validation）」，其后用中文,"p12, p590"
+Headless ECU Extract,无界面 ECU 提取,isolar_ui,translate,首现写作「无界面 ECU 提取（Headless ECU Extract）」，其后用中文,"p12, p594"
+Headless Autosar Model Update,无界面 AUTOSAR 模型更新,isolar_ui,translate,首现写作「无界面 AUTOSAR 模型更新（Headless Autosar Model Update）」，其后用中文,"p12, p596"
+Headless Delete Erroneous Connection,无界面删除错误连接,isolar_ui,translate,首现写作「无界面删除错误连接（Headless Delete Erroneous Connection）」，其后用中文,"p12, p597"
+Headless Auto Connection,无界面自动连接,isolar_ui,translate,首现写作「无界面自动连接（Headless Auto Connection）」，其后用中文,"p12, p598"
+Headless Auto SwcToEcu Mapping,无界面自动 SwcToEcu 映射,isolar_ui,translate,首现写作「无界面自动 SwcToEcu 映射（Headless Auto SwcToEcu Mapping）」，其后用中文；SwcToEcu 为元模型标识符，保留英文,"p12, p599"
+Headless RTTM Import,无界面 RTTM 导入,isolar_ui,translate,首现写作「无界面 RTTM 导入（Headless RTTM Import）」，其后用中文,"p12, p600"
+Headless WorkFlow,无界面工作流,isolar_ui,translate,首现写作「无界面工作流（Headless WorkFlow）」，其后用中文；文档章节标题写法（8.18 Headless WorkFlow）；与 Workflow 同一功能,p12
+Headless Auto SwcToImpl Mapping,无界面自动 SwcToImpl 映射,isolar_ui,translate,首现写作「无界面自动 SwcToImpl 映射（Headless Auto SwcToImpl Mapping）」，其后用中文；SwcToImpl 为元模型标识符，保留英文,"p13, p603"
+Headless Auto Generation of ASW,无界面自动生成 ASW,isolar_ui,translate,首现写作「无界面自动生成 ASW（Headless Auto Generation of ASW）」，其后用中文,"p13, p603"
+Headless Adapter Generation,无界面适配器生成,isolar_ui,translate,首现写作「无界面适配器生成（Headless Adapter Generation）」，其后用中文,"p13, p604"
+Headless Auto Signal Mapping,无界面自动信号映射,isolar_ui,translate,首现写作「无界面自动信号映射（Headless Auto Signal Mapping）」，其后用中文,"p13, p606"
+Headless User Defined Validations,无界面用户自定义校验,isolar_ui,translate,首现写作「无界面用户自定义校验（Headless User Defined Validations）」，其后用中文,p13
+Headless User Defined Naming Convention,无界面用户自定义命名约定,isolar_ui,translate,首现写作「无界面用户自定义命名约定（Headless User Defined Naming Convention）」，其后用中文,p13
+MultiCore Support,多核支持,isolar_ui,translate,首现写作「多核支持（MultiCore Support）」，其后用中文,p11
+Timing Extension,时序扩展,isolar_ui,translate,首现写作「时序扩展（Timing Extension）」，其后用中文,p24
+BSW MDT,BSW MDT,isolar_ui,keep_en,AR Explorer 模板分组名（BSW Module Description Template），缩写组名保留英文原样,p24；上下文：“R Explorer supports following templates BSW MDT – This template (group) contai”
+Generic Structure,通用结构,isolar_ui,translate,首现写作「通用结构（Generic Structure）」，其后用中文,p24
+ECU Resource,ECU 资源,isolar_ui,translate,首现写作「ECU 资源（ECU Resource）」，其后用中文,p24
+BSW (ECU),BSW (ECU),isolar_ui,keep_en,AR Explorer 模板分组名，缩写组名保留英文原样,"p24；上下文：“eImplementation’, ‘BswModuleEntry’ etc. BSW (ECU) – This group contains AR Ele”"
+ECU EXTRACT,ECU 提取,isolar_ui,translate,首现写作「ECU 提取（ECU EXTRACT）」，其后用中文；文档中的全大写章节写法，与 ECU Extract 同指，统一此译名,"p285, p567"
+ECU_EXTRACT,ECU_EXTRACT,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,"p182, p399；上下文：“Option - If category of System is not “ECU_EXTRACT” then this issue can be fix”"
+SYSTEM_EXTRACT,SYSTEM_EXTRACT,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p392；上下文：“ng At least One System with category as SYSTEM_EXTRACT or SYSTEM_DESCRIPTION m”
+SYSTEM_DESCRIPTION,SYSTEM_DESCRIPTION,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p392；上下文：“stem with category as SYSTEM_EXTRACT or SYSTEM_DESCRIPTION must be available w”
+OUT_FOLDER,OUT_FOLDER,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,"p611, p624；上下文：“ld not be generated inside build folder OUT_FOLDER Effective only if “IGNORE_B”"
+BUILD_FOLDER,BUILD_FOLDER,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p624；上下文：“/ecuextr.arxml Final result out path: /<BUILD_FOLDER>/_gen/ecuextr/ecuextr.arx”
+OUTPUT_FOLDER,OUTPUT_FOLDER,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p605；上下文：“ile the below options will be defined : OUTPUT_FOLDER: The folder location whe”
+IGNORE_BUILD_FOLDER,IGNORE_BUILD_FOLDER,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,"p611；上下文：“be generated in a split file splitfile IGNORE_BUILD_FOLDER By default, value i”"
+PROJECT_LOCATION,PROJECT_LOCATION,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p558；上下文：“‘<PROJECT_LOCATION>/split’ and use this for decomposing the com”
+PROJECT_LOC,PROJECT_LOC,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,"p561；上下文：“the location where input Properties ""${PROJECT_LOC}/split"" der file would be g”"
+BASE_PACKAGE,BASE_PACKAGE,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p605；上下文：“nerated adapter files shall be placed : BASE_PACKAGE: The base package for the”
+ECU_INSTANCE_NAME,ECU_INSTANCE_NAME,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p605；上下文：“e for the generated adapter component : ECU_INSTANCE_NAME: The name for the ec”
+ECU_EXTRACT_NAME,ECU_EXTRACT_NAME,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p605；上下文：“ecu instance that shall be generated : ECU_EXTRACT_NAME: The name for the ecu ”
+COMPOSITION_NAME,COMPOSITION_NAME,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p605；上下文：“he ecu extract that shall be generated: COMPOSITION_NAME: The name for the com”
+NAMING_RULES,NAMING_RULES,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p605；上下文：“he composition that shall be generated: NAMING_RULES: Indicates the Start of t”
+NAMING_RULES_END,NAMING_RULES_END,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p605；上下文：“separated by a line break is allowed): NAMING_RULES_END: Indicates the End of ”
+TOOL_NAME,TOOL_NAME,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p606；上下文：“e is located. C:\TOOL-INSTALLATION-DIR> TOOL_NAME.cmd -feature=autosignalmappi”
+RULE_NAME,RULE_NAME,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p607；上下文：“utation of Data Mappings) NAMING_RULES: RULE_NAME;SIGNAL_NAME;DEP_Name(Naming ”
+SIGNAL_NAME,SIGNAL_NAME,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p607；上下文：“Data Mappings) NAMING_RULES: RULE_NAME;SIGNAL_NAME;DEP_Name(Naming that needs ”
+CHECK_AR_COMPATIBILITY,CHECK_AR_COMPATIBILITY,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p607；上下文：“file the below options will be defined CHECK_AR_COMPATIBILITY: TRUE/FALSE(To c”
+USE_NAMING_RULES,USE_NAMING_RULES,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p607；上下文：“ility for computation of Data Mappings) USE_NAMING_RULES: TRUE/FALSE(To consid”
+CONSIDER_PORT_COMSPEC,CONSIDER_PORT_COMSPEC,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p607；上下文：“P_Name(Naming that needs to be applied) CONSIDER_PORT_COMSPEC: TRUE/FALSE(If s”
+CONSIDER_ONLY_OPEN_PORTS,CONSIDER_ONLY_OPEN_PORTS,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p607；上下文：“espresentation for Compatibility check) CONSIDER_ONLY_OPEN_PORTS: TRUE/FALSE(O”
+CALLER_CONTEXT,CALLER_CONTEXT,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,p208；上下文：“e an Ostask with new unique identifier $CALLER_CONTEXT user should not modify ”
+WORKFLOW,WORKFLOW,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,"p598；上下文：“eleteconnections --project=""C:\temp\CLI\WORKFLOW\InterECU_4x"" --composition=""W”"
+COMPILE_TIME,COMPILE_TIME,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless（无界面）命令行参数/占位符，属产品接口标识符，不得改写,"p403；上下文：“IGN-TIME, CODE- GENERATION-TIME and PRE-COMPILE_TIME will all be considered.”"
+--project,--project,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p591, p595；上下文：“Figure: General Syntax Where: --file/-f --project/-p [--profile] [--log/-l] [-”"
+--log,--log,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p591, p595；上下文：“re: --file/-f --project/-p [--profile] [--log/-l] [--ulf]”"
+--version,--version,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p594, p596；上下文：“theropt/-a --file|- f=^<cmd-line-file^> --version|-v=^<autosar-version-file^>”"
+--file,--file,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p591, p597；上下文：“mand line Figure: General Syntax Where: --file/-f --project/-p [--profile] [--”"
+--otheropt,--otheropt,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p594, p598；上下文：“-e | --system/-s | --log/-l | [--ulf] | --otheropt/-a --file|- f=^<cmd-line-fi”"
+--option,--option,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p594, p607；上下文：“d be followed. ISOLAR-A.CMD -ecuextract --option-name=<option-value> option-na”"
+--system,--system,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p594, p603；上下文：“-name --project/-p | --ecuinstance/-e | --system/-s | --log/-l | [--ulf] | --o”"
+--composition,--composition,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p597, p598；上下文：“on-name=^<option-value^> option-name -c/--composition | -p/--project | [ -l/--”"
+--ulf,--ulf,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p591, p601；上下文：“-f --project/-p [--profile] [--log/-l] [--ulf]”"
+--ecuinstance,--ecuinstance,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p594, p595；上下文：“ption-value> option-name --project/-p | --ecuinstance/-e | --system/-s | --log”"
+--ecucvaluecollection,--ecucvaluecollection,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p600；上下文：“^<autosar-version-file^> -p/--project | --ecucvaluecollection/-ecucval | --typ”
+--input,--input,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p600；上下文：“cvaluecollection/-ecucval | --type/-t | --input/-i | -ulf | [-l/--log] -p/--pr”
+--type,--type,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p600；上下文：“ject | --ecucvaluecollection/-ecucval | --type/-t | --input/-i | -ulf | [-l/--”
+--classType,--classType,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p596；上下文：“e^> option-name -t/--targetObject ^| -c/--classType ^| -p/--project ^| -f/--sc”
+--compname,--compname,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p605；上下文：“ption-value> option-name -p/--project | --compname/-c | -- genadapterforcomp |”
+--mappingType,--mappingType,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p607；上下文：“ct-path^> --system|-sys=^<system-path^> --mappingType=<MappingType> --option|-”
+--optional,--optional,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,"p600, p601；上下文：“name=<option-value> option-name | [-opt/--optional] --file|-f=^<cmd-line-file^”"
+--scriptProject,--scriptProject,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p596；上下文：“/--scriptfile ^| -m/-- methodName ^| -o/--scriptProject ^| [-l/--log] --versio”
+--scriptfile,--scriptfile,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p596；上下文：“^| -c/--classType ^| -p/--project ^| -f/--scriptfile ^| -m/-- methodName ^| -o”
+--selfcontain,--selfcontain,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p605；上下文：“--compname/-c | -- genadapterforcomp | [--selfcontain] | -preparesystem | [--i”
+--targetObject,--targetObject,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p596；上下文：“on-name=^<option-value^> option-name -t/--targetObject ^| -c/--classType ^| -p”
+--workflowfile,--workflowfile,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p602；上下文：“osar-version-file^> -p/--project | -wf /--workflowfile | [-l/--log] --file|-f=”
+--createnewmappings,--createnewmappings,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p603；上下文：“on-name -p/--project | -sys/--system | [--createnewmappings] | [ -l/--log ] |[”
+--ecu,--ecu,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p604；上下文：“-value^> option-name -p/--project ^| -e/--ecu ^| [--otheropt] ^| [ -l/--log ] ”
+--ignoreserviceport,--ignoreserviceport,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p605；上下文：“p | [--selfcontain] | -preparesystem | [--ignoreserviceport] | --log/-l | [--u”
+--methodName,--methodName,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p596；上下文：“ct relative path of the Script File. -m/--methodName: [Mandatory] list of meth”
+--splitfile,--splitfile,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p598；上下文：“-pt/-passthrough | -p/--project | [-sf/--splitfile] | c/--composition | [-l/--”
+--genadapterforcomp,--genadapterforcomp,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p605；上下文：“_END: Indicates the End of Naming rules --genadapterforcomp: [Optional] if thi”
+--preparesystem,--preparesystem,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p605；上下文：“adapter components are to be generated --preparesystem: [Optional] Values can ”
+--profile,--profile,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p591；上下文：“l Syntax Where: --file/-f --project/-p [--profile] [--log/-l] [--ulf]”
+--recursive,--recursive,isolar_ui,keep_en,保留英文原样；ISOLAR-A headless 命令行长选项（见第 8 章命令示例，p591 起），属产品接口标识符，不得翻译或改写,p598；上下文：“er headless examples in ISOLAR-A. [-rec/--recursive]: Optional commands to rec”
+Show Failed Script Details,显示脚本失败详情,isolar_ui,translate,首现写作「显示脚本失败详情（Show Failed Script Details）」，其后用中文；脚本编辑器的界面按钮（见 p428）,p428
+createVP,createVP,general_tech,keep_en,保留英文原样；脚本/API 标识符——oAW 模板中调用的函数（p422），属代码标识符，不得翻译或改写,p422
+copyVariationPoint,copyVariationPoint,general_tech,keep_en,保留英文原样；脚本/API 标识符——oAW 模板中调用的函数（p422），属代码标识符，不得翻译或改写,p422
+updateVariationPointInAccess,updateVariationPointInAccess,general_tech,keep_en,保留英文原样；脚本/API 标识符——oAW 模板中定义的函数（p422），属代码标识符，不得翻译或改写,p422
+updateVarPointsInAccessPointsFromPorts,updateVarPointsInAccessPointsFromPorts,general_tech,keep_en,保留英文原样；脚本/API 标识符——oAW 模板中定义的函数（p422），属代码标识符，不得翻译或改写,p422
+autosar40,autosar40,general_tech,keep_en,保留英文原样；脚本/API 标识符——oAW 模板的 import 包名（p419、p422），属代码标识符，不得翻译或改写,p419
+updateComponent.ext,updateComponent.ext,file_format,keep_en,保留英文原样；示例脚本/代码文件名——oAW 脚本示例文件名（p420），属文件标识符,p420
+UpdateComponent.java,UpdateComponent.java,file_format,keep_en,保留英文原样；示例脚本/代码文件名——Java 扩展示例文件名（p420），属文件标识符,p420
+ARXML,ARXML,file_format,keep_en,保留英文原样；AUTOSAR XML 文件扩展名（第 16 页缩写表已列，用户亦明确要求不译）,"p9, p490"
+XML,XML,file_format,keep_en,保留英文原样；通用标记语言格式名,p15
+XSD,XSD,file_format,keep_en,保留英文原样；XML Schema 定义文件,"p28, p50"
+DBC,DBC,file_format,keep_en,保留英文原样；CAN 数据库格式 DataBase for CAN（第 16 页缩写表）,"p9, p449"
+LDF,LDF,file_format,keep_en,保留英文原样；LIN 描述文件 LIN Description File（第 16 页缩写表）,"p9, p478"
+Fibex,Fibex,file_format,keep_en,保留英文原样；Field Bus Exchange Format（第 16 页缩写表）,"p9, p486"
+FIBEX,FIBEX,file_format,keep_en,保留英文原样；与 Fibex 同指的全大写写法,"p9, p404"
+.arxml,.arxml,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,"p52, p625"
+.xml,.xml,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p602
+.dbc,.dbc,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p461
+.txt,.txt,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,"p554, p601"
+.log,.log,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p595
+.ulf,.ulf,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,"p595, p601"
+.c,.c,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p28
+.h,.h,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p28
+.java,.java,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p420
+.exe,.exe,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p595
+.bkup,.bkup,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p407
+ecuextr.arxml,ecuextr.arxml,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,"p624, p625"
+ecuextr.log,ecuextr.log,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p595
+workflow.xml,workflow.xml,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p602
+Appl_SWCD.arxml,Appl_SWCD.arxml,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p625
+COM_App_SWCD.arxml,COM_App_SWCD.arxml,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p625
+rtecfg.arxml,rtecfg.arxml,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p570
+PortInterfaces.arxml,PortInterfaces.arxml,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p155
+EcuExtract_CLI_Input.txt,EcuExtract_CLI_Input.txt,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p595
+AutoConnect_CLI_Input.txt,AutoConnect_CLI_Input.txt,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p598
+RTTMPreference.txt,RTTMPreference.txt,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p601
+rttmimportlog.txt,rttmimportlog.txt,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,"p598, p601"
+modelupdate.log,modelupdate.log,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p597
+ISOLAR_RTTM_Report.ulf,ISOLAR_RTTM_Report.ulf,file_format,keep_en,保留英文原样；文件格式名/扩展名/生成物文件名，属标识符与路径，不译,p601
+runtimeProduct,runtimeProduct,file_format,keep_en,保留英文原样；工程目录名，属路径,p595
+SWC,软件组件（SoftWare Component，SWC）,abbreviation,abbrev,用户明确指定 SWC→软件组件；第 16 页缩写表给出全称。首次按此格式给出全称，其后统一用 SWC,"p5, p350"
+BSW,基础软件（Basic SoftWare，BSW）,abbreviation,abbrev,用户明确指定 BSW→基础软件；第 16 页缩写表给出全称。其后统一用 BSW,"p16, p24"
+ASW,应用软件（Application Software，ASW）,abbreviation,abbrev,"第 16 页缩写表：Application Software, comprising any number of SWCs and/or Compositions","p13, p142"
+RTE,运行时环境（Run-Time Environment，RTE）,abbreviation,abbrev,用户指定 Run-Time Environment→运行时环境；第 16 页缩写表。其后统一用 RTE,"p5, p180"
+RE,可运行实体（Runnable Entity，RE）,abbreviation,abbrev,第 16 页缩写表；用户指定 Runnable Entity→可运行实体。其后统一用 RE,p16
+PDU,协议数据单元（Protocol Data Unit，PDU）,abbreviation,abbrev,第 16 页缩写表（原表拼写 Prototcol 系笔误）。其后统一用 PDU,"p16, p304"
+IPDU,交互协议数据单元（Interaction Protocol Data Unit，IPDU）,abbreviation,abbrev,第 16 页缩写表。其后统一用 IPDU,p16
+OS,操作系统（Operating System，OS）,abbreviation,abbrev,第 16 页缩写表。其后统一用 OS,"p16, p222"
+CD,复杂驱动（Complex Driver，CD）,abbreviation,abbrev,第 16 页缩写表。注意：p613 的 CD 是 headless 参数取值，属同形异义，须按上下文区分并保留英文原样,p16
+MCAL,微控制器抽象层（Micro-Controller Abstraction Layer，MCAL）,abbreviation,abbrev,第 16 页缩写表（亦为文档 8.10 章节名）。其后统一用 MCAL,"p11, p582"
+SWS,软件规范（SoftWare Specification，SWS）,abbreviation,abbrev,第 16 页缩写表。其后统一用 SWS,p16
+M2M,模型到模型转换（Model To Model Transformation，M2M）,abbreviation,abbrev,第 16 页缩写表。其后统一用 M2M,p16
+M2T,模型到文本（Model To Text，M2T）,abbreviation,abbrev,第 16 页缩写表。其后统一用 M2T,p16
+IB,内部行为（Internal Behavior，IB）,abbreviation,abbrev,缩写含义据文档自身表述推定（p152：Create IB Dialog “creates a internal behavior instance”）。其后统一用 IB,p5
+VP,变体点（Variation Point，VP）,abbreviation,abbrev,缩写含义据文档自身表述推定（p203：Variation point … respective VP columns）。其后统一用 VP,"p62, p353"
+EOC,执行顺序约束（Execution Order Constraint，EOC）,abbreviation,abbrev,缩写含义据文档自身表述推定（p179/180：EOC editor … create and edit Timing…；另有 EOCExecutableEntityRef/EOCEventRef）。其后统一用 EOC,"p179, p332"
+PIMS,端口接口映射集（PortInterfaceMappingSet，PIMS）,abbreviation,abbrev,文档明确给出：p176 “Generation of PortInterfaceMappingSet [PIMS]”。其后统一用 PIMS,p176
+ULF,统一日志格式（Unified Logging Format，ULF）,abbreviation,abbrev,文档明确给出：p594/596 “XML-formatted ULF (Unified Logging Format)”。其后统一用 ULF,"p590, p603"
+EHP,表达式处理器（expression handler，EHP）,abbreviation,abbrev,文档明确给出：p578 “The EHP Dialog (expression handler)”。其后统一用 EHP,"p11, p578"
+API,应用程序接口（Application Programming Interface，API）,abbreviation,abbrev,行业通用全称。其后统一用 API,"p384, p561"
+CLI,命令行接口（Command Line Interface，CLI）,abbreviation,abbrev,行业通用全称。其后统一用 CLI,p598
+GUI,图形用户界面（Graphical User Interface，GUI）,abbreviation,abbrev,行业通用全称。其后统一用 GUI,p341
+SDK,软件开发工具包（Software Development Kit，SDK）,abbreviation,abbrev,行业通用全称。其后统一用 SDK,"p8, p390"
+URI,统一资源标识符（Uniform Resource Identifier，URI）,abbreviation,abbrev,行业通用全称。其后统一用 URI,p237
+URL,统一资源定位符（Uniform Resource Locator，URL）,abbreviation,abbrev,行业通用全称。其后统一用 URL,p627
+UML,统一建模语言（Unified Modeling Language，UML）,abbreviation,abbrev,行业通用全称。其后统一用 UML,"p28, p50"
+DEM,诊断事件管理器（Diagnostic Event Manager，DEM）,abbreviation,abbrev,AUTOSAR 标准模块名（文档未在缩写表列出）。其后统一用 DEM,"p5, p144"
+FIM,功能抑制管理器（Function Inhibition Manager，FIM）,abbreviation,abbrev,AUTOSAR 标准模块名（文档未在缩写表列出）。其后统一用 FIM,"p5, p145"
+DCM,诊断通信管理器（Diagnostic Communication Manager，DCM）,abbreviation,abbrev,AUTOSAR 标准模块名（文档未在缩写表列出）。其后统一用 DCM,"p5, p147"
+NvM,非易失性存储管理器（Non-volatile Memory Manager，NvM）,abbreviation,abbrev,AUTOSAR 标准模块名（文档未在缩写表列出）。其后统一用 NvM,p146
+EcuM,ECU 状态管理器（ECU State Manager，EcuM）,abbreviation,abbrev,AUTOSAR 标准模块名（文档未在缩写表列出）。其后统一用 EcuM,"p5, p148"
+CDD,复杂设备驱动（Complex Device Driver，CDD）,abbreviation,abbrev,AUTOSAR 标准模块名（见 p232）。其后统一用 CDD,p232
+VFB,虚拟功能总线（Virtual Function Bus，VFB）,abbreviation,abbrev,AUTOSAR 标准概念（见 p141）。其后统一用 VFB,p141
+E2E,端到端（End-to-End，E2E）,abbreviation,abbrev,AUTOSAR 标准概念（见 p309）。其后统一用 E2E；完整元素名 EndToEndProtection 保留英文,"p7, p309"
+CAN,控制器局域网（Controller Area Network，CAN）,abbreviation,abbrev,总线协议名。其后统一用 CAN,p16
+LIN,本地互连网络（Local Interconnect Network，LIN）,abbreviation,abbrev,总线协议名。其后统一用 LIN,p16
+RAM,随机存取存储器（Random Access Memory，RAM）,abbreviation,abbrev,文档中用于 RAM Block（NvBlock 上下文）。其后统一用 RAM,p368
+ROM,只读存储器（Read-Only Memory，ROM）,abbreviation,abbrev,文档中用于 ROM Block（NvBlock 上下文）。其后统一用 ROM,"p368, p378"
+UI,用户界面（User Interface，UI）,abbreviation,abbrev,行业通用全称。其后统一用 UI,"p8, p9"
+FAQ,常见问题（Frequently Asked Questions，FAQ）,abbreviation,abbrev,文档章节标题使用 FAQ / Tips & Tricks。其后统一用 FAQ,p3
+ECU,ECU,abbreviation,keep_en,保留英文原样；用户明确指定 ECU→ECU（不译）；全称 Electronic Control Unit（电子控制单元），正文一律保留 ECU,"p5, p350"
+RTTM,RTTM,abbreviation,keep_en,保留英文原样；ISOLAR-A 工具特性名（p205 RTTM Import Export）。文档未给出英文全称，故不臆造全称与译名，保留英文原样,"p5, p205"
+oAW,oAW,abbreviation,keep_en,保留英文原样；工具名 Open Architecture Ware（第 16 页缩写表）。专名不译，保留 oAW,"p16, p420"
+PVER,PVER,abbreviation,keep_en,保留英文原样；文档写作 “existing PVER (Project)”（p557、p564），指既有项目/工程版本。原文未给出正式全称，保留英文原样,"p11, p557"
+BAMF,BAMF,abbreviation,keep_en,保留英文原样；ETAS 集成框架名（p609 ISOLAR-A supports … in BAMF environment）。原文未给出全称，保留英文原样,p13
+MDG1,MDG1,abbreviation,keep_en,保留英文原样；示例工程中的 ECU 实例名/ECU 值集合名（p566、p601），属示例数据标识，保留英文原样,"p566, p601"
+TLC,TLC,abbreviation,keep_en,保留英文原样；ECU Extract 场景中的顶层组合（p165 Flattened TLC、p408）。原文未给出全称，保留英文原样，不臆造译名,p165
+IRV,IRV,abbreviation,keep_en,保留英文原样；ISOLAR-A 内部变量概念（p130 “Inter Runnable variables”、p131 Creation of IRV）。原文未给出正式全称，保留英文原样,"p4, p570"
+NET,NET,abbreviation,keep_en,保留英文原样；ISOLAR-A 自有的互联概念（见 p358 “What is NET ?”）,"p358, p360"
+NETS,NETS,abbreviation,keep_en,保留英文原样；ISOLAR-A 自有的互联概念，文档明确说明“NETS is not an AUTOSAR name”（p358）。保留英文原样,"p357, p360"
+NVM,NVM,abbreviation,keep_en,保留英文原样；文档中的全大写写法，与 NvM 同指（AUTOSAR 模块名，全称 Non-volatile Memory Manager）。本条目仅用于识别：正文一律写作 NvM，首次出现给全称，见 NvM 条目,p5
+SOMEIP,SOMEIP,abbreviation,keep_en,保留英文原样；协议专名 Scalable service-Oriented MiddlewarE over IP；无中文名，故不译。文档亦写作 SOME IP、SomeIp，正文统一保留 SOMEIP，不得另造译名,p309
+Software Component,软件组件,autosar_concept,translate,与缩写 SWC 同义，两处译名必须一致（见 SWC 条目）,"p24, p571"
+Software Components,软件组件,autosar_concept,translate,复数形式，译名与 Software Component 保持一致,p368
+Software Composition,软件组合,autosar_concept,translate,根软件组合见 Root Software Composition,p357
+Composition,组合,autosar_concept,translate,第 16 页缩写表亦收录；ASW 内的层级化机制,"p5, p564"
+Compositions,组合,autosar_concept,translate,复数形式，与 Composition 一致,"p16, p342"
+Atomic Software Component,原子软件组件,autosar_concept,translate,第 16 页缩写表定义为「最小」的应用软件实体,p571
+Application Software,应用软件,autosar_concept,translate,第 16 页缩写表；与缩写 ASW 译名一致,p15
+Basic SoftWare,基础软件,autosar_concept,translate,第 16 页缩写表原文拼写即 Basic SoftWare；与缩写 BSW 译名一致,p16
+Run-Time Environment,运行时环境,autosar_concept,translate,第 16 页缩写表；与缩写 RTE 译名一致,p16
+Port,端口,autosar_concept,translate,用户指定的行业通行译法,"p5, p145"
+Ports,端口,autosar_concept,translate,复数形式，与 Port 一致,"p118, p570"
+Connector,连接器,autosar_concept,translate,用户指定的行业通行译法,p508
+Runnable Entity,可运行实体,autosar_concept,translate,用户指定的行业通行译法；缩写见 RE,"p4, p126"
+Runnable Entity Argument,可运行实体参数,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,"p4, p126"
+Instance Reference,实例引用,autosar_concept,translate,用户指定；元模型元素名 InstanceRef 保留英文。用户示例中的 “Instance Ref” 写法在本文档中未出现，其译名以本条为准,p350
+Component Prototype,组件原型,autosar_concept,translate,元模型元素名 ComponentPrototype 保留英文,"p45, p350"
+Port Prototype,端口原型,autosar_concept,translate,元模型元素名 PortPrototype 及其子类 PPortPrototype/RPortPrototype/PRPortPrototype 保留英文；文档正文亦写作 “Port Prototype”（见 p391）,p8
+Provider Port,提供者端口,autosar_concept,translate,含 PPortPrototype 的端口,"p176, p563"
+Requester Port,请求者端口,autosar_concept,translate,含 RPortPrototype 的端口,p563
+Service Port,服务端口,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,p14
+Service Interface,服务接口,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,p172
+Service Need,服务需求,autosar_concept,translate,元模型元素名 ServiceNeeds 保留英文,"p144, p145"
+Service Dependency,服务依赖,autosar_concept,translate,元模型元素名 ServiceDependency 保留英文；文档写作 “Service Dependency”（见 p144）,"p144, p146"
+Sender Receiver Interface,发送者-接收者接口,autosar_concept,translate,文档写作 “Sender Receiver Interface”（见 p172）；元模型元素名 SenderReceiverInterface 保留英文,p171
+Client Server Interface,客户端-服务器接口,autosar_concept,translate,元模型元素名 ClientServerInterface 保留英文,p171
+Mode Switch Interface,模式切换接口,autosar_concept,translate,元模型元素名 ModeSwitchInterface 保留英文,p171
+Trigger Interface,触发接口,autosar_concept,translate,元模型元素名 TriggerInterface 保留英文,p171
+NvData Interface,NvData 接口,autosar_concept,translate,文档写作 “NvData Interface”（见 p171）；NvData 为标识符，保留英文,p171
+Data Element,数据元素,autosar_concept,translate,元模型元素名 DataElement 保留英文,"p148, p358"
+Data Mapping,数据映射,autosar_concept,translate,元模型元素名 DataMapping 保留英文,"p7, p354"
+Signal Mapping,信号映射,autosar_concept,translate,元模型元素名 SignalMapping / AutoSignalMapping 保留英文,"p10, p529"
+System Mapping,系统映射,autosar_concept,translate,作为概念译中文；元模型元素名 SystemMapping 保留英文,"p8, p353"
+System Mappings,系统映射,autosar_concept,translate,文档中的复数形式（见 p286）；与 System Mapping 同一译名,p286
+Signal Group,信号组,autosar_concept,translate,元模型元素名 SignalGroup 保留英文,"p301, p358"
+ISignal Group,信号组,autosar_concept,translate,文档写作 “ISignal Group”（见 p358）；ISignal 为元模型标识符，保留英文,p358
+IPdu Mapping,IPdu 映射,autosar_concept,translate,元模型元素名 IPduMapping 保留英文；IPdu 为标识符，保留英文,p358
+Frame Mapping,帧映射,autosar_concept,translate,元模型元素名 FrameMapping 保留英文,p358
+Mapping Rule,映射规则,autosar_concept,translate,文档亦写作 Mapping Rules（见 p443、p447）,p447
+Mapping Rules,映射规则,autosar_concept,translate,文档中的复数形式；与 Mapping Rule 同一译名,"p443, p447"
+Execution Order Constraint,执行顺序约束,autosar_concept,translate,与缩写 EOC 译名一致；界面名 Execution Order Constraint Editor 保留英文,"p7, p324"
+Ecu Instance,ECU 实例,autosar_concept,translate,元模型元素名 EcuInstance 保留英文,p313
+Ecu Partition,ECU 分区,autosar_concept,translate,元模型元素名 EcuPartition / EcucPartition 保留英文,"p179, p180"
+Ecu Extract,ECU 提取,autosar_concept,translate,概念表述；界面/章节标签见 isolar_ui 的 ECU Extract 条目（保留英文）,"p222, p223"
+Flat Map,扁平映射,autosar_concept,translate,元模型元素名 FlatMap 保留英文,"p289, p400"
+Flat View,扁平视图,autosar_concept,translate,元模型元素名 FlatView 保留英文,p289
+Variable Data Prototype,可变数据原型,autosar_concept,translate,文档写作 “Variable Data Prototype”（见 p357）；元模型元素名 VariableDataPrototype 保留英文,p358
+EndToEndProtection support,端到端保护支持,autosar_concept,translate,文档中的章节/功能写法（见 p8、p400）；元模型元素名 EndToEndProtection 保留英文,p8
+Data Transformation,数据转换,autosar_concept,translate,文档写作 “Data Transformation Set”（见 p309）；元模型元素名 DataTransformation 保留英文,"p308, p309"
+Data Transformation Set,数据转换集,autosar_concept,translate,文档写作 “Data Transformation Set”（见 p309）；元模型元素名 DataTransformationSet 保留英文,p309
+Linear CompuScale,线性 CompuScale,autosar_concept,translate,Data Dictionary Editor 中的 CompuScale 类型（见 p102）；CompuScale 为元模型元素名，保留英文,"p102, p104"
+Rational CompuScale,有理式 CompuScale,autosar_concept,translate,Data Dictionary Editor 中的 CompuScale 类型（见 p110）；CompuScale 为元模型元素名，保留英文,"p110, p112"
+Texttable CompuScale,文本表 CompuScale,autosar_concept,translate,Data Dictionary Editor 中的 CompuScale 类型（见 p107）；CompuScale 为元模型元素名，保留英文,p107
+Communication Matrix,通信矩阵,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,p393
+Variation Point,变体点,autosar_concept,translate,元模型元素名 VariationPoint 保留英文；缩写见 VP,"p5, p353"
+Predefined Variant,预定义变体,autosar_concept,translate,元模型元素名 PredefinedVariant 保留英文,"p63, p251"
+Variant Configuration,变体配置,autosar_concept,translate,作为概念译中文；界面名 Variant Configuration Editor 保留英文,"p3, p242"
+Post Build Criterion,构建后判据,autosar_concept,translate,元模型元素名 PostBuildCriterion 保留英文,"p6, p249"
+Post Build Criterion Value,构建后判据取值,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,"p242, p249"
+System Constant,系统常量,autosar_concept,translate,元模型元素名 SystemConstant 保留英文,"p61, p62"
+System Constant Value Sets,系统常量取值集,autosar_concept,translate,文档写作 “System Constant Value Sets”（见 p242）；元模型元素名 SystemConstantValueSet 保留英文,"p242, p249"
+System Composition,系统组合,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,"p11, p564"
+System Description,系统描述,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,"p445, p446"
+System Template,系统模板,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,p5
+Software Component Template,软件组件模板,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,p393
+BSW Module,基础软件模块,autosar_concept,translate,元模型元素名 BswModuleDescription 等保留英文,"p24, p219"
+BSW Module Description,基础软件模块描述,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,p24
+Internal Behavior,内部行为,autosar_concept,translate,元模型元素名 SwcInternalBehavior / BswInternalBehavior 保留英文,p118
+Internal Behaviour,内部行为,autosar_concept,translate,文档中的英式拼写变体，译名与 Internal Behavior 一致,"p272, p273"
+Abstraction Group,抽象分组,autosar_concept,translate,AR Explorer 的模板分组视图（界面命令 Show Abstraction Group，见 p17）,"p17, p25"
+AR Package,AR 包,autosar_concept,translate,元模型元素名 ArPackage / ARPackage 保留英文,"p6, p25"
+Packageable Element,可打包元素,autosar_concept,translate,AR Explorer 元素分类（见 p25）,"p25, p663"
+Non Packageable Elements,非可打包元素,autosar_concept,translate,AR Explorer 元素分类（见 p25）,p25
+AR Element,AR 元素,autosar_concept,translate,元模型元素名 ARElement 保留英文,p25
+AR Elements,AR 元素,autosar_concept,translate,复数形式，与 AR Element 一致,"p17, p24"
+AR File,AR 文件,autosar_concept,translate,元模型元素名 ARFile / ArFile 保留英文,p25
+AR Standard,AR 标准,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,p17
+AR Compatibility,AR 兼容性,autosar_concept,translate,AR Explorer 选项 Use AR Compatibility algorithm（见 p174）,p174
+Short Name,短名称,autosar_concept,translate,元模型属性 shortName 与界面标签 ShortName 均保留英文,p28
+Splitable,可拆分,autosar_concept,translate,ISOLAR-A 概念，原文拼写即 Splitable（见 p141、p154）,"p3, p52"
+Core Definition,内核定义,autosar_concept,translate,元模型元素名 CoreDefinition 保留英文,p226
+Os Task,OS 任务,autosar_concept,translate,元模型元素名 OsTask / OSTask 保留英文,"p179, p186"
+Os Application,OS 应用,autosar_concept,translate,元模型元素名 OsApplication 保留英文,p179
+Bsw Implementation,基础软件实现,autosar_concept,translate,元模型元素名 BswImplementation 保留英文,p197
+Mode Points,模式点,autosar_concept,translate,Component Editor 属性分组（见 p4 目录、p120）；文档用复数形式,"p4, p124"
+Trigger Points,触发点,autosar_concept,translate,文档用复数形式（见 p4 目录）,"p4, p124"
+Parameter Access Points,参数访问点,autosar_concept,translate,文档用复数形式（见 p4 目录）,"p4, p125"
+Wait Points,等待点,autosar_concept,translate,文档用复数形式（见 p4 目录）,"p4, p125"
+Access Points,访问点,autosar_concept,translate,文档用复数形式（见 p4 “Auto generation of Access Points for runnables”）,p4
+Multiplicity,多重性,autosar_concept,translate,元模型属性 lowerMultiplicity / upperMultiplicity 保留英文,p582
+Proxy,代理,autosar_concept,translate,Resolve Proxies by shortname 选项（见 p218）,"p65, p218"
+Reference,引用,autosar_concept,translate,元模型属性/角色名保留英文,"p1, p350"
+Binding,绑定,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,"p256, p578"
+Hierarchy,层次结构,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,"p396, p509"
+Variant,变体,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,"p3, p67"
+Evaluated Variants,已求值变体,autosar_concept,translate,Variant Configuration 页面中的集合（见 p242）,"p242, p250"
+Naming Convention,命名约定,autosar_concept,translate,ISOLAR-A 功能 User Naming Conventions,p13
+Naming Rule,命名规则,autosar_concept,translate,Use Naming Rules 选项（见 p174）,"p686, p690"
+Diagnostic Extract,诊断提取,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,"p6, p292"
+Adapter,适配器,autosar_concept,translate,AUTOSAR 通用概念；采用行业通行译法并全篇统一，不得另造译名,"p11, p571"
+View,视图,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p3, p28"
+Views,视图,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p3, p650"
+Editor,编辑器,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p4, p180"
+Editors,编辑器,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p4, p138"
+Dialog,对话框,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p5
+Dialogs,对话框,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p7
+Wizard,向导,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p3, p55"
+Wizards,向导,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p10
+Page,页面,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p4, p252"
+Pages,页面,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p173
+Tab,选项卡,isolar_ui,translate,统一用「选项卡」，不用「标签页」,p4
+Tabs,选项卡,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p3, p47"
+Explorer,资源管理器,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p3, p48"
+Navigator,导航器,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p3, p57"
+Overview,概览,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p3, p494"
+Section,区域,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p4, p171"
+Sections,区域,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p357
+Column,列,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p187, p215"
+Columns,列,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p187
+Toolbar,工具栏,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p10, p496"
+Tool bar items,工具栏项,isolar_ui,translate,文档用复数形式（见 p276、目录 p6）,p6
+Menu,菜单,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p27, p223"
+Context Menu,上下文菜单,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p27
+Popup Menu,弹出菜单,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p558
+Button,按钮,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p36, p655"
+Window,窗口,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p24, p36"
+Checkbox,复选框,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p146, p152"
+Radio Button,单选按钮,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p673
+Text Box,文本框,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p280
+Status Bar,状态栏,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p295
+Preferences,首选项,isolar_ui,translate,Eclipse 术语统一译「首选项」,"p7, p423"
+Option,选项,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p80, p182"
+Options,选项,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p3
+Filter,过滤器,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p10, p171"
+Search Results,搜索结果,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p11
+Recent Queries,最近查询,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p550
+Content Assist,内容辅助,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p258
+Quick Fix,快速修复,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p182, p335"
+Perspective,透视图,isolar_ui,translate,Eclipse 术语统一译「透视图」,p36
+Workspace,工作空间,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p552
+Project,项目,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p8, p416"
+Repository,仓库,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p13
+Template,模板,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p5, p25"
+Script,脚本,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p9, p438"
+Generator,生成器,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p6, p12"
+Validation,校验,isolar_ui,translate,用词统一为「校验」，不混用「验证」,"p4, p590"
+Validations,校验,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p7, p607"
+Merge,合并,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p6, p268"
+Diff,差异,isolar_ui,translate,Diff Analyzer 亦见 keep_en 条目,"p6, p292"
+Import,导入,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p5, p233"
+Export,导出,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p4, p430"
+Extract,提取,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p6, p594"
+Migrate,迁移,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p28
+Backup,备份,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p407
+Properties,属性,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p3, p28"
+Property,属性,isolar_ui,translate,Property 与 Attribute 均译「属性」；元模型属性名保留英文,p47
+Attribute,属性,isolar_ui,translate,Property 与 Attribute 均译「属性」；元模型属性名保留英文,"p9, p447"
+Element,元素,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p3, p25"
+Container,容器,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p3
+Single Container,单容器,isolar_ui,translate,Properties View 配置方式（见 p37）；与 Single Container configuration 单容器配置同一口径,p3
+Multiple Container,多容器,isolar_ui,translate,Properties View 配置方式（见 p37）,p3
+Unmap,取消映射,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p365
+Bulk Edit,批量编辑,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p367
+Validate,校验,isolar_ui,translate,动词；与 Validation 同译「校验」,p61
+Restore Defaults,恢复默认值,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p390
+Select All,全选,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p431, p432"
+Clear All,全部清除,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p431, p432"
+OK,确定,isolar_ui,translate,标准对话框按钮；正文叙述统一译「确定」，引用界面原文时可保留 OK,"p66, p112"
+Cancel,取消,isolar_ui,translate,标准对话框按钮,p345
+Next,下一步,isolar_ui,translate,标准向导按钮,p60
+Back,上一步,isolar_ui,translate,标准向导按钮,"p60, p407"
+Finish,完成,isolar_ui,translate,标准向导按钮,"p139, p434"
+Apply,应用,isolar_ui,translate,标准对话框按钮,"p240, p690"
+Close,关闭,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p571
+Add,添加,isolar_ui,translate,作界面按钮/菜单项时同此译名；作普通叙述动词亦同,"p9, p146"
+Delete,删除,isolar_ui,translate,作界面按钮/菜单项时同此译名；作普通叙述动词亦同,"p9, p539"
+Remove,移除,isolar_ui,translate,作界面动作名时同此译名,"p40, p348"
+Copy,复制,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p5, p150"
+Paste,粘贴,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p34
+Cut,剪切,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p34, p150"
+Rename,重命名,isolar_ui,translate,AR Explorer 编辑选项（见 p26）,p26
+Refresh,刷新,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,p59
+Search,搜索,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p11, p547"
+Select,选择,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p41, p676"
+Yes,是,isolar_ui,translate,标准对话框按钮,"p6, p345"
+No,否,isolar_ui,translate,标准对话框按钮,"p136, p345"
+Browse,浏览,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p198, p431"
+Save,保存,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p187, p667"
+Run,运行,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p6, p276"
+Help,帮助,isolar_ui,translate,通用界面词汇；正文译为此中文，引用英文界面原文时保留英文标签,"p1, p590"
+File,文件,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p8, p25"
+Files,文件,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p6
+Folder,文件夹,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p8, p219"
+File System,文件系统,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p27
+Filesystem,文件系统,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p58
+Path,路径,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p25
+Package Path,包路径,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p25
+Package,包,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p4, p25"
+Package Name,包名称,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p25
+Log File,日志文件,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p588
+Log Path,日志路径,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p595
+Report,报告,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p12, p691"
+Environment Variables,环境变量,general_tech,translate,文档用复数形式（见目录 3.11 Environment Variables）,p6
+Regular Expression,正则表达式,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p26
+Command Line,命令行,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p588
+Command Syntax,命令语法,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p12
+Headless,无界面,general_tech,translate,headless 模式统一译「无界面」；功能名前缀见 keep_en 的 Headless … 条目,p12
+Version,版本,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p28, p268"
+Patch,补丁,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p14, p698"
+Release,版本,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p649
+Framework,框架,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p690
+Interface,接口,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p5, p171"
+Instance,实例,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p118, p344"
+Generator Run,生成器运行,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p12
+Run Time,运行时,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p16
+Compile Time,编译时,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p68
+Design Time,设计时,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p68
+Measurement,测量,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p401
+Calibration,标定,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p401
+Debug,调试,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p453
+Event,事件,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p120, p126"
+Task,任务,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p179
+Core,内核,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p179, p557"
+Single Core,单核,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p179
+Multi Core,多核,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p222, p557"
+Multicore,多核,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p10, p509"
+Partition,分区,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p5, p344"
+Signal,信号,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p10, p358"
+Frame,帧,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p8, p358"
+Gateway,网关,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p308, p518"
+Cluster,簇,general_tech,translate,通信簇；元模型元素名 NmCluster / CanCluster 保留英文,"p310, p675"
+Channel,通道,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p286
+Physical Channel,物理通道,general_tech,translate,元模型元素名 PhysicalChannel 保留英文,p286
+Database,数据库,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p16
+Data Dictionary,数据字典,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p74, p94"
+Constraint,约束,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p7, p324"
+Expression,表达式,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p26
+Conflict,冲突,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p286
+Consistency,一致性,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p142
+Source,源,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p126, p172"
+Target,目标,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p118, p237"
+Source URI,源 URI,general_tech,translate,URI 为缩写，保留英文,p237
+Target URI,目标 URI,general_tech,translate,URI 为缩写，保留英文,p237
+Trigger,触发,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p4, p171"
+Scheduler,调度器,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p186
+Architecture,架构,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p16, p163"
+Abstraction Layer,抽象层,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p16
+Complex Driver,复杂驱动,general_tech,translate,与缩写 CD 译名一致,p16
+Micro-Controller Abstraction Layer,微控制器抽象层,general_tech,translate,与缩写 MCAL 译名一致,p16
+Diagnostic,诊断,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p6, p292"
+Runnable,可运行,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p4, p134"
+Decompose,分解,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p11
+Sub Components,子组件,general_tech,translate,文档用复数形式（见 p559）,"p559, p563"
+Mapping,映射,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p5, p353"
+Mappings,映射,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p203, p342"
+Connection,连接,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p12, p597"
+Connections,连接,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p165, p497"
+Erroneous Connection,错误连接,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p12, p597"
+Bulk,批量,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p7, p65"
+Customization,定制,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p5, p14"
+Persistence,持久化,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p14
+Enable,启用,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p14, p339"
+Disable,禁用,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p3, p14"
+Read-only,只读,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p78
+User Defined,用户定义,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p9, p446"
+Software,软件,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p15, p571"
+Hardware,硬件,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p15
+Rational,有理式,general_tech,translate,CompuScale 类型表述（见 p110）；元模型枚举值保留英文,"p110, p112"
+Linear,线性,general_tech,translate,CompuScale 类型表述（见 p102）；元模型枚举值 LINEAR 保留英文,"p102, p104"
+Deployment,部署,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p15
+Integration,集成,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p13
+Configuration,配置,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p3, p6"
+Configurations,配置,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p205, p276"
+Parameter,参数,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p4, p171"
+Value,值,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p61, p249"
+Values,值,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p217, p677"
+Context,上下文,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p27, p350"
+Caller Context,调用方上下文,general_tech,translate,占位符 CALLER_CONTEXT 保留英文,p212
+Operation,操作,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p188, p195"
+Operation Invoked,操作调用,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p188, p195"
+Project Location,项目位置,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p559
+Output Folder,输出文件夹,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p577
+Build Folder,构建文件夹,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p611
+Pre-Requisites,前提条件,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p4
+Use Case,用例,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p451
+Use Cases,用例,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p9
+Step,步骤,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p199
+Steps,步骤,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p11
+Error Handling,错误处理,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p7
+Panning,平移,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p10
+Zooming,缩放,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p10
+Drill-Down,下钻,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p10
+Tooltips,工具提示,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p668
+Drag and Drop,拖放,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p7
+Right Click,右键单击,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p360
+Double Click,双击,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p28, p218"
+Hyperlink,超链接,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p32
+Status,状态,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p274
+Result,结果,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,p69
+Scope,范围,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p11, p552"
+Duplicate,重复,general_tech,translate,通用技术词汇；采用行业通行译法并全篇统一,"p26, p217"
+ADAPTIVE Support in AR Explorer,AR 浏览器中的 ADAPTIVE 支持,isolar_ui,translate,首现写作「AR 浏览器中的 ADAPTIVE 支持（ADAPTIVE Support in AR Explorer）」，其后用中文；目录与 2 节标题（p3/p19）；ADAPTIVE 为专名前缀，保留英文（定名按用户口径）,p3
+Single Container configuration,单容器配置,isolar_ui,translate,首现写作「单容器配置（Single Container configuration）」，其后用中文；目录与 Properties View 章节标题（p3/p46）；定名按用户口径,p3
+Multiple Container configuration,多容器配置,isolar_ui,translate,首现写作「多容器配置（Multiple Container configuration）」，其后用中文；目录标题（p3/p46），与 Single Container configuration 成对出现,p3
+Disable all tabs except Main,禁用除 Main 之外的所有选项卡,isolar_ui,translate,首现写作「禁用除 Main 之外的所有选项卡（Disable all tabs except Main）」，其后用中文；目录标题（p3/p47）；Main 为选项卡标签，保留英文（定名按用户口径）,p3
+FAQ or Tips & Tricks,常见问题解答与技巧,isolar_ui,translate,首现写作「常见问题解答与技巧（FAQ or Tips & Tricks）」，其后用中文；目录与章节标题（p3/p36/p48）；定名按用户口径,p3
+FAQ / Tips & Tricks,常见问题解答 / 技巧与提示,isolar_ui,translate,首现写作「常见问题解答 / 技巧与提示（FAQ / Tips & Tricks）」，其后用中文；同一章节在另一份目录中的写法（p10/p508）,p10
+Tips & Tricks,技巧与提示,isolar_ui,translate,首现写作「技巧与提示（Tips & Tricks）」，其后用中文；章节标题，全篇 9 处（p3/p4/p10/p36/p48/p90/p117）,p3
+Tips and tricks,技巧与提示,isolar_ui,translate,首现写作「技巧与提示（Tips and tricks）」，其后用中文；Tips & Tricks 的另一种写法（p4/p140）,p4
+AR Package Browser,AR 包浏览器,isolar_ui,translate,首现写作「AR 包浏览器（AR Package Browser）」，其后用中文；AR Package Browser 章节；AR 为专名前缀，保留英文（p6/p243/p244）,"p6, p243"
+Importer,导入器,isolar_ui,translate,首现写作「导入器（Importer）」，其后用中文；全篇 96 处；DBC/LDF/Fibex/ARXML Importer 等复合名的中心词，需统一译名,p9
+Exporter,导出器,isolar_ui,translate,首现写作「导出器（Exporter）」，其后用中文；全篇 61 处；与 Importer 对称，需统一译名,p7
+Functions Tab,Functions 选项卡,isolar_ui,translate,首现写作「Functions 选项卡（Functions Tab）」，其后用中文；Component Editor 选项卡（p4/p120/p122）；Functions 为标签原文，保留英文,p4
+Events Tab,Events 选项卡,isolar_ui,translate,首现写作「Events 选项卡（Events Tab）」，其后用中文；Component Editor 选项卡（p4/p120/p126）；Events 为标签原文，保留英文,p4
+Main tab,Main 选项卡,isolar_ui,translate,首现写作「Main 选项卡（Main tab）」，其后用中文；Component Editor 选项卡（p4/p47/p120）；Main 为标签原文，保留英文,p4
+Rte Error Correction Page,RTE 错误纠正页面,isolar_ui,translate,首现写作「RTE 错误纠正页面（Rte Error Correction Page）」，其后用中文；目录与 RTE Editor 章节（p5/p217）,p5
+SDK Component Code Frame,SDK 组件代码框架,isolar_ui,translate,首现写作「SDK 组件代码框架（SDK Component Code Frame）」，其后用中文；组件代码框架生成章节（p8/p390）,"p8, p390"
+Variation Support,变体支持,isolar_ui,translate,首现写作「变体支持（Variation Support）」，其后用中文；目录章节标题（p5/p202）；与 Variant 变体、Variation Point 变体点保持一致,p5
+Post Build,构建后,general_tech,translate,全篇 36 处；与 Post Build Variant 构建后变体、Post Build Criteria 构建后判据同一口径,"p6, p249"
+Usecase,用例,general_tech,translate,全篇 31 处（含 Usecase Library 章节）,"p144, p179"
+Usecases,用例,general_tech,translate,Usecase 的复数写法，同一译名,p7
+Invocation,调用,general_tech,translate,全篇 148 处；功能调用相关标题与正文的固定译名,"p4, p6"
+Invocation areas,调用入口,general_tech,translate,全篇 36 处，各功能章节固定小节标题；列出可调用该功能的界面位置,"p4, p6"
+User Story,用户故事,general_tech,translate,章节标题（p5/p141/p142）,p5
+Salient Features,主要特性,general_tech,translate,章节标题（p6/p292/p293）,p6
+ADAPTIVE,ADAPTIVE,general_tech,keep_en,保留英文原样；AUTOSAR Adaptive Platform 的专名前缀（p3/p19–p21），不得译为「自适应」。文档亦写作 Adaptive（如 p20 “Synchronization with Generic Editor for Adaptive Support”），同样保留英文,"p3, p19"
+term_en,term_zh,category,rule,notes,source_hint
+DEXT,DEXT,abbreviation,keep_en,术语表未收录；诊断提取缩写；保留英文,v112增量 shard 08 | 
+DID,DID,abbreviation,keep_en,术语表未收录；DCM 数据标识符缩写；保留英文,v112增量 shard 08 | 
+DTC,DTC,abbreviation,keep_en,术语表未收录；诊断故障码缩写；保留英文,v112增量 shard 08 | 
+LHS,,abbreviation,keep_en,Left Hand Side 缩写；正文作“左侧（LHS）”,v112增量 shard 09 | 
+MID,MID,abbreviation,keep_en,术语表未收录；DCM 内存标识符缩写；保留英文,v112增量 shard 08 | 
+OBD,OBD,abbreviation,keep_en,术语表未收录；车载诊断专名；保留英文,v112增量 shard 08 | 
+OEM,OEM,abbreviation,keep_en,整车厂缩写，正文保留英文,v112增量 shard 04 | p0143-u11
+RHS,,abbreviation,keep_en,Right Hand Side 缩写；正文作“右侧（RHS）”,v112增量 shard 09 | 
+UDS,UDS,abbreviation,keep_en,术语表未收录；统一诊断服务专名；保留英文,v112增量 shard 08 | 
+@WrapToJavaAction,@WrapToJavaAction,api,keep_en,Java 注解名,v112增量 shard 18 | 
+ASWLibraryUtils,ASWLibraryUtils,api,keep_en,Java 类名,"v112增量 shard 18,19 | "
+considerAllMethods,considerAllMethods,api,keep_en,API 参数名,v112增量 shard 18 | 
+getInvokingSignature,getInvokingSignature,api,keep_en,API 方法名,v112增量 shard 18 | 
+getNode,getNode,api,keep_en,API 方法名,v112增量 shard 18 | 
+ARTOP Utils,ARTOP Utils,api_lib,keep_en,Java 库（API）分类名,v112增量 shard 18 | 
+ISOLAR Utils,ISOLAR Utils,api_lib,keep_en,Java 库（API）分类名,v112增量 shard 18 | 
+ArtopUtils,ArtopUtils,api_name,keep_en,类名,v112增量 shard 19 | 
+ASWModel,ASWModel,api_name,keep_en,类名,v112增量 shard 19 | 
+ILog,ILog,api_name,keep_en,接口名,v112增量 shard 19 | 
+ISolarAutomation,ISolarAutomation,api_name,keep_en,Java Action 模板块中的 name 值,v112增量 shard 19 | 
+JavaActionCSVGenerator,JavaActionCSVGenerator,api_name,keep_en,类名,v112增量 shard 19 | 
+JavaActionLogFileGenerartor,JavaActionLogFileGenerartor,api_name,keep_en,类名（源文拼写如此）,v112增量 shard 19 | 
+JavaActionUtility,JavaActionUtility,api_name,keep_en,类名,v112增量 shard 19 | 
+ModelUpdate,ModelUpdate,api_name,keep_en,自定义模型更新类名,v112增量 shard 19 | 
+ReadCSVFile,ReadCSVFile,api_name,keep_en,类名,v112增量 shard 19 | 
+ReadExcelData,ReadExcelData,api_name,keep_en,类名,v112增量 shard 19 | 
+SenderReceiverInterface,SenderReceiverInterface,api_name,keep_en,元模型元素名,v112增量 shard 19 | 
+WriteToExcelFile,WriteToExcelFile,api_name,keep_en,类名,v112增量 shard 19 | 
+Assembly connection,Assembly 连接,autosar_concept,keep_en,术语表未收；沿用 V10.3 已交付译文，Assembly 保留英文、connection 译「连接」,"v112增量 shard 11,13,15 | "
+assembly connector,装配连接器,autosar_concept,translate,正文术语；沿用旧版先例译法（p0397-u13）,v112增量 shard 10 | 
+BSW Module Descriptions,基础软件模块描述,autosar_concept,translate,概念名,v112增量 shard 05 | p0180-u11
+CanFD,CanFD,autosar_concept,keep_en,AUTOSAR CAN FD 名称,v112增量 shard 13 | 
+Complex Device Driver,Complex Device Driver,autosar_concept,keep_en,AUTOSAR 复杂设备驱动组件类型；界面与正文保留英文,v112增量 shard 07 | 
+Data Type/Record Element/Array Element,数据类型/记录元素/数组元素,autosar_concept,translate,表格列名；由已收录词条组合（p0398-u07）,v112增量 shard 10 | 
+Delegation Connection,委托连接,autosar_concept,translate,组合内的委托连接,"v112增量 shard 13,15 | "
+delegation ports,委托端口,autosar_concept,translate,"正文术语；沿用旧版先例译法（p0398-u01,p0398-u03）",v112增量 shard 10 | 
+EA Abstraction SWC,EA Abstraction SWC,autosar_concept,keep_en,SWC 类型名；保留英文,v112增量 shard 07 | 
+Feature Model,特征模型,autosar_concept,translate,术语表未收录；AUTOSAR 模板名,v112增量 shard 01 | p0022-u19
+Flattened Composition,扁平化组合,autosar_concept,translate,术语表未收；沿用 V10.3 已交付译文「扁平化组合」,v112增量 shard 11 | 
+Inter-ECU,Inter-ECU,autosar_concept,keep_en,跨 ECU 语境名，保留英文,v112增量 shard 11 | 
+Intra-ECU,Intra-ECU,autosar_concept,keep_en,ECU 内语境名，保留英文,v112增量 shard 11 | 
+Manufacturing Extension,制造扩展,autosar_concept,translate,DBC 制造扩展,v112增量 shard 13 | 
+Manufacturing Extension Template,制造扩展模板,autosar_concept,translate,制造扩展模板,v112增量 shard 13 | 
+Message,报文,autosar_concept,translate,CAN 报文,v112增量 shard 13 | 
+Pdu to Frame Mapping,Pdu 到帧映射,autosar_concept,translate,"映射类型名；由已收录词条（Frame Mapping）组合（p0398-u12,p0398-u13）",v112增量 shard 10 | 
+processing unit,processing unit,autosar_concept,keep_en,HW Element 的种类取值，引号内模型原文,v112增量 shard 07 | 
+RAM Block,RAM Block,autosar_concept,keep_en,NvBlockDescriptor 下的 RAM 块；沿用 V10.3 已交付译法（RAM 保留英文，块内的 Block 亦保留）,v112增量 shard 11 | 
+RAMBlock,RAMBlock,autosar_concept,keep_en,源文无空格写法，按原样保留英文,v112增量 shard 11 | 
+ROM Block,ROM Block,autosar_concept,keep_en,同上,v112增量 shard 11 | 
+ROMBlock,ROMBlock,autosar_concept,keep_en,源文无空格写法，按原样保留英文,v112增量 shard 11 | 
+RTE IMPLEMENTATION PLUGINS,RTE IMPLEMENTATION PLUGINS,autosar_concept,keep_en,术语表未收录；RIPS 全称，首现随 RIPS 括注保留英文,v112增量 shard 06 | 
+SenderReceiver,SenderReceiver,autosar_concept,keep_en,"接口类型专名（""SenderReceiver Interfaces""）",v112增量 shard 04 | p0149-u18
+Service SWC,Service SWC,autosar_concept,keep_en,SWC 类型名；保留英文,v112增量 shard 07 | 
+Some IP,,autosar_concept,keep_en,SOME/IP 在源文中的拼写变体，保留英文原样,v112增量 shard 09 | 
+System Signal/Signal Group,系统信号/信号组,autosar_concept,translate,"表格列名；由已收录词条组合（p0397-u20,p0398-u08）",v112增量 shard 10 | 
+User Defined Attribute,用户定义属性,autosar_concept,translate,用户定义属性,v112增量 shard 13 | 
+Vt,Vt,autosar_concept,keep_en,CompuScale 文本表取值符号,v112增量 shard 04 | p0115-u01
+Atomic,,autosar_element,keep_en,"软件组件类型类别名（AtomicSwComponentType 简称），与 Parameter 成对出现（Parameter 已在术语表内，此处不重复登记）；保留英文（p0466-u05,p0466-u08,p0467-u01）",v112增量 shard 12 | 
+Port interface mapping Set,,autosar_element,keep_en,"PortInterfaceMappingSet 的界面散文写法；保留英文（p0442-u05,p0442-u07）",v112增量 shard 12 | 
+ApplicationEndpoint,,autosar_metamodel,keep_en,元模型元素名（术语小节标题），保留英文,v112增量 shard 09 | 
+Ar DataType,Ar DataType,autosar_metamodel,keep_en,未收录；界面元素名 全片保留英文,v112增量 shard 03 | p0081-u07
+AutoConnectionWizard,,autosar_metamodel,keep_en,元素名（源文无空格写法），保留英文,v112增量 shard 05 | p0178-u07
+BO_Message,BO_Message,autosar_metamodel,keep_en,DBC 报文对象名,v112增量 shard 13 | 
+BswModuleDescriptions,BswModuleDescriptions,autosar_metamodel,keep_en,术语表收单数 BswModuleDescription；复数形式按英文原样保留,v112增量 shard 11 | 
+BswModuleTiming,,autosar_metamodel,keep_en,元模型元素名，保留英文,v112增量 shard 09 | 
+BU_Network,BU_Network,autosar_metamodel,keep_en,DBC 节点对象名,v112增量 shard 13 | 
+BusType,BusType,autosar_metamodel,keep_en,DBC 属性名,v112增量 shard 13 | 
+CanControllerFdConfigurationRequirements,CanControllerFdConfigurationRequirements,autosar_metamodel,keep_en,元模型元素名,v112增量 shard 13 | 
+CanFdFrameSupport,CanFdFrameSupport,autosar_metamodel,keep_en,元模型属性名,v112增量 shard 13 | 
+CanFrameTriggering,CanFrameTriggering,autosar_metamodel,keep_en,元模型元素名,v112增量 shard 13 | 
+category,category,autosar_metamodel,keep_en,ECUC/元模型属性名，保留英文,v112增量 shard 11 | 
+Cluster Coupling,,autosar_metamodel,keep_en,NmConfig 关联项/元模型概念名，保留英文,v112增量 shard 09 | 
+ComBased,,autosar_metamodel,keep_en,Transformer 协议取值（枚举值），保留英文,v112增量 shard 09 | 
+commmonElements/refConditionals,commmonElements/refConditionals,autosar_metamodel,keep_en,术语表未收录；源文如此拼写（含笔误）的元模型元素名；保留英文,v112增量 shard 08 | 
+CommonElement RefConditionals,CommonElement RefConditionals,autosar_metamodel,keep_en,术语表未收录；元模型引用名；保留英文,v112增量 shard 08 | 
+ComponentInSystemInstancerefs,,autosar_metamodel,keep_en,ComponentInSystemInstanceref 的复数形式（源文写法），保留英文（p0385-u12）,v112增量 shard 10 | 
+Compu methods,,autosar_metamodel,keep_en,元模型元素 CompuMethod 的复述写法，保留英文,v112增量 shard 05 | p0177-u03
+ComSignal/ComSignalGroup/ComGroupSignal,,autosar_metamodel,keep_en,三个元素名的斜杠复合写法，保留英文（p0398-u14）,v112增量 shard 10 | 
+ConsumedServiceInstance,,autosar_metamodel,keep_en,元模型元素名，保留英文,v112增量 shard 09 | 
+ContributionSet,ContributionSet,autosar_metamodel,keep_en,术语表未收录；DEXT 元模型元素名无空格写法；保留英文,v112增量 shard 08 | 
+CSE-CODE,CSE-CODE,autosar_metamodel,keep_en,枚举值，保留英文,v112增量 shard 11 | 
+CSE-CODE-FACTOR,CSE-CODE-FACTOR,autosar_metamodel,keep_en,枚举值，保留英文,v112增量 shard 11 | 
+DataConstr,DataConstr,autosar_metamodel,keep_en,未收录；元模型元素名 保留英文,v112增量 shard 03 | p0081-u07
+DataProtoype,DataProtoype,autosar_metamodel,keep_en,源文拼写（DataPrototype 的笔误），V10.3 已交付译文亦保留英文原样,v112增量 shard 11 | 
+DataTypeMaps,DataTypeMaps,autosar_metamodel,keep_en,未收录；元模型元素名 保留英文,v112增量 shard 03 | p0093-u03
+DataWriteAccess,DataWriteAccess,autosar_metamodel,keep_en,元模型元素名,v112增量 shard 04 | p0137-u02
+DiagnosticCommonElement,DiagnosticCommonElement,autosar_metamodel,keep_en,术语表未收录；元模型元素名；保留英文,v112增量 shard 08 | 
+DiagnosticCommonElements,DiagnosticCommonElements,autosar_metamodel,keep_en,术语表未收录；元模型元素名复数；保留英文,v112增量 shard 08 | 
+DiagnosticCommonProps,DiagnosticCommonProps,autosar_metamodel,keep_en,术语表未收录；元模型元素名；保留英文,v112增量 shard 08 | 
+DiagnosticCommonPropsConditional,DiagnosticCommonPropsConditional,autosar_metamodel,keep_en,术语表未收录；元模型元素名；保留英文,v112增量 shard 08 | 
+DirectSuccessor,,autosar_metamodel,keep_en,EOC 编辑器中的操作对象/枚举值，保留英文,v112增量 shard 09 | 
+EcuC,EcuC,autosar_metamodel,keep_en,未收录；ECU 配置模块名 保留英文,"v112增量 shard 03,07 | p0072-u07"
+Ecuc Module,Ecuc 模块,autosar_metamodel,translate,界面中的 Ecuc 配置模块；Ecuc 为模块名保留英文,v112增量 shard 07 | 
+EcuProperties,EcuProperties,autosar_metamodel,keep_en,术语表未收录；元模型节点名；保留英文,v112增量 shard 08 | 
+EcuVariationResolver,EcuVariationResolver,autosar_metamodel,keep_en,未收录；元模型元素名 保留英文,v112增量 shard 03 | p0072-u07
+Event Group,,autosar_metamodel,keep_en,SOME/IP-SD 术语表条目名/元模型元素名，保留英文,v112增量 shard 09 | 
+Event Handler,,autosar_metamodel,keep_en,SOME/IP-SD 术语表条目名/元模型元素名，保留英文,v112增量 shard 09 | 
+Event/Method Id,,autosar_metamodel,keep_en,服务通信页面字段标签，整串保留英文,v112增量 shard 09 | 
+EXTENDEDCAN,EXTENDEDCAN,autosar_metamodel,keep_en,VFrameFormat 枚举值,v112增量 shard 13 | 
+EXTENDEDCAN_FD,EXTENDEDCAN_FD,autosar_metamodel,keep_en,VFrameFormat 枚举值,v112增量 shard 13 | 
+FaltInstanceDescriptor,FaltInstanceDescriptor,autosar_metamodel,keep_en,术语表已收 FlatInstanceDescriptor；源文此处拼写为 FaltInstanceDescriptor，按原样保留英文以不改动标识符,v112增量 shard 11 | 
+FaltInstanceDescriptors,FaltInstanceDescriptors,autosar_metamodel,keep_en,同上，复数写法,v112增量 shard 11 | 
+HW Element,HW Element,autosar_metamodel,keep_en,AUTOSAR 元模型概念 HwElement；本片唯一裸留英文单元（p0227-u12）,v112增量 shard 07 | 
+InternalToPhysical,,autosar_metamodel,keep_en,属性/枚举值，保留英文,v112增量 shard 05 | p0177-u03
+InterRunnableVariable,InterRunnableVariable,autosar_metamodel,keep_en,元模型元素名，保留英文（源文即此写法）,v112增量 shard 11 | 
+LinTpConfig,LinTpConfig,autosar_metamodel,keep_en,LIN 传输协议配置元模型元素名,v112增量 shard 07 | 
+MemAlignment,MemAlignment,autosar_metamodel,keep_en,未收录；属性名 保留英文,v112增量 shard 03 | p0096-u02
+ModeDeclarationGroups,ModeDeclarationGroups,autosar_metamodel,keep_en,未收录；元模型元素名 保留英文,v112增量 shard 03 | p0093-u03
+ModeRequestTypeMaps,ModeRequestTypeMaps,autosar_metamodel,keep_en,未收录；元模型元素名 保留英文,v112增量 shard 03 | p0093-u03
+NetworkEndpoint,,autosar_metamodel,keep_en,元模型元素名（术语小节标题），保留英文,v112增量 shard 09 | 
+New ComBased Transformer,,autosar_metamodel,keep_en,调色板拖放项名，保留英文,v112增量 shard 09 | 
+NVBLockDataMappings,NVBLockDataMappings,autosar_metamodel,keep_en,术语表收 NvBlockDataMapping；源文此处大写与拼写（NVBLock/NvBLock）不一致，一律保留英文原样,v112增量 shard 11 | 
+NvMAdmin,NvMAdmin,autosar_metamodel,keep_en,RoleBasedPortAssignment 允许的服务名，保留英文,v112增量 shard 11 | 
+NvMMirror,NvMMirror,autosar_metamodel,keep_en,同上,v112增量 shard 11 | 
+NvMNotifyInitBlock,NvMNotifyInitBlock,autosar_metamodel,keep_en,同上,v112增量 shard 11 | 
+NvMNotifyJobFinished,NvMNotifyJobFinished,autosar_metamodel,keep_en,同上,v112增量 shard 11 | 
+NvMService,NvMService,autosar_metamodel,keep_en,同上,v112增量 shard 11 | 
+NVNeeds,NVNeeds,autosar_metamodel,keep_en,ROM Block 自动生成的依据，保留英文,v112增量 shard 11 | 
+Paramdef,,autosar_metamodel,keep_en,参数定义文件名/概念名，保留英文（p0398-u14）,"v112增量 shard 10,16 | "
+PDU Triggering,,autosar_metamodel,keep_en,元模型元素名，保留英文,v112增量 shard 09 | 
+PerInstanceParameters,PerInstanceParameters,autosar_metamodel,keep_en,ParameterDataPrototype 的实例参数集合，保留英文,v112增量 shard 11 | 
+PhysicalToInternal,,autosar_metamodel,keep_en,属性/枚举值，保留英文,v112增量 shard 05 | p0177-u03
+portinterfaceMapping set,,autosar_metamodel,keep_en,属性名（源文小写写法），保留英文,v112增量 shard 05 | p0171-u01
+postBuild,postBuild,autosar_metamodel,keep_en,绑定时间取值，文档写作 postbuild；保留英文,v112增量 shard 07 | 
+Prebuild,Prebuild,autosar_metamodel,keep_en,未收录；2.6.1.5.1 标题中的元素名（Prebuild/PostBuild 阶段），保留英文,v112增量 shard 02 | p0068-u08
+ProvidedServiceInstance,,autosar_metamodel,keep_en,元模型元素名，保留英文,v112增量 shard 09 | 
+RamBlockElement,RamBlockElement,autosar_metamodel,keep_en,NvBlockDataMapping 角色，保留英文,v112增量 shard 11 | 
+ReadNvData,ReadNvData,autosar_metamodel,keep_en,NvBlockDataMapping 角色，保留英文,v112增量 shard 11 | 
+RoleBasedPortAssignment,RoleBasedPortAssignment,autosar_metamodel,keep_en,源文另有拼写 RoleBasedPortAssigments（复数且拼写有误），一律保留英文原样,v112增量 shard 11 | 
+Root Sw,,autosar_metamodel,keep_en,AR 浏览器节点名，保留英文,v112增量 shard 09 | 
+Root SwComposition,,autosar_metamodel,keep_en,元素名，保留英文,v112增量 shard 05 | p0164-u06
+RootSwcomposition Prototype,,autosar_metamodel,keep_en,源文小写写法（术语表收录 RootSwCompositionPrototype），保留英文（p0382-u07）,v112增量 shard 10 | 
+RootSwcompositions,,autosar_metamodel,keep_en,源文复数小写写法，保留英文（p0382-u08）,v112增量 shard 10 | 
+RunnableEntity,RunnableEntity,autosar_metamodel,keep_en,元模型元素名,v112增量 shard 04 | p0137-u04
+Service Id,,autosar_metamodel,keep_en,服务通信页面字段标签，整串保留英文；不得拆译（勿写作“服务 Id”）,v112增量 shard 09 | 
+SG_Signal,SG_Signal,autosar_metamodel,keep_en,DBC 信号对象名,v112增量 shard 13 | 
+Signal IPdu,,autosar_metamodel,keep_en,"元素名（源文含空格写法），保留英文（p0398-u11,p0398-u12）",v112增量 shard 10 | 
+Signal-To- Ipdu-Mapping,,autosar_metamodel,keep_en,元模型元素名（源文带空格写法），保留英文（p0398-u14）,v112增量 shard 10 | 
+SoAdConfig,,autosar_metamodel,keep_en,元模型元素名，保留英文,v112增量 shard 09 | 
+SoAdRoutingGroup,,autosar_metamodel,keep_en,元模型元素名，保留英文,v112增量 shard 09 | 
+SocketAddress,,autosar_metamodel,keep_en,元模型元素名（术语小节标题），保留英文,v112增量 shard 09 | 
+SoftwarecomponentToECUMapping,,autosar_metamodel,keep_en,元模型类名，保留英文,v112增量 shard 05 | p0162-u07
+STANDARDCAN,STANDARDCAN,autosar_metamodel,keep_en,VFrameFormat 枚举值,v112增量 shard 13 | 
+STANDARDCAN_FD,STANDARDCAN_FD,autosar_metamodel,keep_en,VFrameFormat 枚举值,v112增量 shard 13 | 
+Successor,,autosar_metamodel,keep_en,EOC 编辑器中的操作对象/枚举值，保留英文；DirectSuccessor 同,v112增量 shard 09 | 
+SwCalibrationAccess,SwCalibrationAccess,autosar_metamodel,keep_en,未收录；属性名 保留英文,v112增量 shard 03 | p0084-u15
+SwImplPolicy,SwImplPolicy,autosar_metamodel,keep_en,未收录；属性名 保留英文,v112增量 shard 03 | p0084-u17
+SwRefreshTiming,SwRefreshTiming,autosar_metamodel,keep_en,源文按此大小写书写；ECUExtract 生成的刷新时序元素，元模型元素名保留英文,v112增量 shard 11 | 
+SyncJumpWidthMax,SyncJumpWidthMax,autosar_metamodel,keep_en,BA 属性名,v112增量 shard 13 | 
+SystemSignal/SystemSignalGroup/SystemGroupSignal,,autosar_metamodel,keep_en,三个元素名的斜杠复合写法，保留英文（p0398-u14）,v112增量 shard 10 | 
+TpAddress,TpAddress,autosar_metamodel,keep_en,传输层地址元模型元素名,v112增量 shard 07 | 
+TpConfig,,autosar_metamodel,keep_en,元模型元素名，保留英文（源文亦作 TPConfig）,v112增量 shard 09 | 
+Transmitter,,autosar_metamodel,keep_en,TpConnection 下的节点/行名，保留英文（源文未译为界面标签）,v112增量 shard 09 | 
+VfbTiming,,autosar_metamodel,keep_en,元模型元素名，保留英文,v112增量 shard 09 | 
+VFrameFormat,VFrameFormat,autosar_metamodel,keep_en,DBC 属性名,v112增量 shard 13 | 
+WrittenNvData,WrittenNvData,autosar_metamodel,keep_en,NvBlockDataMapping 角色；源文另有拼写 WritenNvData，同样保留英文,v112增量 shard 11 | 
+Adaptive Platform,Adaptive Platform,autosar_platform,keep_en,术语表未收录；平台专名保留英文（与 ADAPTIVE 保留英文一致）,v112增量 shard 01 | p0018-u06
+Classic Platform,经典平台,autosar_platform,translate,术语表未收录；与 Adaptive Platform 并列的 AUTOSAR 平台名；按旧版已审计语料统一为「经典平台」,v112增量 shard 01 | p0018-u02
+SwAddrMethod Generation,SwAddrMethod 生成,autosar_section,translate,章节标题（p0438-u15）,v112增量 shard 12 | 
+assembly,,enum,keep_en,表 662 connectionType 取值,v112增量 shard 16 | 
+delegation,,enum,keep_en,表 662 connectionType 取值,v112增量 shard 16 | 
+passthrough,,enum,keep_en,表 662 connectionType 取值,v112增量 shard 16 | 
+BSW Interfaces,,file_format,keep_en,文件夹名（机器标识），保留英文,v112增量 shard 05 | p0156-u06
+DBC.properties,DBC.properties,file_format,keep_en,文件名,v112增量 shard 13 | 
+GeneratedSrvNeedFiles,,file_format,keep_en,工具自动生成的文件夹名（机器标识），保留英文,v112增量 shard 05 | p0162-u11
+Text and ULF,,file_format,keep_en,校验报告格式标签（源文写法「[Text and ULF ]」）；术语表未收录，格式名 Text/ULF 保留英文，正文首现处给出 ULF 全称（p0577-u02）,v112增量 shard 14 | 
+Diagnostic.dmp,Diagnostic.dmp,file_name,keep_en,文件名,v112增量 shard 19 | 
+AR 4x,AR 4x,general_tech,keep_en,AUTOSAR 4.x 代称，正文保留英文,v112增量 shard 04 | p0143-u07
+Clipboard,剪贴板,general_tech,translate,术语表未收录,v112增量 shard 01 | p0028-u02
+Ctrl+<Space>,Ctrl+<Space>,general_tech,keep_en,键盘组合键名，原样保留,v112增量 shard 07 | 
+Default Value,默认值,general_tech,translate,默认值,v112增量 shard 13 | 
+Denominator,分母,general_tech,translate,未收录；compuScale 语境,v112增量 shard 03 | p0097-u08
+EcuParamdef,EcuParamdef,general_tech,keep_en,EcuC 参数定义文件标识符（文档亦写作 paramdef）,v112增量 shard 07 | 
+Factor,因子,general_tech,translate,未收录；compuScale numerator 语境,v112增量 shard 03 | p0108-u03
+Fill routine,填充例程,general_tech,translate,术语表未收录；与 RteRipsFillRoutineRef 配套的生成例程，图题“FILL ROUTINE”即指此；待裁定,v112增量 shard 06 | 
+Flush routine,清空例程,general_tech,translate,术语表未收录；与 RteRipsFlushRoutineRef 配套的生成例程，图题“FLUSH ROUTINE”即指此；待裁定,v112增量 shard 06 | 
+generateCodeFrame,generateCodeFrame,general_tech,keep_en,IDataMappingGenerateCodeFrame 提供方 API 签名，保留英文原样,v112增量 shard 11 | 
+Interval limits,区间限值,general_tech,translate,未收录；Limit 限值 已收录 指上下限,v112增量 shard 03 | p0108-u03
+Interval type,区间类型,general_tech,translate,未收录；枚举值 OPEN / CLOSED / INFINITE（p0108-u05 · p0108-u06 · p0108-u07）保留英文,v112增量 shard 03 | p0108-u03
+Layer,层,general_tech,translate,未收录；Group by Layer 内的 layer 一词,v112增量 shard 03 | p0095-u07
+Legend,图例,general_tech,translate,术语表未收录；System Architecture view Legend→系统架构视图图例,v112增量 shard 01 | p0011-u16
+Network Configuration,网络配置,general_tech,translate,术语表未收录；以太网配置章节标签,"v112增量 shard 01,09 | p0010-u22"
+Numerator,分子,general_tech,translate,未收录；compuScale 语境,v112增量 shard 03 | p0097-u08
+ODX,ODX,general_tech,keep_en,诊断描述文件格式,"v112增量 shard 07,08 | "
+Offset,偏移量,general_tech,translate,未收录；compuScale numerator 语境,v112增量 shard 03 | p0108-u03
+Problem log,问题日志,general_tech,translate,问题日志视图,v112增量 shard 13 | 
+Roll back,回滚,general_tech,translate,术语表未收录；Roll back until this step→回滚到此步骤,"v112增量 shard 01,17 | p0012-u10"
+Service Discovery,服务发现,general_tech,translate,术语表未收录；SOME/IP-SD 场景,"v112增量 shard 01,09 | p0010-u27"
+Socket Connection,套接字连接,general_tech,translate,术语表未收录；以太网配置章节标签,"v112增量 shard 01,09 | p0010-u25"
+Switch Configuration,交换机配置,general_tech,translate,术语表未收录；以太网配置章节标签,"v112增量 shard 01,09 | p0010-u24"
+Tier-I,Tier-I,general_tech,keep_en,供应商层级代号,v112增量 shard 04 | p0143-u11
+Tier-II,Tier-II,general_tech,keep_en,供应商层级代号,v112增量 shard 04 | p0143-u12
+Undo,撤销,general_tech,translate,术语表未收录,v112增量 shard 01 | p0012-u07
+Vt value,Vt 值,general_tech,keep_en,未收录；Vt 为物理量符号 保留英文,v112增量 shard 03 | p0111-u01
+Warning message,警告消息,general_tech,translate,警告消息,v112增量 shard 13 | 
+basePackageName,,identifier,keep_en,generateAdapters 形参名,v112增量 shard 16 | 
+closeOpenPorts,,identifier,keep_en,generateAdapters 形参名,v112增量 shard 16 | 
+componentOrCompositionName,,identifier,keep_en,generateAdapters 形参名,v112增量 shard 16 | 
+config.ext,,identifier,keep_en,定制文件（pdf 内亦写作 Config.ext）,v112增量 shard 16 | 
+ecuInstanceName,,identifier,keep_en,generateAdapters 形参名,v112增量 shard 16 | 
+generateAdapters,,identifier,keep_en,SDK 适配器生成 API 方法名,v112增量 shard 16 | 
+getInputPropertyFilesFolder,,identifier,keep_en,表 633 左列 config.ext API 名称,v112增量 shard 16 | 
+isAutoAlignmentReq,,identifier,keep_en,表 633 左列 config.ext API 名称,v112增量 shard 16 | 
+isDeleteOriginalCompReq,,identifier,keep_en,表 633 左列 config.ext API 名称,v112增量 shard 16 | 
+Log,,identifier,keep_en,表 662 参数名（日志文件路径）,v112增量 shard 16 | 
+Otheropt,,identifier,keep_en,表 662 参数名（其他选项文件路径）,v112增量 shard 16 | 
+outputfolder,,identifier,keep_en,适配器生成向导中的输出文件夹字段名,v112增量 shard 16 | 
+paramdefinition,,identifier,keep_en,SDK 适配器生成所用属性定义文件,v112增量 shard 16 | 
+splitfile,,identifier,keep_en,表 662 参数名,v112增量 shard 16 | 
+subcomponentArPackage,,identifier,keep_en,表 633 左列 config.ext API 名称（原文小写 s）,v112增量 shard 16 | 
+subComponentCompositionArPackage,,identifier,keep_en,表 633 左列 config.ext API 名称,v112增量 shard 16 | 
+subComponentFileName,,identifier,keep_en,表 633 左列 config.ext API 名称,v112增量 shard 16 | 
+subComponentPortInterfacesArPackagePath,,identifier,keep_en,表 633 左列 config.ext API 名称,v112增量 shard 16 | 
+subComponentRootPackagePath,,identifier,keep_en,表 633 左列 config.ext API 名称,v112增量 shard 16 | 
+subComponentSwcImplementationArPackagePath,,identifier,keep_en,表 633 左列 config.ext API 名称,v112增量 shard 16 | 
+vecuProjectName,,identifier,keep_en,generateAdapters 形参名,v112增量 shard 16 | 
+Figures,插图,isolar_doc,translate,术语表未收录；插图列表页标题,v112增量 shard 01 | p0006-u01
+Use-Case Progress,用例进度,isolar_doc,translate,术语表未收录；图 9.79.8（源文图号异常）,v112增量 shard 01 | p0011-u32
+AutoCleanUp,自动清理,isolar_feature,translate,术语表未收录；参照 L448 Auto Connection→自动连接 类推,v112增量 shard 01 | p0004-u32
+AutoConfigureComposition,自动配置组合,isolar_feature,translate,术语表未收录连写形式；L447 Auto Configure Composition→自动配置组合,v112增量 shard 01 | p0004-u30
+CodeFrame,代码框架,isolar_feature,translate,术语表未收录；参照 L973 SDK Component Code Frame→SDK 组件代码框架,v112增量 shard 01 | p0004-u31
+Headless Java Action Execution,无界面 Java Action 执行,isolar_feature,translate,术语表未收录；Headless→无界面（L863）,"v112增量 shard 01,15 | p0004-u25"
+Java Action,Java Action,isolar_feature,keep_en,术语表未收录；ISOLAR-A 功能名与文件类型名；保留英文,"v112增量 shard 01,14,15,18,19 | p0004-u55"
+Java validation file,Java 校验文件,isolar_feature,translate,术语表未收录；Validation 统一「校验」；java 为源文小写原样,v112增量 shard 01 | p0012-u20
+<build_path>,<build_path>,isolar_ui,keep_en,保留英文原样；本片出现的界面串/标识符，术语表未收录,v112增量 shard 17 | 
+About,关于,isolar_ui,translate,小节标题；沿用旧版主导译法 关于（30 次）（p0611-u03 等）,v112增量 shard 15 | 
+Absolute Qualified name,绝对限定名,isolar_ui,translate,参数说明（p0593-u06、p0594-u08）,v112增量 shard 15 | 
+Access/DataSendPoints/Receive points,,isolar_ui,keep_en,路径式标签；术语表未收录，整串保留英文（与术语表 Access point/DataSendPoint/Receive point 的单数形式不构成逐词替换）（p0558-u03）,v112增量 shard 14 | 
+AccessPermission,AccessPermission,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签单数；保留英文,v112增量 shard 08 | 
+AccessPermissions,AccessPermissions,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签复数；保留英文,v112增量 shard 08 | 
+Activation Offset,Activation Offset,isolar_ui,keep_en,术语表未收录；Excel 模板必需列名，沿用已交付译文保留英文,v112增量 shard 06 | 
+AdapterGeneration_CLI_Input,AdapterGeneration_CLI_Input,isolar_ui,keep_en,无界面导出的功能名,v112增量 shard 13 | 
+Add Array Element Link,添加数组元素链接,isolar_ui,translate,未收录,v112增量 shard 03 | p0085-u14
+Add ContributionSet Dialog,Add ContributionSet Dialog,isolar_ui,keep_en,术语表未收录；DEXT 对话框标题；整串保留英文,v112增量 shard 08 | 
+Add DataTypeElement link,添加 DataTypeElement 链接,isolar_ui,translate,未收录；DataTypeElement 为元模型元素名,v112增量 shard 03 | p0090-u04
+Add Existing CoreDefinition,添加现有 CoreDefinition,isolar_ui,translate,右键菜单项；CoreDefinition 为元模型元素名保留英文,v112增量 shard 07 | 
+Add Existing OsApplication,添加现有 OsApplication,isolar_ui,translate,右键菜单项；OsApplication 为元模型元素名保留英文,v112增量 shard 07 | 
+Add Ports,添加端口,isolar_ui,translate,旧版已裁定；按钮名，正文首现括注英文,v112增量 shard 04 | p0122-u02
+Add Record Element Link,添加记录元素链接,isolar_ui,translate,未收录,v112增量 shard 03 | p0085-u12
+Add Repository,添加仓库,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Add Runnables,添加可运行实体,isolar_ui,translate,旧版已裁定为“添加可运行实体”链接,v112增量 shard 04 | p0123-u04
+Add to ArPackage,添加到 ArPackage,isolar_ui,translate,未收录；ArPackage 保留英文（L205）,v112增量 shard 03 | p0083-u06
+AddModule,AddModule,isolar_ui,keep_en,保留英文原样；本片出现的界面串/标识符，术语表未收录,v112增量 shard 17 | 
+Advance Bit Configuration…,高级位配置…,isolar_ui,translate,旧版已裁定；链接名，正文首现括注英文,v112增量 shard 04 | p0118-u07
+Align Configuration editor,对齐配置编辑器,isolar_ui,translate,编辑器名；首现写作「对齐配置编辑器（Align Configuration editor）」,v112增量 shard 07 | 
+Align Proxies,对齐代理,isolar_ui,translate,按钮标签；首现写作「对齐代理（Align Proxies）」,v112增量 shard 07 | 
+Align RTE Configuration Editor,对齐 RTE 配置编辑器,isolar_ui,translate,打开方式菜单项；RTE 保留英文,v112增量 shard 07 | 
+All Connections,全部连接,isolar_ui,translate,连接显示过滤选项,v112增量 shard 13 | 
+Allow self contained Port interface mapping Set,允许自包含的 Port interface mapping Set,isolar_ui,translate,选项标题；动作部分译中文，元素名保留英文（p0442-u05）,v112增量 shard 12 | 
+Already available interfaces,,isolar_ui,keep_en,单选按钮标签，整串保留英文,v112增量 shard 05 | p0155-u06
+Analyzer,分析器,isolar_ui,translate,术语表未收录；仅收录 Diagnostic Extract Diff Analyzer（L350）,"v112增量 shard 01,18 | p0012-u12"
+Application Datatypes,应用数据类型,isolar_ui,translate,数据类型报告条目,v112增量 shard 18 | 
+Apply naming convention rule for SwConnectors,为 SwConnectors 应用命名约定规则,isolar_ui,translate,选项标题（p0442-u15）,v112增量 shard 12 | 
+AR Elements Path,AR 元素路径,isolar_ui,translate,术语表未收录；粘贴辅助对话框字段（Path→路径 L852）,v112增量 shard 01 | p0031-u06
+AR File Name,AR File Name,isolar_ui,keep_en,未收录复合标签（Name 未收录为独立条目）；分组标签保留英文,v112增量 shard 02 | p0061-u04
+AR Package Creation wizard,AR 包创建向导,isolar_ui,translate,向导名,v112增量 shard 05 | p0183-u03
+AR Package Path,AR Package Path,isolar_ui,keep_en,未收录复合标签（Package Path 853 已收录，AR Package Path 本身未收录）；字段标签保留英文,v112增量 shard 02 | p0061-u04
+ARPackage Name,ARPackage Name,isolar_ui,keep_en,导入器对话框分组名,v112增量 shard 13 | 
+ArxmlFileSelectionPage,ArxmlFileSelectionPage,isolar_ui,keep_en,代码/界面标识符,v112增量 shard 13 | 
+ASW Auto Generation,ASW 自动生成,isolar_ui,translate,9.25.4 能力清单项；已交付语料多处同一译法,v112增量 shard 19 | 
+Auto Assembly,自动装配,isolar_ui,translate,自动配置组合对话框中的选项,v112增量 shard 18 | 
+Auto Assembly Connector,自动装配连接器,isolar_ui,translate,特性列表条目,v112增量 shard 18 | 
+Auto Clean Up,自动清理,isolar_ui,translate,功能名；与 shard_01 目录译法一致（p0576-u22）,"v112增量 shard 14,15 | "
+Auto Configuration,自动配置,isolar_ui,translate,术语表未收录；变换名 Entity2Task-Auto Configuration 的组成部分，沿用已交付译文,v112增量 shard 06 | 
+Auto Configure Runnable,自动配置可运行,isolar_ui,translate,特性列表条目；Runnable 按术语表译「可运行」,v112增量 shard 18 | 
+Auto Connect,自动连接,isolar_ui,keep_en,按钮标签，整串保留英文,"v112增量 shard 05,14 | p0174-u05"
+Auto Delegation,自动委托,isolar_ui,translate,自动配置组合对话框中的选项,v112增量 shard 18 | 
+Auto Generation of ASW,自动生成 ASW,isolar_ui,translate,功能名；与 shard_01 目录译法一致（p0576-u12）,v112增量 shard 14 | 
+Auto Instantiation,自动实例化,isolar_ui,translate,9.27 节标题；已交付语料有同一译法，术语表未收录,v112增量 shard 19 | 
+Auto Passthrough Connector,自动直通连接器,isolar_ui,translate,特性列表条目,v112增量 shard 18 | 
+AutoConnection Page,AutoConnection 页面,isolar_ui,translate,向导页面名（向导专名保留英文）,v112增量 shard 05 | p0175-u08
+AutoConnection Wizard,AutoConnection 向导,isolar_ui,translate,向导名（向导专名保留英文）,v112增量 shard 05 | p0173-u100
+AUTOSAR Type Filter,AUTOSAR 类型过滤器,isolar_ui,translate,搜索选项；沿用旧版先例,v112增量 shard 15 | 
+AutoSignalMapping Page,AutoSignalMapping 页面,isolar_ui,translate,页面名；元模型元素名 AutoSignalMapping 保留英文（p0568-u02）,v112增量 shard 14 | 
+Available Action,可用操作,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Available actions,可用操作,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Available Components Section,可用组件区域,isolar_ui,translate,组合定制页面内的区域名；首现写作「可用组件区域（Available Components Section）」,v112增量 shard 18 | 
+Available Profiles,Available Profiles,isolar_ui,keep_en,事件规则配置器页面中的区域标题，以引号引用英文原文，未自造译名,v112增量 shard 18 | 
+Available Rules Under Selected Profile,Available Rules Under Selected Profile,isolar_ui,keep_en,同上，以引号引用英文原文,v112增量 shard 18 | 
+Back Button,返回按钮,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Backup Settings,备份设置,isolar_ui,translate,术语表未收录；Backup→备份（L810）,"v112增量 shard 01,18 | p0012-u16"
+BindingTime,,isolar_ui,keep_en,变体解析选项名；保留英文（p0441-u11）,v112增量 shard 12 | 
+Breadcrumb,面包屑,isolar_ui,translate,AR 包浏览器导航条；首现写作「面包屑（Breadcrumb）」,"v112增量 shard 07,17 | "
+Browse files,浏览文件,isolar_ui,translate,术语表未收录；图题，沿用已交付译文,v112增量 shard 06 | 
+Browse Folder,浏览文件夹,isolar_ui,translate,按钮,v112增量 shard 13 | 
+BSWDT,BSWDT,isolar_ui,keep_en,未收录；AR 浏览器分组（AUTOSAR 模板）名,v112增量 shard 02 | p0040-u04;p0053-u10;p0053-u11
+Bulk Fix Dialog,批量修复对话框,isolar_ui,translate,对话框名；沿用旧版先例译法，正文首现括注英文（p0377-u01）,v112增量 shard 10 | 
+Bulk Import File Preference,Bulk Import 文件首选项,isolar_ui,keep_en,术语表未收录；首选项页名，中心词 Bulk Import 保留英文、File Preference 译出，沿用已交付译文,v112增量 shard 06 | 
+Bulk importer,Bulk importer,isolar_ui,keep_en,术语表未收录；ECU.WORX 首选项菜单条目名，引号内保留英文,v112增量 shard 06 | 
+Can Cluster,CAN 簇,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+CanCluster_Name,CanCluster_Name,isolar_ui,keep_en,属性名,v112增量 shard 13 | 
+Change Directory,更改目录,isolar_ui,translate,"操作名；术语表未收录，按已收录词条组合译出（p0577-u05,p0577-u07,p0581-u03,p0582-u03,p0582-u05）",v112增量 shard 14 | 
+Change Tracker,Change Tracker,isolar_ui,keep_en,术语表未收录；比较合并编辑器右侧变更列表面板名；整串保留英文,v112增量 shard 08 | 
+Check out as Project,检出为项目,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Check to enable Variant expression simplification,勾选以启用变体表达式简化,isolar_ui,translate,选项标题（p0441-u03）,v112增量 shard 12 | 
+Check to resolve variant configuration during the extract,勾选以在提取期间解析变体配置,isolar_ui,translate,选项标题（p0441-u08）,v112增量 shard 12 | 
+Choice Container,Choice Container,isolar_ui,keep_en,未收录（Choice 未收录；Container 已收录 815）；容器模式名整串保留英文,v112增量 shard 02 | p0051-u03
+clear filter button,清除过滤器按钮,isolar_ui,translate,未收录,v112增量 shard 03 | p0085-u02
+Clear Validations button,清除校验按钮,isolar_ui,translate,未收录；与 Validate Button 对称,v112增量 shard 03 | p0095-u04
+Client Server to Signal Mapping,Client Server to Signal Mapping,isolar_ui,keep_en,术语表未收录；Auto Signal Mapping 页面名（图 7.7）；整串保留,v112增量 shard 01 | p0011-u23
+ClientServer Filter,客户端-服务器过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+Code Frame,代码框架,isolar_ui,translate,功能名；与 shard_01 目录译法一致（p0576-u21）,v112增量 shard 14 | 
+Code-Frame,Code-Frame,isolar_ui,keep_en,产品能力专名（复合名，逐词替换会中英混杂）,v112增量 shard 19 | 
+Collapse,折叠,isolar_ui,translate,工具栏按钮,v112增量 shard 13 | 
+Column Index,Column Index,isolar_ui,keep_en,术语表未收录；错误消息中的定位描述，沿用已交付译文保留英文,v112增量 shard 06 | 
+comboViewer,comboViewer,isolar_ui,keep_en,术语表未收录；控件标识符；保留英文,v112增量 shard 08 | 
+Command Actions,命令操作,isolar_ui,translate,章节标题；沿用旧版先例译法（p0385-u01）,v112增量 shard 10 | 
+Common Properties,Common Properties,isolar_ui,keep_en,术语表未收录；ContributionSet 的属性分组名；整串保留英文,v112增量 shard 08 | 
+CommunicationMatrix,,isolar_ui,keep_en,参数/元模型取值，保留英文（p0593-u23）,v112增量 shard 15 | 
+Comparability Check,可比性检查,isolar_ui,translate,配置默认条件对话框中的选项,v112增量 shard 18 | 
+Compare Merge Editor,比较合并编辑器,isolar_ui,translate,术语表未收录该写法（Merge Editor 已收录为“合并编辑器”）；本片按此译法统一,v112增量 shard 08 | 
+Compare With External File,Compare With External File,isolar_ui,keep_en,术语表未收录；菜单命令名；点击路径内保留英文,v112增量 shard 08 | 
+Compare/Merge Editor,比较/合并编辑器,isolar_ui,translate,术语表未收录该写法（Merge Editor 已收录为“合并编辑器”）；本片按此译法统一,v112增量 shard 08 | 
+Complete Report Scope,完整报告范围,isolar_ui,translate,V10.3 已交付先例，逐字沿用,v112增量 shard 18 | 
+Component Code-Frame,组件代码框架,isolar_ui,translate,术语表已收 Component Code Frame Generation→组件代码框架生成；此处为其词根写法,v112增量 shard 11 | 
+Component Code-Frame 4x,Component Code-Frame 4x,isolar_ui,keep_en,产品功能名（4x 代次），保留英文,v112增量 shard 11 | 
+Component Creation,组件创建,isolar_ui,translate,工作流步骤小节标题,v112增量 shard 09 | 
+Component Export,组件导出,isolar_ui,translate,术语表未收；沿用 V10.3 已交付译文「组件导出」,v112增量 shard 11 | 
+Component Kind,Component Kind,isolar_ui,keep_en,术语表未收录；Excel 模板必需列名，沿用已交付译文保留英文,v112增量 shard 06 | 
+Component Overview Table,组件概览表格,isolar_ui,translate,表格名,v112增量 shard 05 | p0167-u03
+Component Signal View,组件信号视图,isolar_ui,translate,"视图名；术语表未收录，按已收录词条组合译出（p0558-u02,p0558-u03）",v112增量 shard 14 | 
+Composite Element,Composite Element,isolar_ui,keep_en,术语表未收录；Auto Signal Mapping 页面名组成部分；整串保留英文,v112增量 shard 01 | p0011-u24
+Composition Creation,组合创建,isolar_ui,translate,工作流步骤小节标题,v112增量 shard 09 | 
+Composition Selection Dialog,组合选择对话框,isolar_ui,translate,9.27.3 节标题，术语表未收录,v112增量 shard 19 | 
+Composition SW Architecture Page,组合 SW 架构页面,isolar_ui,translate,编辑器页面名,v112增量 shard 05 | p0165-u02
+Computation Page,计算页面,isolar_ui,translate,术语表未收录；Auto Signal Mapping 向导页面标签,v112增量 shard 01 | p0011-u18
+Configuration Logger,配置记录器,isolar_ui,translate,术语表未收录；配套视图 Configuration Logger View→配置记录器视图,"v112增量 shard 01,18 | p0004-u54"
+Configure,Configure,isolar_ui,keep_en,超链接标签；术语表未收录，保留英文,v112增量 shard 07 | 
+Configure Data Type,配置数据类型,isolar_ui,translate,"图题 ""Figure: Configure Data Type""",v112增量 shard 04 | p0134-u04
+Configure DCM Usecase,配置 DCM 用例,isolar_ui,translate,按钮名,v112增量 shard 04 | p0149-u01
+Configure Default Condition,配置默认条件,isolar_ui,translate,首现写作「配置默认条件（Configure Default Condition）」,v112增量 shard 18 | 
+Configure DEM Usecase,配置 DEM 用例,isolar_ui,translate,按钮名,"v112增量 shard 04,05 | p0145-u06, p0159-u07"
+Configure EcuM Usecase,配置 EcuM 用例,isolar_ui,translate,按钮名,v112增量 shard 04 | p0150-u01
+Configure FIM Usecase,配置 FIM 用例,isolar_ui,translate,按钮名,"v112增量 shard 04,05 | p0146-u19, p0159-u07"
+Configure Implicit Communication,配置隐式通信,isolar_ui,translate,术语表未收录；RTE Configuration 选项卡中的链接标签，按同一术语 Implicit Communication 统一译名；待裁定,v112增量 shard 06 | 
+Configure Mappings,配置映射,isolar_ui,translate,术语表未收录；小节标题，沿用已交付译文,v112增量 shard 06 | 
+Configure NvM Usecase,配置 NvM 用例,isolar_ui,translate,按钮名,v112增量 shard 04 | p0147-u16
+Configure Pattern Rule,配置模式规则,isolar_ui,translate,按钮标签,v112增量 shard 07 | 
+Configure PDUs and Signals,配置 PDU 与信号,isolar_ui,translate,工作流步骤标题,v112增量 shard 09 | 
+Configure Preferences,Configure Preferences,isolar_ui,keep_en,首选项页面中的选项名,v112增量 shard 04 | p0139-u04
+Configure Project Specific Settings,配置项目特定设置,isolar_ui,translate,选项标题（p0443-u69）,"v112增量 shard 12,16 | "
+Configure rules,Configure rules,isolar_ui,keep_en,"首选项页面中的选项名；同页另有标题 ""Configure Rules""","v112增量 shard 04,05 | p0140-u07, p0175-u06"
+Configure Runnable,Configure Runnable,isolar_ui,keep_en,Configure Runnable 功能/向导名，旧版裁定保留英文,v112增量 shard 04 | p0136-u02
+Configure Runnable wizard,Configure Runnable 向导,isolar_ui,keep_en,"对话框标题 ""Configure Runnable Wizard""",v112增量 shard 04 | p0136-u06
+Configure service based communication,,isolar_ui,keep_en,ISOLAR-A Ethernet 配置页面名，保留英文并登记,v112增量 shard 09 | 
+Configure signal based communication,,isolar_ui,keep_en,ISOLAR-A Ethernet 配置页面名，保留英文并登记,v112增量 shard 09 | 
+Configure System Data Mapping,配置系统数据映射,isolar_ui,translate,章节标题,v112增量 shard 09 | 
+Configure URI Rule,配置 URI 规则,isolar_ui,translate,按钮标签；URI 保留英文,v112增量 shard 07 | 
+Configure Variation Point,配置变体点,isolar_ui,translate,命令名；由已收录词条（Configure、Variation Point）组合（p0384-u02）,v112增量 shard 10 | 
+Configure VLAN,,isolar_ui,keep_en,ISOLAR-A Ethernet 配置页面名；“Configure VLAN 页面”——整串为界面页面名，保留英文并登记；不得自造译名,v112增量 shard 09 | 
+Connection Computation Options page,连接计算选项页面,isolar_ui,translate,AutoConnection 向导页面名,v112增量 shard 05 | p0174-u08
+Connection Editor,连接编辑器,isolar_ui,translate,编辑器名（正文引号内仍写中文）,"v112增量 shard 05,19 | p0171-u04"
+Connection Options,连接选项,isolar_ui,translate,连接显示选项,v112增量 shard 13 | 
+Connection Overview Page,连接概览页面,isolar_ui,translate,向导页面名,v112增量 shard 05 | p0176-u02
+Connections and Open Ports Table,连接与开放端口表格,isolar_ui,translate,表格名,v112增量 shard 05 | p0167-u02
+Consider Access Variables and Events for FlatInstanceDescriptor generation,,isolar_ui,keep_en,首选项复选框标签；术语表未收录，整串保留英文（p0438-u01）,v112增量 shard 12 | 
+Consider equivalent InternalToPhysical conversion and PhysicalToInternal conversion Compu-Methods as compatible,,isolar_ui,keep_en,首选项超长选项串，整串保留英文,v112增量 shard 05 | p0177-u03
+Consider selected ARElements only for combining Variation Point for SwConnectors,仅为 SwConnectors 组合变体点时只考虑所选的 ARElements,isolar_ui,translate,选项标题（p0441-u01）,v112增量 shard 12 | 
+"Contact, Support and Problem Reporting",联系方式、支持与问题报告,isolar_ui,translate,第 10 章标题,v112增量 shard 19 | 
+Contents of exported excel file,导出的 excel 文件的内容,isolar_ui,translate,术语表未收录；小节标题，沿用已交付译文,v112增量 shard 06 | 
+Context Click,右键单击,isolar_ui,translate,未收录；全片按 Right Click 右键单击 统一,v112增量 shard 03 | p0072-u02
+Context Menu Options,上下文菜单选项,isolar_ui,translate,小标题（p0626-u06）,v112增量 shard 15 | 
+ContextComponents,,isolar_ui,keep_en,"对话框字段名（大小写敏感），保留英文（p0389-u22,p0390-u19）",v112增量 shard 10 | 
+Contract Phase,,isolar_ui,keep_en,RTE 代码生成阶段名/标题标签；术语表未收录，正文按源文大小写保留英文（p0573-u01）,v112增量 shard 14 | 
+Contribution Set,Contribution Set,isolar_ui,keep_en,术语表未收录；DEXT 编辑器配置集界面名；整串保留英文,v112增量 shard 08 | 
+Copy LeftToRight,Copy LeftToRight,isolar_ui,keep_en,术语表未收录；比较合并编辑器按钮名；整串保留英文,v112增量 shard 08 | 
+Copy RightToLeft,Copy RightToLeft,isolar_ui,keep_en,术语表未收录；比较合并编辑器按钮名；整串保留英文,v112增量 shard 08 | 
+CopyAllLeftToRight,CopyAllLeftToRight,isolar_ui,keep_en,术语表未收录；p0283“操作”列的合并动作标识；保留英文,v112增量 shard 08 | 
+CopyAllRightToLeft,CopyAllRightToLeft,isolar_ui,keep_en,术语表未收录；p0283“操作”列的合并动作标识；保留英文,v112增量 shard 08 | 
+CopyLeftToRight,CopyLeftToRight,isolar_ui,keep_en,术语表未收录；p0283“操作”列的合并动作标识；保留英文,v112增量 shard 08 | 
+CopyRightToLeft,CopyRightToLeft,isolar_ui,keep_en,术语表未收录；p0283“操作”列的合并动作标识；保留英文,v112增量 shard 08 | 
+CPT_WiperControl_100us,,isolar_ui,keep_en,示例组件原型名（p0618-u05）,v112增量 shard 15 | 
+Create ArPackage,创建 ArPackage,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Create Can Cluster,创建 CAN 簇,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Create Component,创建组件,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Create Composition,创建组合,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Create ECUExtract,Create ECUExtract,isolar_ui,keep_en,右键菜单项，保留英文,v112增量 shard 11 | 
+create new elements,create new elements,isolar_ui,keep_en,选项板名称，保留英文,v112增量 shard 11 | 
+Create OsTask,Create OsTask,isolar_ui,keep_en,术语表未收录；OS 任务属性表格的右键菜单项，处于点击路径中，保留英文,v112增量 shard 06 | 
+create Port Group,创建端口组,isolar_ui,translate,旧版已裁定为“创建端口组”链接,v112增量 shard 04 | p0123-u01
+Create Script,创建脚本,isolar_ui,translate,脚本库工具项（p0474-u03）,v112增量 shard 12 | 
+Create single ARXML file,Create single ARXML file,isolar_ui,keep_en,术语表未收录；按钮标签，沿用已交付译文保留英文,v112增量 shard 06 | 
+Create Some IP Segments,创建 Some IP 分段,isolar_ui,translate,页面操作项标题；Some IP 为协议名，保留英文,v112增量 shard 09 | 
+Create/Assign AR File,Create/Assign AR File,isolar_ui,keep_en,术语表未收录；对话框名；整串保留英文,v112增量 shard 01 | p0027-u02
+Create/Assign ARFile,Create/Assign ARFile,isolar_ui,keep_en,术语表未收录；同上对话框的源文连写形式,v112增量 shard 01 | p0027-u04
+Create<Element>,Create<Element>,isolar_ui,keep_en,未收录；含占位符的界面超链接名，保留英文,v112增量 shard 02 | p0037-u06;p0039-u01
+createproject,,isolar_ui,keep_en,交互式 CLI 命令名（p0607-u04）,v112增量 shard 15 | 
+Creation Dialog,创建对话框,isolar_ui,translate,通用对话框名,v112增量 shard 09 | 
+Custom,,isolar_ui,keep_en,Profile 包结构选项名；保留英文（p0439-u14）,v112增量 shard 12 | 
+Customization Dialog,定制对话框,isolar_ui,translate,对话框名；术语表未收录，沿用先例译法,v112增量 shard 05 | p0152-u01
+Customize ECUExtract version,定制 ECUExtract 版本,isolar_ui,translate,对话框选项标题（p0445-u17）,v112增量 shard 12 | 
+CUSTOMIZE FLATMAP,,isolar_ui,keep_en,ECUExtract 对话框选项名（源文全大写）；整串保留英文（p0445-u20）,v112增量 shard 12 | 
+Customize view,Customize view,isolar_ui,keep_en,未收录；引号内引用的界面菜单项原名,v112增量 shard 02 | p0040-u05;p0053-u17
+Customized Workflow,自定义工作流,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Dashboard,仪表板,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Data Constraints Page,数据约束页面,isolar_ui,translate,表格持久化说明中的页面名；首现处补英文括注,v112增量 shard 18 | 
+DBC File Selection Page,DBC File Selection Page,isolar_ui,keep_en,导入器页名首现保留英文括注,v112增量 shard 13 | 
+DBC Frame Selection Page,DBC Frame Selection Page,isolar_ui,keep_en,导入器页名首现保留英文括注,v112增量 shard 13 | 
+DBC VendorExtensionTemplate,DBC VendorExtensionTemplate,isolar_ui,keep_en,DBC 导入器属性模板示例名,v112增量 shard 13 | 
+DBCFileSelectionPage,DBCFileSelectionPage,isolar_ui,keep_en,代码/界面标识符,v112增量 shard 13 | 
+Default,Default,isolar_ui,keep_en,Profile 包结构选项名；保留英文（p0439-u12）,"v112增量 shard 12,18 | "
+Delegated Provider/Requestor/Provider-Requestor Ports,委托提供者/请求者/提供者-请求者端口,isolar_ui,translate,按钮标签,v112增量 shard 05 | p0168-u02
+Delete Action,删除操作,isolar_ui,translate,合并操作中的可选项,v112增量 shard 13 | 
+Delete Erroneous Container,删除错误容器,isolar_ui,translate,术语表未收录；校验修复项标签，沿用已交付译文,v112增量 shard 06 | 
+Delete link,删除链接,isolar_ui,translate,未收录；与 Add Link 添加链接（L412）对称,v112增量 shard 03 | p0083-u03
+Delete<Element>,Delete<Element>,isolar_ui,keep_en,未收录；含占位符的界面超链接名，保留英文,v112增量 shard 02 | p0038-u03;p0039-u01
+Description,Description,isolar_ui,keep_en,未收录为独立条目；元素属性名／表格字段名，保留英文,v112增量 shard 02 | p0054-u06;p0056-u03;p0067-u06
+Detailed Explanation,详细说明,isolar_ui,translate,对话框小标题,v112增量 shard 05 | p0160-u06
+details,details,isolar_ui,keep_en,未收录；语料库形式为「详情块（details）」，保留英文括注,v112增量 shard 02 | p0062-u03
+Details Area,详细信息区域,isolar_ui,translate,智能删除首选项项名（p0613-u09）,v112增量 shard 15 | 
+DEXT Editor,DEXT 编辑器,isolar_ui,translate,术语表未收录；按 DEXT 加“编辑器”组合；本片按此译法统一,v112增量 shard 08 | 
+Diagnostic Common Element,Diagnostic Common Element,isolar_ui,keep_en,术语表未收录；DEXT 界面元素分类名；整串保留英文,v112增量 shard 08 | 
+Diagnostic Contribution Set,Diagnostic Contribution Set,isolar_ui,keep_en,术语表未收录；DEXT 界面元素分类名；整串保留英文（逐词替换会中英混杂）,v112增量 shard 08 | 
+Diagnostic Service Instance,Diagnostic Service Instance,isolar_ui,keep_en,术语表未收录；DEXT 界面元素分类名；整串保留英文,v112增量 shard 08 | 
+Diff Browser,差异浏览器,isolar_ui,translate,比较/合并编辑器视图；原文拼写为 Diff brower,v112增量 shard 07 | 
+Diff Merge,Diff Merge,isolar_ui,keep_en,产品组件专名；已交付 shard_08/13 一致保留英文，不另造中文名,v112增量 shard 19 | 
+Diff Merge Change Tracker,Diff Merge Change Tracker,isolar_ui,keep_en,术语表未收录；面板全名；整串保留英文,v112增量 shard 08 | 
+DiffMerge,DiffMerge,isolar_ui,keep_en,差异合并功能名，作为定语保留,v112增量 shard 13 | 
+DiffMerge editor,DiffMerge 编辑器,isolar_ui,translate,差异合并编辑器,v112增量 shard 13 | 
+DiffMerge Preference page,DiffMerge 首选项页面,isolar_ui,translate,DiffMerge 首选项页面,v112增量 shard 13 | 
+DiffMerge view,DiffMerge 视图,isolar_ui,translate,DiffMerge 编辑器的第一个区域,v112增量 shard 13 | 
+Display all,全部显示,isolar_ui,translate,全部显示选项,v112增量 shard 13 | 
+Display Configured Runnables,显示已配置的可运行实体,isolar_ui,translate,旧版已裁定；正文首现括注英文,v112增量 shard 04 | p0142-u05
+Do Not Generate,,isolar_ui,keep_en,"SwAddrMethod 生成方式下拉项；整串保留英文（p0438-u17,p0438-u18）",v112增量 shard 12 | 
+Done,完成,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Done Confirmation Box,完成确认框,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Dummy Task,Dummy Task,isolar_ui,keep_en,术语表未收录；工具项“Map all Operation Invoked Events to Dummy Task”的中心词，保留英文,v112增量 shard 06 | 
+ECU Instance REF,,isolar_ui,keep_en,向导控件名（含控件缩写 REF）；术语表未收录，整串保留英文（p0572-u06）,v112增量 shard 14 | 
+Ecu Instance View,ECU 实例视图,isolar_ui,translate,"视图名；术语表收录 Ecu Instance 为「ECU 实例」，此处加 View 组合译出（p0557-u01,p0558-u06,p0558-u07,p0560-u03）",v112增量 shard 14 | 
+Ecuc Resolver,Ecuc Resolver,isolar_ui,keep_en,已求值变体页面单选按钮标签；保留英文,v112增量 shard 07 | 
+Ecuc Values,Ecuc Values,isolar_ui,keep_en,术语表未收录；工作流向导页面标签；保留英文,"v112增量 shard 01,18 | p0011-u35"
+EcuExtractCommbot,EcuExtractCommbot,isolar_ui,keep_en,报表/功能专名（源文连写形式），保留英文,v112增量 shard 18 | 
+Edit,Edit,isolar_ui,keep_en,超链接标签；术语表未收录，保留英文,v112增量 shard 07 | 
+Edit Box,Edit Box,isolar_ui,keep_en,界面控件名，保留英文,v112增量 shard 11 | 
+Edit component Properties,编辑组件属性,isolar_ui,translate,旧版已裁定；正文首现括注英文,v112增量 shard 04 | p0121-u04
+Edit Compu Method,编辑 CompuMethod,isolar_ui,translate,未收录；CompuMethod 为元模型元素名,v112增量 shard 03 | p0103-u06
+Edit configurations,Edit configurations,isolar_ui,keep_en,术语表未收录；导入对话框标签，引号内保留英文,v112增量 shard 06 | 
+Edit ContributionSet Dialog,Edit ContributionSet Dialog,isolar_ui,keep_en,术语表未收录；DEXT 对话框标题；整串保留英文,v112增量 shard 08 | 
+Edit Library,编辑库,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Edit Script,,isolar_ui,keep_en,脚本库右键操作名；保留英文并随后附中文说明（p0478-u02）,v112增量 shard 12 | 
+Edit Values,编辑值,isolar_ui,translate,按钮标签；首现写作「编辑值（Edit Values）」,v112增量 shard 07 | 
+Editing Features,编辑功能,isolar_ui,translate,小节标题,v112增量 shard 09 | 
+Editor Filters for NETS,NETS 的编辑器过滤器,isolar_ui,translate,区域名；NETS 为保留英文的专名（p0397-u18）,v112增量 shard 10 | 
+Editor GUI,编辑器 GUI,isolar_ui,translate,界面分区标题；GUI 保留缩写（p0382-u03）,v112增量 shard 10 | 
+Element creation dialog,元素创建对话框,isolar_ui,translate,术语表未收录；对话框名，沿用已交付译文,v112增量 shard 06 | 
+Element Rename,元素重命名,isolar_ui,translate,术语表未收录；Element→元素（L814）,v112增量 shard 01 | p0025-u03
+Elements,元素,isolar_ui,translate,界面区域名（p0610-u01）,v112增量 shard 15 | 
+EMF Metamodels,,isolar_ui,keep_en,项目属性页树节点名；整串保留英文（p0453-u09）,v112增量 shard 12 | 
+Enable active mode validation of referenced executable entities inside an EOC,,isolar_ui,keep_en,"首选项复选框标签；原文跨两个抽取单元（u08+u09），整串保留英文（p0379-u08,p0379-u09）",v112增量 shard 10 | 
+Enable ECUExtract dialog,启用 ECUExtract 对话框,isolar_ui,translate,章节/选项标题（p0443-u55）,v112增量 shard 12 | 
+Enable Java Action,启用 Java Action,isolar_ui,translate,右键菜单项；Enable 按术语表译「启用」，Java Action 保留英文,v112增量 shard 18 | 
+Enable MCSupportData generation,启用 MCSupportData 生成,isolar_ui,translate,选项标题（p0443-u66）,v112增量 shard 12 | 
+Enable multiple references to same executable entity,,isolar_ui,keep_en,"首选项复选框标签；术语表未收录，整串保留英文（p0379-u04,u05）",v112增量 shard 10 | 
+Enable same triggering frequency validation of referenced executable entities inside an EOC,,isolar_ui,keep_en,"首选项复选框标签；原文跨两个抽取单元（u06+u07），整串保留英文（p0379-u06,p0379-u07）",v112增量 shard 10 | 
+End To End Protection,端到端保护,isolar_ui,translate,编辑器功能名；正文首现括注英文（p0381-u06）,v112增量 shard 10 | 
+Enter Module Name,Enter Module Name,isolar_ui,keep_en,保留英文原样；本片出现的界面串/标识符，术语表未收录,v112增量 shard 17 | 
+Entered Filter Text History,Entered Filter Text History,isolar_ui,keep_en,未收录；过滤框下拉项整串保留英文,v112增量 shard 02 | p0064-u05
+EnvironmentalConditions,EnvironmentalConditions,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签；保留英文,v112增量 shard 08 | 
+Error Info Bar,,isolar_ui,keep_en,"编辑器错误区域名；整串保留英文，正文首现括注（p0375-u07,p0377-u01）",v112增量 shard 10 | 
+ETAS HQ,ETAS 总部,isolar_ui,translate,10.2 节标题（源文缩写 HQ）,v112增量 shard 19 | 
+ETAS Local Sales and Support Offices,ETAS 当地销售与支持办事处,isolar_ui,translate,10.3 节标题,v112增量 shard 19 | 
+ETAS subsidiaries,ETAS 子公司,isolar_ui,translate,10.3 表格行标签,v112增量 shard 19 | 
+ETAS technical support,ETAS 技术支持,isolar_ui,translate,10.3 表格行标签,v112增量 shard 19 | 
+Ethernet Auto Generation Wizard,Ethernet 自动生成向导,isolar_ui,translate,向导名；Ethernet 保留英文，Wizard→向导（与既有分片一致）,v112增量 shard 09 | 
+Ethernet Generation,以太网生成,isolar_ui,translate,特性列表条目,v112增量 shard 18 | 
+Ethernet Network Configuration,Ethernet 网络配置,isolar_ui,translate,图题/小节标题,v112增量 shard 09 | 
+Ethernet Network Page Configuration,Ethernet 网络页面配置,isolar_ui,translate,小节标题,v112增量 shard 09 | 
+Ethernet Networks,Ethernet 网络,isolar_ui,translate,网络列表小节标题,v112增量 shard 09 | 
+Ethernet workflow specification,Ethernet 工作流规范,isolar_ui,translate,图题,v112增量 shard 09 | 
+Event Based EOC,,isolar_ui,keep_en,通用编辑器选项卡名，源文以引号括起，保留英文,v112增量 shard 09 | 
+Event kind,Event kind,isolar_ui,keep_en,术语表未收录；Excel 模板必需列名，沿用已交付译文保留英文,v112增量 shard 06 | 
+Example,示例,isolar_ui,translate,小节标题；沿用旧版先例（p0593-u16）,v112增量 shard 15 | 
+Excel,Excel,isolar_ui,keep_en,产品专名；随 Generate Excel Report 整串保留英文,v112增量 shard 02 | p0065-u05
+Excel Bulk Import,Excel Bulk Import,isolar_ui,keep_en,术语表未收录；EcucValueCollection 右键菜单项，处于点击路径中，按 class-1 规则整串保留英文,v112增量 shard 06 | 
+Executed in Callers Context,Executed in Callers Context,isolar_ui,keep_en,术语表未收录；OsApplication 选项标签，引号内保留英文,v112增量 shard 06 | 
+Existing ArFile,,isolar_ui,keep_en,选项标签；术语表收录 ArFile(keep_en)，复合标签整串保留,v112增量 shard 05 | p0153-u10
+Existing Controllers,Existing Controllers,isolar_ui,keep_en,导入器对话框列名,v112增量 shard 13 | 
+Existing ECUs,Existing ECUs,isolar_ui,keep_en,导入器对话框列名,v112增量 shard 13 | 
+Expand all / Collapse All,全部展开/全部折叠,isolar_ui,translate,未收录；工具栏展开折叠按钮,v112增量 shard 03 | p0071-u05
+expand and collapse all,全部展开 / 全部折叠,isolar_ui,translate,链接名,v112增量 shard 04 | p0151-u03
+Export Additional input file used in headless mode,导出无界面模式下使用的附加输入文件,isolar_ui,translate,无界面导出选项标题（p0478-u03）,v112增量 shard 12 | 
+Export Excel,导出 Excel,isolar_ui,translate,旧版已裁定；上下文菜单项,v112增量 shard 04 | p0151-u09
+Export Headless Input File(s),,isolar_ui,keep_en,导出向导菜单项；保留英文（p0478-u06）,v112增量 shard 12 | 
+Export Library,导出库,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Export Type,导出类型,isolar_ui,translate,未收录,v112增量 shard 03 | p0075-u03
+Export Workflow,导出工作流,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+External File,External File,isolar_ui,keep_en,术语表未收录；菜单命令片段；保留英文,v112增量 shard 08 | 
+External Mode,外部模式,isolar_ui,translate,模式名（p0604-u01）,v112增量 shard 15 | 
+Extract other ECU Data mappings,提取其他 ECU 数据映射,isolar_ui,translate,"选项标题（p0443-u34,p0443-u35）",v112增量 shard 12 | 
+Fast Init file,Fast Init 文件,isolar_ui,keep_en,Fast Init 为功能名/文件名组成部分，保留英文（p0626-u17）,v112增量 shard 15 | 
+fast_init.txt,,isolar_ui,keep_en,文件名（p0626-u21）,v112增量 shard 15 | 
+Feature Based Naming Rule,基于特性的命名规则,isolar_ui,translate,正文首现写作「基于特性的命名规则（Feature Based Naming Rule）」，其后用中文,v112增量 shard 18 | 
+Features,功能特性,isolar_ui,translate,小节标题；沿用旧版正文类先例 功能特性（p0615-u02）,v112增量 shard 15 | 
+File and folder filter,文件和文件夹过滤器,isolar_ui,translate,未收录；各词均已收录（File 847／Folder 849／Filter 790），首现写作「文件和文件夹过滤器（File and folder filter）」，其后用中文,v112增量 shard 02 | p0033-u05
+File name,文件名,isolar_ui,translate,术语表未单列；沿用 V10.3 已交付译文「文件名」（与「包路径」同段）,v112增量 shard 11 | 
+File Names for ECUExtract generation,ECUExtract 生成所用的文件名,isolar_ui,translate,首选项小节标题（p0439-u06）,v112增量 shard 12 | 
+File View,文件视图,isolar_ui,translate,结果视图选项（p0625-u04）,v112增量 shard 15 | 
+File-> Import,File-> Import,isolar_ui,keep_en,菜单路径保留英文,v112增量 shard 13 | 
+File/Package Tree Section,文件/包树区域,isolar_ui,translate,术语表未收录；Section 取 UI 义「区域」（L772）,v112增量 shard 01 | p0031-u07
+File_Name,File_Name,isolar_ui,keep_en,属性名,v112增量 shard 13 | 
+FileNavigator,FileNavigator,isolar_ui,keep_en,术语表未收录；视图名；保留英文,v112增量 shard 08 | 
+Filter & Search operations,过滤与搜索操作,isolar_ui,translate,章节标题；由已收录词条（Filter、Search）组合（p0393-u01）,v112增量 shard 10 | 
+Filter by column,按列过滤,isolar_ui,translate,旧版已裁定；上下文菜单项,v112增量 shard 04 | p0151-u09
+Filter Data,过滤数据,isolar_ui,translate,"装配概览过滤器选项名；术语表未收录，沿用旧版已交付译法（p0537-u03,p0537-u06,p0544-u05）",v112增量 shard 14 | 
+Filter Information,过滤器信息,isolar_ui,translate,表格列名（p0397-u07）,v112增量 shard 10 | 
+Filter Page,过滤页面,isolar_ui,translate,术语表未收录；Filter→过滤器（L790）,v112增量 shard 01 | p0011-u20
+Filter RIPS enabled Data Access,Filter RIPS enabled Data Access,isolar_ui,keep_en,术语表未收录；数据访问选择界面的选项标签，整串保留英文,v112增量 shard 06 | 
+Filters,过滤器,isolar_ui,translate,过滤器,v112增量 shard 13 | 
+Filters and Customization,Filters and Customization,isolar_ui,keep_en,未收录；对话框名，整串保留英文,v112增量 shard 02 | p0033-u04;p0033-u05
+Find References,查找引用,isolar_ui,translate,未收录的复数写法；Find Reference 查找引用 已收录（L402）,"v112增量 shard 03,15 | p0103-u06"
+Fix Duplicate,修复重复,isolar_ui,translate,术语表未收录；校验修复项标签，沿用已交付译文,v112增量 shard 06 | 
+Full Qualified Name,完整限定名,isolar_ui,translate,格式化名称表格列名；首现写作「完整限定名（Full Qualified Name）」,v112增量 shard 07 | 
+Functionality,功能,isolar_ui,translate,章节标题（p0397-u01）,v112增量 shard 10 | 
+Gateway Instance,网关实例,isolar_ui,translate,"系统图形概览视图名；术语表未收录，按已收录词条组合译出（p0552-u04,p0553-u04,p0553-u08,p0554-u01）",v112增量 shard 14 | 
+Gateway Internals,网关内部,isolar_ui,translate,"系统图形概览视图名；术语表未收录，按已收录词条组合译出（p0552-u04,p0553-u04,p0554-u02,p0554-u03）",v112增量 shard 14 | 
+Gateway view legend,网关视图图例,isolar_ui,translate,图例名；术语表未收录，按已收录词条组合译出（p0555-u02）,v112增量 shard 14 | 
+GenAD,,isolar_ui,keep_en,菜单名（p0598 截图文字）,v112增量 shard 15 | 
+General Filters,常规过滤器,isolar_ui,translate,表格列名（过滤器类别）（p0397-u08）,v112增量 shard 10 | 
+General Preference setting,常规首选项设置,isolar_ui,translate,章节标题（p0442-u01）,v112增量 shard 12 | 
+General Syntax,常规语法,isolar_ui,translate,章节标题；术语表未收录，按已收录词条组合译出（p0577-u16）,v112增量 shard 14 | 
+Generate,,isolar_ui,keep_en,超链接标签，保留英文原名,v112增量 shard 05 | p0183-u11
+Generate BSW Implementation Containers,Generate BSW Implementation Containers,isolar_ui,keep_en,术语表未收录；选项标签，引号内保留英文,v112增量 shard 06 | 
+Generate Excel Report,Generate Excel Report,isolar_ui,keep_en,未收录；按钮名整串保留英文,v112增量 shard 02 | p0065-u05
+Generate fibex elements,生成 fibex 元素,isolar_ui,translate,选项标题（p0443-u08）,v112增量 shard 12 | 
+Generate Phase,,isolar_ui,keep_en,"RTE 代码生成阶段名/页签标题；术语表未收录，正文按源文大小写保留英文（p0572-u02,p0572-u05）",v112增量 shard 14 | 
+Generate Report,生成报告,isolar_ui,translate,上下文菜单项；首现写作「生成报告（Generate Report）」,v112增量 shard 18 | 
+Generate SwAddrMethods per ECU Partion,,isolar_ui,keep_en,"SwAddrMethod 生成方式选项（源文拼写 Partion）；整串保留英文（p0438-u25,p0438-u26）",v112增量 shard 12 | 
+Generate SwAddrMethods per SwComponent,,isolar_ui,keep_en,SwAddrMethod 生成方式选项；整串保留英文（p0438-u22）,v112增量 shard 12 | 
+Generate Switch Configuration,,isolar_ui,keep_en,Configure VLAN 页上的复选框标签，源文以引号括起，整串保留英文并登记,v112增量 shard 09 | 
+Generate VP,生成 VP,isolar_ui,translate,未收录；VP 为 Variant Point 缩写 保留,v112增量 shard 03 | p0074-u02
+Generated Containers,生成的容器,isolar_ui,translate,术语表未收录；小节标题，沿用已交付译文,v112增量 shard 06 | 
+Generated SOMEIP Segments,生成的 SOMEIP 分段,isolar_ui,translate,页面小节标题,v112增量 shard 09 | 
+Generation of RTE error file,RTE 错误文件的生成,isolar_ui,translate,功能名；术语表未收录，按已收录词条组合译出（p0573-u03）,v112增量 shard 14 | 
+Generic Naming Rule,通用命名规则,isolar_ui,translate,正文首现写作「通用命名规则（Generic Naming Rule）」，其后用中文,v112增量 shard 18 | 
+Go to Container,转到容器,isolar_ui,translate,未收录；与语料库 Go to Reference→转到引用 同型,v112增量 shard 02 | p0051-u03
+Grid View,网格视图,isolar_ui,translate,视图名,v112增量 shard 05 | p0165-u04
+Group by Layer,按层分组,isolar_ui,translate,未收录,"v112增量 shard 03,04 | p0095-u08, p0119-u04"
+Headless AutoCleanUp,无界面自动清理,isolar_ui,translate,章节标题；沿用旧版 Auto Clean Up→自动清理（p0603-u01）,v112增量 shard 15 | 
+Headless AutoConfigureComposition,无界面自动配置组合,isolar_ui,translate,章节标题；Headless=无界面、Auto Configure Composition=自动配置组合（两者均见术语表），此处为连写形式（p0601-u02）,v112增量 shard 15 | 
+Headless export wizard,无界面导出向导,isolar_ui,translate,无界面导出向导,v112增量 shard 13 | 
+Headless features,无界面功能,isolar_ui,translate,无界面功能列表,v112增量 shard 13 | 
+Headless Log Enhancements,无界面日志增强,isolar_ui,translate,功能名；与 shard_01 目录译法一致（p0576-u23）,v112增量 shard 14 | 
+Headless Report Generation,无界面报告生成,isolar_ui,translate,章节标题（p0599-u05）,v112增量 shard 15 | 
+Headless System Extract,无界面系统提取,isolar_ui,translate,章节标题（p0600-u02）,v112增量 shard 15 | 
+Hide Open Ports,隐藏打开端口,isolar_ui,translate,端口选项复选框,v112增量 shard 13 | 
+Hide Port Short Labels,隐藏端口短标签,isolar_ui,translate,端口选项复选框,v112增量 shard 13 | 
+Hierarchical View,层次视图,isolar_ui,translate,未收录；同族 Flat View 已收录（L702）,v112增量 shard 03 | p0071-u04
+Highlight,高亮,isolar_ui,translate,工具栏按钮,"v112增量 shard 13,14 | "
+Hint Button,提示按钮,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Home Button,主页按钮,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Icons Description,图标说明,isolar_ui,translate,图例小节标题,v112增量 shard 13 | 
+Identification of NETS,NETS 的识别,isolar_ui,translate,小标题；沿用旧版先例译法（p0399-u08）,v112增量 shard 10 | 
+Identifiers,Identifiers,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签；保留英文,v112增量 shard 08 | 
+IGNORE COMSPEC,,isolar_ui,keep_en,ECUExtract 对话框选项名（源文全大写）；整串保留英文（p0445-u22）,v112增量 shard 12 | 
+Ignore Resource Invocation point,忽略资源调用点,isolar_ui,translate,术语表未收录；沿用已交付译文,v112增量 shard 06 | 
+Image with All Connections,含全部连接的图像,isolar_ui,translate,图题,v112增量 shard 13 | 
+Implementation Types,实施类型,isolar_ui,translate,数据类型报告条目,v112增量 shard 18 | 
+Implicit Communication,隐式通信,isolar_ui,translate,术语表未收录；AUTOSAR RTE 概念（RTE 隐式通信配置），建议中文译名“隐式通信”，与已收录的 RTE Configuration/RTE 配置 同类处理；待裁定,v112增量 shard 06 | 
+Implicit Communication Configuration,隐式通信配置,isolar_ui,translate,术语表未收录；对话框标题，按同一术语 Implicit Communication 统一译名；待裁定,v112增量 shard 06 | 
+Import AR Model Update Example,,isolar_ui,keep_en,首选项按钮名；保留英文（p0461-u05）,v112增量 shard 12 | 
+Import configurations,导入配置,isolar_ui,translate,术语表未收录；小节标题，沿用已交付译文,v112增量 shard 06 | 
+Import properties file to update preference values,导入属性文件以更新首选项值,isolar_ui,translate,选项标题（p0442-u02）,v112增量 shard 12 | 
+Import Workflow,导入工作流,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Importer UI,导入器用户界面,isolar_ui,translate,导入器界面,v112增量 shard 13 | 
+importproject,,isolar_ui,keep_en,交互式 CLI 命令名（p0608-u07）,v112增量 shard 15 | 
+Include AR Type,包括 AR 类型,isolar_ui,translate,过滤器选项；沿用旧版先例,v112增量 shard 15 | 
+Info,信息,isolar_ui,translate,术语表未收录；信息框标签；中文全角冒号,v112增量 shard 01 | p0014-u25
+Info Button,信息按钮,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Information Box,信息框,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Information Icon,信息图标,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Inprogress workflow,进行中的工作流,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Input as List,,isolar_ui,keep_en,创建脚本对话框复选框标签；整串保留英文（p0475-u01）,v112增量 shard 12 | 
+Input Data,Input Data,isolar_ui,keep_en,保留英文原样；本片出现的界面串/标识符，术语表未收录,v112增量 shard 17 | 
+Input Files Selection,,isolar_ui,keep_en,RTE 代码生成向导节标题；术语表未收录，整串保留英文（p0572-u06）,v112增量 shard 14 | 
+Inspect Frame,检查帧,isolar_ui,translate,"工具栏按钮；术语表未收录，按已收录词条组合译出（p0561-u03,p0562-u01）",v112增量 shard 14 | 
+Inspect Frame Action,检查帧操作,isolar_ui,translate,"工具栏按钮；术语表未收录，按已收录词条组合译出（p0561-u02,p0561-u04）",v112增量 shard 14 | 
+Installation Details,Installation Details,isolar_ui,keep_en,Help > Installation Details 菜单路径节点，路径内保留英文,v112增量 shard 18 | 
+InstanceRef Button,InstanceRef 按钮,isolar_ui,translate,InstanceRef 为元模型元素名（L214 keep_en）；Button→按钮（L781）,v112增量 shard 01 | p0007-u04
+Interactive,交互式应用,isolar_ui,translate,正文中指交互式应用，与 application 连用（p0603-u08）,v112增量 shard 15 | 
+Interactive CLI,交互式 CLI,isolar_ui,translate,交互式命令行；CLI 见术语表缩写词条（p0607-u06）,v112增量 shard 15 | 
+Interchanging position of steps,互换步骤位置,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+InterEcu_4x,,isolar_ui,keep_en,示例项目名（p0608-u06）,v112增量 shard 15 | 
+Introduction,简介,isolar_ui,translate,小节标题；沿用旧版主导译法 简介（全语料 62 次，引言 2 次）（p0588-u02 等）,v112增量 shard 15 | 
+Invocation Point,调用点,isolar_ui,translate,界面名词；旧版先例（p0599-u04）,v112增量 shard 15 | 
+Is Multicast,,isolar_ui,keep_en,Socket Connection 页复选框标签，源文以引号括起，整串保留英文并登记,v112增量 shard 09 | 
+is Multiple Instantiation Required,,isolar_ui,keep_en,复选框标签；术语表未收录，整串保留英文原名,v112增量 shard 05 | p0153-u06
+ISOLAR-A Commands,ISOLAR-A 命令,isolar_ui,translate,小标题（p0606-u06）,v112增量 shard 15 | 
+ISOLAR-A Java Action File,ISOLAR-A Java Action File,isolar_ui,keep_en,菜单路径条目，原样保留,v112增量 shard 19 | 
+ISOLAR-A-> Import Headless Input File(s),ISOLAR-A-> Import Headless Input File(s),isolar_ui,keep_en,菜单路径保留英文,v112增量 shard 13 | 
+ISOLAR-A/Editors/ComponentEditor/Configure Runnable/DataTypeMappingSet,ISOLAR-A/Editors/ComponentEditor/Configure Runnable/DataTypeMappingSet,isolar_ui,keep_en,首选项页面英文点击路径，按 class-1 规则整串保留英文,v112增量 shard 11 | 
+ISOLAR-B,,isolar_ui,keep_en,产品名（p0607-u02）,v112增量 shard 15 | 
+ISOLAR-B Commands,ISOLAR-B 命令,isolar_ui,translate,小标题（p0607-u02）,v112增量 shard 15 | 
+ISOLAR-Interactive.cmd,,isolar_ui,keep_en,文件名（p0603-u11）,v112增量 shard 15 | 
+J1939Cluster_Name,J1939Cluster_Name,isolar_ui,keep_en,属性名,v112增量 shard 13 | 
+Java Action Modules Explorer,Java Action 模块浏览器,isolar_ui,translate,同上,v112增量 shard 18 | 
+Java Modules Explorer,Java 模块浏览器,isolar_ui,translate,Java Action 模块视图名（图 206）,v112增量 shard 18 | 
+KIELER Lightweight Diagrams,,isolar_ui,keep_en,第三方图形框架专名；术语表未收录，整串保留英文（p0544-u17）,v112增量 shard 14 | 
+LDF IterativeMerge,LDF IterativeMerge,isolar_ui,keep_en,LDF 迭代合并功能名,v112增量 shard 13 | 
+Legacy Importer,传统格式导入器,isolar_ui,translate,术语表未收录（Importer 已收录为“导入器”）；本片按此译法统一,v112增量 shard 08 | 
+Library Creation Features,库创建功能,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Link to Editor,Link to Editor,isolar_ui,keep_en,未收录（Link 未收录；Editor 已收录 759）；超链接名整串保留英文,v112增量 shard 02 | p0041-u02;p0054-u01
+List In-Compatible Ports,,isolar_ui,keep_en,复选框标签，整串保留英文,v112增量 shard 05 | p0171-u01
+List View,列表视图,isolar_ui,translate,结果视图选项（p0625-u04）,v112增量 shard 15 | 
+listprojects,,isolar_ui,keep_en,交互式 CLI 命令名（p0609-u03）,v112增量 shard 15 | 
+Location,,isolar_ui,keep_en,导出组件向导字段标签；保留英文（p0468-u03）,v112增量 shard 12 | 
+Manage Library,管理库,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Mandatory,[必需],isolar_ui,translate,参数表标签；沿用旧版主导译法 [必需]（全语料 20 次，[必填] 仅 2 次）（p0588-u08/p0593/p0594/p0595）,v112增量 shard 15 | 
+Mandatory Step,必做步骤,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Manual Configuration,手动配置,isolar_ui,translate,小节标题,v112增量 shard 09 | 
+Manual Connection Editor Page,手动连接编辑器页面,isolar_ui,translate,编辑器页面名,v112增量 shard 05 | p0170-u01
+Map all Operation Invoked Events to Dummy Task,Map all Operation Invoked Events to Dummy Task,isolar_ui,keep_en,术语表未收录；工具项标签，引号内保留英文,v112增量 shard 06 | 
+Map Contribution Set,Map Contribution Set,isolar_ui,keep_en,术语表未收录；DEXT 按钮名；整串保留英文,v112增量 shard 08 | 
+Map ContributionSet Dialog,Map ContributionSet Dialog,isolar_ui,keep_en,术语表未收录；DEXT 对话框标题；整串保留英文,v112增量 shard 08 | 
+Map Section,Map Section,isolar_ui,keep_en,映射规则文件关键字，历史与同源分片均保留英文,v112增量 shard 13 | 
+Mapping Dialog,映射对话框,isolar_ui,translate,通用对话框名,v112增量 shard 09 | 
+Mapping Rules file,映射规则文件,isolar_ui,translate,映射规则文件,v112增量 shard 13 | 
+Master,Master,isolar_ui,keep_en,未收录；语料库形式为「主块（Master）」，保留英文括注,v112增量 shard 02 | p0062-u03
+Match case,匹配大小写,isolar_ui,translate,搜索选项名；沿用旧版先例（p0620-u09）,v112增量 shard 15 | 
+Matrix View,矩阵视图,isolar_ui,translate,视图名,v112增量 shard 05 | p0166-u01
+Merge Actions,合并操作,isolar_ui,translate,合并操作弹出菜单标题,v112增量 shard 13 | 
+Merge By,Merge By,isolar_ui,keep_en,导入器对话框复选框名,v112增量 shard 13 | 
+Merge Types,合并类型,isolar_ui,translate,合并操作弹出菜单中的合并类型分组标题,v112增量 shard 13 | 
+Merge/ Split SomeIp Segments,合并/拆分 SomeIp 分段,isolar_ui,translate,页面操作项标题；源文 SomeIp 拼写保留,v112增量 shard 09 | 
+Merged Filter,已合并过滤器,isolar_ui,translate,术语表未收录（Filter 已收录为“过滤器”）；本片按此译法统一,v112增量 shard 08 | 
+Miscellaneous,Miscellaneous,isolar_ui,keep_en,Window->Preference->ISOLAR-A 下的路径节点，点击路径内保留英文,v112增量 shard 18 | 
+ModeSwitch Filter,模式切换过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+Navigation Support for RTE Errors,RTE 错误的导航支持,isolar_ui,translate,章节标题；术语表未收录，按已收录词条组合译出（p0573-u06）,v112增量 shard 14 | 
+Navigation to AR Explorer,导航到 AR 浏览器,isolar_ui,translate,"章节标题；术语表收录 AR Explorer 为「AR 浏览器」，组合译出（p0573-u09,p0574-u08）",v112增量 shard 14 | 
+Navigation to Generic Editor,导航到通用编辑器,isolar_ui,translate,章节标题；术语表收录 Generic Editor 为「通用编辑器」，组合译出（p0574-u01）,v112增量 shard 14 | 
+New AR service interfaces,,isolar_ui,keep_en,选项标签，整串保留英文,v112增量 shard 05 | p0156-u02
+New ArFile,,isolar_ui,keep_en,选项标签，整串保留英文,v112增量 shard 05 | p0156-u11
+New E2EProtectionSet,New E2EProtectionSet,isolar_ui,keep_en,选项板元素名，保留英文,v112增量 shard 11 | 
+New element,新元素,isolar_ui,translate,差异视图中的新元素,v112增量 shard 13 | 
+New File,New File,isolar_ui,keep_en,术语表未收录；单元格名称，沿用已交付译文保留英文,v112增量 shard 06 | 
+New File Wizard,新建文件向导,isolar_ui,translate,术语表未收录；向导名，沿用已交付译文,v112增量 shard 06 | 
+New Socket Connection,,isolar_ui,keep_en,调色板中的拖放项标签，源文以引号括起，整串保留英文并登记,v112增量 shard 09 | 
+Next Selection,Next Selection,isolar_ui,keep_en,未收录；导航按钮名,v112增量 shard 02 | p0065-u03
+No Connections,无连接,isolar_ui,translate,连接显示过滤选项,v112增量 shard 13 | 
+No.Of.Entries,条目数列,isolar_ui,translate,表格列名；沿用先例译法（建议后续统一为“条目数”列）,v112增量 shard 05 | p0155-u13
+Non-Autosar Complaint Shortname,,isolar_ui,keep_en,校验提示中的原文写法（Complaint/Shortname），保留英文（p0375-u02）,v112增量 shard 10 | 
+NVBlock Needs,NVBlock Needs,isolar_ui,keep_en,NvBlockDescriptor 选项卡的显示名；源文注释亦称 NvBlockNeeds（术语表已收，keep_en）,v112增量 shard 11 | 
+NvData Filter,NvData 过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+NvData/SenderReceiver Filter,NvData/发送者-接收者过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+NVDataMapping,NVDataMapping,isolar_ui,keep_en,NvBlock 组件编辑器的选项卡名，保留英文,v112增量 shard 11 | 
+NVDataMappingTable,NVDataMappingTable,isolar_ui,keep_en,表格名，保留英文,v112增量 shard 11 | 
+Only Assembly Connections,仅装配连接,isolar_ui,translate,连接显示过滤选项,v112增量 shard 13 | 
+Only Delegation Connections,仅委托连接,isolar_ui,translate,连接显示过滤选项,v112增量 shard 13 | 
+Only Erroneous Connections,仅错误连接,isolar_ui,translate,连接显示过滤选项,v112增量 shard 13 | 
+Open port,打开端口,isolar_ui,translate,打开端口,v112增量 shard 13 | 
+Open Ports,打开端口,isolar_ui,translate,打开端口,"v112增量 shard 13,14,16 | "
+Open Report,Open Report,isolar_ui,keep_en,未收录；按钮名整串保留英文,v112增量 shard 02 | p0065-u05
+Optional,[可选],isolar_ui,translate,参数表标签；沿用旧版唯一译法 [可选]（p0593-u09 等）,v112增量 shard 15 | 
+OsTask Properties,OS 任务属性,isolar_ui,translate,术语表未收录；属性页名，沿用已交付译文,v112增量 shard 06 | 
+Override and Update,Override and Update,isolar_ui,keep_en,术语表未收录；比较合并编辑器操作名；保留英文,v112增量 shard 08 | 
+Override existing Variation Point,Override existing Variation Point,isolar_ui,keep_en,术语表未收录；勾选项标签，引号内保留英文,v112增量 shard 06 | 
+Overview Toolbar,概览工具栏,isolar_ui,translate,概览界面工具栏,v112增量 shard 13 | 
+Overwrite,覆盖,isolar_ui,translate,合并方式选项,v112增量 shard 13 | 
+Overwrite Action,覆盖操作,isolar_ui,translate,合并操作中的可选项,v112增量 shard 13 | 
+Package structure for ECUExtract Generation,ECUExtract 生成所用的包结构,isolar_ui,translate,首选项小节标题（p0439-u17）,v112增量 shard 12 | 
+Package View,包视图,isolar_ui,translate,结果视图选项（p0625-u02）,v112增量 shard 15 | 
+Package_Name,Package_Name,isolar_ui,keep_en,属性名,v112增量 shard 13 | 
+Palette,调色板,isolar_ui,translate,系统编辑器右侧的调色板；已交付分片 0 次出现，本片按类 2 口径写中文,v112增量 shard 09 | 
+Palette Drop,,isolar_ui,keep_en,文档中的尖括号标注 <Palette Drop>，属排版标记，保留英文,v112增量 shard 09 | 
+Parameter Filter,参数过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+Parameter/SenderReceiver Filter,参数/发送者-接收者过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+Parent AR Package,父级 AR 包,isolar_ui,translate,术语表未收录；AR Package→AR 包；Package→包（L854）,v112增量 shard 01 | p0031-u05
+Paste Assist,粘贴辅助,isolar_ui,translate,术语表未收录；粘贴辅助对话框的简写形式,v112增量 shard 01 | p0030-u06
+Paste Assist Dialog,粘贴辅助对话框,isolar_ui,translate,术语表未收录；Paste→粘贴（L835）＋Dialog→对话框（L761）,v112增量 shard 01 | p0031-u01
+Path Section,Path Section,isolar_ui,keep_en,映射规则文件关键字，历史与同源分片均保留英文,v112增量 shard 13 | 
+Pattern Rule,模式规则,isolar_ui,translate,模式规则配置项；与术语表「Naming Rule→命名规则」「Mapping Rule→映射规则」同构,v112增量 shard 07 | 
+PBS,PBS,isolar_ui,keep_en,构建后变体相关缩写（PBS 父元素）；术语表未收录,v112增量 shard 07 | 
+Plain Text,纯文本,isolar_ui,translate,"报告格式选项；术语表未收录，按已收录词条组合译出（p0581-u11,p0583-u07）",v112增量 shard 14 | 
+Port Filters,端口过滤器,isolar_ui,translate,选项组名,v112增量 shard 05 | p0174-u10
+Port Interface Configuration,端口接口配置,isolar_ui,translate,章节标题,v112增量 shard 09 | 
+Port Interface Filter Section,端口接口过滤器区域,isolar_ui,translate,区域名,v112增量 shard 05 | p0171-u05
+Port Options,端口选项,isolar_ui,translate,组合概览的端口显示选项分组标题,v112增量 shard 13 | 
+Port Options group,端口选项分组,isolar_ui,translate,端口选项分组,v112增量 shard 13 | 
+Port Short Label,端口短标签,isolar_ui,translate,端口短标签,v112增量 shard 13 | 
+Ports Group Table,端口组表格,isolar_ui,translate,表格名,v112增量 shard 05 | p0169-u04
+Ports Page,端口页面,isolar_ui,translate,编辑器页面名,v112增量 shard 05 | p0169-u01
+Ports Table,端口表格,isolar_ui,translate,表格名,v112增量 shard 05 | p0169-u03
+Position in Task,Position in Task,isolar_ui,keep_en,术语表未收录；Excel 模板必需列名，沿用已交付译文保留英文（元模型名 PositionInTask 亦保留英文）,v112增量 shard 06 | 
+Precedence Flag,Precedence Flag,isolar_ui,keep_en,映射规则文件关键字，历史与同源分片均保留英文,v112增量 shard 13 | 
+Preference,首选项,isolar_ui,translate,界面名词（p0599-u04、p0614-u01）,v112增量 shard 15 | 
+Previous Selection,Previous Selection,isolar_ui,keep_en,未收录；导航按钮名,v112增量 shard 02 | p0065-u03
+Problems View,问题视图,isolar_ui,translate,Eclipse 视图名；首现写作「问题视图（Problems View）」,v112增量 shard 18 | 
+Profile,配置文件,isolar_ui,translate,首选项小节标题，与已有术语 Backup 无关（p0439-u10）,"v112增量 shard 12,18 | "
+Profile Based Validation,基于配置文件的校验,isolar_ui,translate,用户自定义校验/基于配置文件校验两种校验方式之一,v112增量 shard 19 | 
+Profile Based Validations,基于配置文件的校验,isolar_ui,translate,术语表未收录；Profile 指校验配置文件；Validation 统一「校验」（L802）,v112增量 shard 01 | p0012-u23
+Program to Run,要运行的程序（Program to Run）,isolar_ui,translate,调试配置窗口内标签；正文首现括注英文原名,v112增量 shard 19 | 
+Project Explorer,Project Explorer,isolar_ui,keep_en,未收录；Eclipse 透视图名，语料库已统一保留英文,v112增量 shard 02 | p0057-u08
+Project management Commands,项目管理命令,isolar_ui,translate,小标题（p0606-u04）,v112增量 shard 15 | 
+Project Name,项目名称,isolar_ui,translate,未收录,v112增量 shard 03 | p0074-u06
+Project specific settings,项目特定设置,isolar_ui,translate,9.24 节正文,v112增量 shard 19 | 
+Project View,项目视图,isolar_ui,translate,结果视图选项（p0624-u05）,v112增量 shard 15 | 
+Proxy Type,代理类型,isolar_ui,translate,代理/URI 规则配置界面字段标签；首现写作「代理类型（Proxy Type）」,v112增量 shard 07 | 
+Query Search,查询搜索,isolar_ui,translate,搜索页面选项；沿用旧版先例（p0622-u04）,v112增量 shard 15 | 
+Query Text,查询文本,isolar_ui,translate,搜索字段名；沿用旧版先例（p0623-u02）,v112增量 shard 15 | 
+Reference Dialog,引用对话框,isolar_ui,translate,"对话框名；沿用旧版先例译法（p0376-u02,p0397-u22）",v112增量 shard 10 | 
+Reference Style,引用样式,isolar_ui,translate,组合框类型名,v112增量 shard 05 | p0155-u08
+Refresh project button,刷新项目按钮,isolar_ui,translate,未收录；由「刷新（Refresh）」+ 项目 + 按钮 复合,v112增量 shard 03 | p0071-u02
+Remember my choice and do not show this dialog again,记住我的选择，并且不再显示此对话框,isolar_ui,translate,对话框选项标题（p0446-u01）,v112增量 shard 12 | 
+Remove All,移除全部,isolar_ui,translate,搜索上下文菜单项；旧版作“移除全部（Remove All）”，本片为窄标签槽位，按规范用中文（p0626-u14）,v112增量 shard 15 | 
+Remove Selected,移除选定项,isolar_ui,translate,搜索上下文菜单项（p0626-u12）,v112增量 shard 15 | 
+Report Content,报告内容,isolar_ui,translate,报告生成向导中的选项,v112增量 shard 18 | 
+Reset Button,重置按钮,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Reset Configuration,重置配置,isolar_ui,translate,首现写作「重置配置（Reset Configuration）」,v112增量 shard 18 | 
+Reset Perspective,Reset Perspective,isolar_ui,keep_en,未收录（Reset 未收录；Perspective 已收录 795）；菜单项整串保留英文,v112增量 shard 02 | p0057-u08
+Resolve Up To,解析至,isolar_ui,translate,未收录；变体导出参数,v112增量 shard 03 | p0073-u09
+Resolved Proxy,已解析代理,isolar_ui,translate,对齐代理界面列名；首现写作「已解析代理（Resolved Proxy）」,v112增量 shard 07 | 
+Restart Now,Restart Now,isolar_ui,keep_en,保留英文原样；本片出现的界面串/标识符，术语表未收录,v112增量 shard 17 | 
+Restore Default,恢复默认值,isolar_ui,translate,首现写作「恢复默认值（Restore Default）」,v112增量 shard 18 | 
+Result Views,结果视图,isolar_ui,translate,搜索结果选项（p0624 段）,v112增量 shard 15 | 
+Retain References Dialog,保留引用对话框,isolar_ui,translate,对话框名；沿用旧版先例译法，正文首现括注英文（p0378-u01）,v112增量 shard 10 | 
+Root Sw Composition,Root Sw 组合,isolar_ui,translate,"正文写法（源文含空格）；与上一条同译（p0382-u09,p0382-u10,p0382-u11,p0382-u13,p0382-u15,p0383-u01）",v112增量 shard 10 | 
+RootSw Composition,RootSw 组合,isolar_ui,translate,组合框标签；RootSw 为元素名词头，保留英文并后接中文（p0382-u06）,v112增量 shard 10 | 
+Routines,Routines,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签；保留英文,v112增量 shard 08 | 
+Row header,行标题,isolar_ui,translate,未收录；表格行标题,v112增量 shard 03 | p0105-u02
+Row Index,Row Index,isolar_ui,keep_en,术语表未收录；错误消息中的定位描述，沿用已交付译文保留英文,v112增量 shard 06 | 
+RTE Code Generation Wizard,RTE 代码生成向导,isolar_ui,translate,"向导名；术语表未收录，按已收录词条（RTE、Code Generation）组合译出（p0571-u02,p0572-u02,p0572-u03,p0572-u04,p0573-u05）",v112增量 shard 14 | 
+RTE Contract Phase,RTE Contract Phase,isolar_ui,keep_en,未收录；RTE 生成阶段名，保留英文,v112增量 shard 02 | p0032-u01
+Rule Configurator,规则配置器,isolar_ui,translate,用户命名约定下的页面名,v112增量 shard 18 | 
+Rule name,Rule name,isolar_ui,keep_en,URI 规则配置字段标签；术语表未收录，按规范保留英文原文,v112增量 shard 07 | 
+Rules Category,规则类别,isolar_ui,translate,智能删除首选项项名（p0613-u07/u08 上下文）,v112增量 shard 15 | 
+Rules List,规则列表,isolar_ui,translate,智能删除首选项项名；沿用旧版先例（p0613-u07）,v112增量 shard 15 | 
+Run a product,运行产品（Run a product）,isolar_ui,translate,调试配置选项值；正文首现括注英文原名,v112增量 shard 19 | 
+Run AR Validation on Export,导出时运行 AR 校验,isolar_ui,translate,未收录；AR Validation 为工具内校验命令名,v112增量 shard 03 | p0075-u05
+Run Command,Run Command,isolar_ui,keep_en,术语表未收录；菜单项名；点击路径内保留英文,v112增量 shard 08 | 
+Run Configuration,Run Configuration,isolar_ui,keep_en,术语表未收录；菜单项名；点击路径内保留英文,v112增量 shard 08 | 
+Run Configurations,Run Configurations,isolar_ui,keep_en,术语表未收录；菜单项名；点击路径内保留英文,v112增量 shard 08 | 
+Run Script,Run Script,isolar_ui,keep_en,脚本库右键菜单项；V11.2 shard_12 先例为引号内保留英文,v112增量 shard 18 | 
+Run Scripts,,isolar_ui,keep_en,脚本库右键操作名；保留英文并随后附中文说明（p0478-u02）,v112增量 shard 12 | 
+Search Options,搜索选项,isolar_ui,translate,搜索页面小标题；沿用旧版先例（p0620-u08）,v112增量 shard 15 | 
+Search Page,搜索页面,isolar_ui,translate,搜索页面标题；沿用旧版先例（p0619-u08）,v112增量 shard 15 | 
+Search Signal Action,搜索信号操作,isolar_ui,translate,"工具栏按钮；术语表未收录，按已收录词条组合译出（p0560-u02,p0560-u03）",v112增量 shard 14 | 
+SecurityLevels,SecurityLevels,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签；保留英文,v112增量 shard 08 | 
+Select ArPackage,选择 ArPackage,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Select Can Cluster,选择 CAN 簇,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Select Component,选择组件,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Select Composition,选择组合,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Select ECU,Select ECU,isolar_ui,keep_en,导入器对话框页名，历史译法保留英文,v112增量 shard 13 | 
+Select ECUs,Select ECUs,isolar_ui,keep_en,导入器对话框页名，历史译法保留英文,v112增量 shard 13 | 
+Select File,Select File,isolar_ui,keep_en,未收录复合标签（Group 未收录为独立条目）；整串保留英文,v112增量 shard 02 | p0061-u03
+Sender Receiver Composite Element to Signal Mapping,Sender Receiver Composite Element to Signal Mapping,isolar_ui,keep_en,术语表未收录；Auto Signal Mapping 页面名（图 7.8）；整串保留,v112增量 shard 01 | p0011-u24
+Sender Receiver to Signal Mapping,Sender Receiver to Signal Mapping,isolar_ui,keep_en,术语表未收录；Auto Signal Mapping 页面名（图 7.5）；逐词替换会中英混杂；整串保留,v112增量 shard 01 | p0011-u21
+SenderReceiver Filter,发送者-接收者过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+SenderReceiver/NvData Filter,发送者-接收者/NvData 过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+SenderReceiver/Parameter Filter,发送者-接收者/参数过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+Server and Client Port Configuration,服务器与客户端端口配置,isolar_ui,translate,Socket Connection 页内小节标题,v112增量 shard 09 | 
+Server Mode,服务器模式,isolar_ui,translate,模式名（p0603-u06/u08）,v112增量 shard 15 | 
+Server Mode Interactive Application,服务器模式交互式应用,isolar_ui,translate,章节标题；逐词可译（p0603-u06）,v112增量 shard 15 | 
+Service Based Communication,基于服务的通信,isolar_ui,translate,页面/章节标题,v112增量 shard 09 | 
+Service Based Workflow,基于服务的工作流,isolar_ui,translate,章节标题,v112增量 shard 09 | 
+Service Configuration UI,服务配置 UI,isolar_ui,translate,SOME/IP-SD 工作流页面名,v112增量 shard 09 | 
+Service Discovery Module,服务发现模块,isolar_ui,translate,Socket connection 配置下的模块名；“服务发现（Service Discovery）”已在本片 p0331-u12 首现括注，其后用中文,v112增量 shard 09 | 
+Service Filter,服务过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+Service Oriented Configuration,面向服务的配置,isolar_ui,translate,章节标题,v112增量 shard 09 | 
+Service Table,Service Table,isolar_ui,keep_en,术语表未收录；DEXT 服务表界面名；整串保留英文,v112增量 shard 08 | 
+ServiceClass,ServiceClass,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签；保留英文,v112增量 shard 08 | 
+ServiceClasses,ServiceClasses,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签复数；保留英文,v112增量 shard 08 | 
+Services,Services,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签；保留英文,v112增量 shard 08 | 
+ServiceTables,ServiceTables,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签；保留英文,v112增量 shard 08 | 
+Sessions,Sessions,isolar_ui,keep_en,术语表未收录；DCM 页面分组标签；保留英文,v112增量 shard 08 | 
+Set,Set,isolar_ui,keep_en,变体数据右键操作项；术语表未收录，保留英文,v112增量 shard 07 | 
+Short Label,短标签,isolar_ui,translate,短标签,v112增量 shard 13 | 
+Shortname Text,短名称文本,isolar_ui,translate,搜索字段名；沿用旧版先例（p0620 段）,v112增量 shard 15 | 
+Show All Filter,全部显示过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+Show ASW/BSW Components,显示 ASW/BSW 组件,isolar_ui,translate,切换按钮标签；ASW、BSW 保留英文,v112增量 shard 07 | 
+Show BSW Components,显示 BSW 组件,isolar_ui,translate,切换按钮标签,v112增量 shard 07 | 
+Show Bsw Modules,显示 Bsw 模块,isolar_ui,translate,上下文菜单标签；Bsw 为模块名保留,v112增量 shard 07 | 
+Show Calibratable DataTypes,显示可标定 DataTypes,isolar_ui,translate,未收录,v112增量 shard 03 | p0084-u14
+Show Component Prototypes of Selected ECU Instance,,isolar_ui,keep_en,过滤器选项名；整串保留英文，正文首现括注（p0397-u10）,v112增量 shard 10 | 
+Show Current Nets Associated to Signals Only,Show Current Nets Associated to Signals only,isolar_ui,keep_en,过滤器选项名；整串保留英文，正文首现括注（p0397-u18）,"v112增量 shard 10,11 | "
+Show Current Nets Only,Show Current Nets only,isolar_ui,keep_en,过滤器选项名；整串保留英文，正文首现括注（p0397-u18）,"v112增量 shard 10,11 | "
+Show Data Element of Open Ports Only,,isolar_ui,keep_en,过滤器选项名；整串保留英文，正文首现括注（p0397-u12）,v112增量 shard 10 | 
+Show Data Element of Outer Ports Only,,isolar_ui,keep_en,过滤器选项名；整串保留英文，正文首现括注（p0397-u17）,v112增量 shard 10 | 
+Show Data Elements Associated to Signals only,,isolar_ui,keep_en,过滤器选项名；整串保留英文，正文首现括注（p0397-u15）,v112增量 shard 10 | 
+Show data elements of PPort Prototypes only,,isolar_ui,keep_en,过滤器选项名（源文小写写法）；整串保留英文，正文首现括注（p0397-u16）,v112增量 shard 10 | 
+Show DataTypes from ArPackage,显示 ArPackage 中的 DataTypes,isolar_ui,translate,未收录；与 Show MappingSets from ArPackage 同族,v112增量 shard 03 | p0084-u07
+Show DataTypes from Project,显示 DataTypes,isolar_ui,translate,未收录；Show MappingSets 显示 MappingSets（L400）的同族长写法,v112增量 shard 03 | p0084-u05
+Show DataTypes used by the Component,显示该组件所用的 DataTypes,isolar_ui,translate,未收录,v112增量 shard 03 | p0084-u10
+Show In,Show In,isolar_ui,keep_en,未收录；仅收录 Show In AUTOSAR Explorer(392)/Show in AR Explorer(393)/Show in Filesystem Navigator(394)，菜单项 Show In 本身未收录,v112增量 shard 02 | p0053-u16;p0060-u01;p0040-u05
+Show in Folder,,isolar_ui,keep_en,脚本库右键操作名；保留英文并随后附中文说明（p0478-u02）,v112增量 shard 12 | 
+Show MappingSets from ArPackage,显示 ArPackage 中的 MappingSets,isolar_ui,translate,未收录,v112增量 shard 03 | p0094-u08
+Show MappingSets from Project,显示 MappingSets,isolar_ui,translate,未收录；Show MappingSets（L400）的长写法,v112增量 shard 03 | p0094-u06
+Show MappingSets used by the Component,显示该组件所用的 MappingSets,isolar_ui,translate,未收录,v112增量 shard 03 | p0094-u11
+Show Merged Files,Show Merged Files,isolar_ui,keep_en,未收录；工具栏按钮名,v112增量 shard 02 | p0059-u02
+Show more,显示更多,isolar_ui,translate,术语表未收录；AR 浏览器分页选项标签,v112增量 shard 01 | p0025-u01
+Show Nets Spanning ECU Instances Only,,isolar_ui,keep_en,过滤器选项名；整串保留英文，正文首现括注（p0397-u18）,v112增量 shard 10 | 
+Show NvM Attributes,显示 NvM 属性,isolar_ui,translate,旧版已裁定为“显示 NvM 属性”复选框,v112增量 shard 04 | p0148-u05
+Show Only Assembly Connections,,isolar_ui,keep_en,装配概览过滤器选项名；术语表未收录，整串保留英文并在正文首现处括注（英文名按源文行分割落在 p0544-u05+u06 两单元，译文分割位置与源文一致）（p0544-u05）,v112增量 shard 14 | 
+Show only nets spanning ECU instances,Show only nets spanning ECU instances,isolar_ui,keep_en,编辑器过滤器标签，V10.3 已交付译法为「仅显示跨 ECU 实例的互联（Show only nets spanning ECU instances）」：首现附中文释义、其后保留英文,v112增量 shard 11 | 
+Show Signal Information,显示信号信息,isolar_ui,translate,"右键菜单项；术语表未收录，正文首现括注英文（p0558-u09,p0558-u10）",v112增量 shard 14 | 
+Show Signal References Belonging to the Selected Cluster,,isolar_ui,keep_en,"过滤器选项名；整串保留英文，首现（u11）括注其后（u21）仅中文（p0397-u11,p0397-u21）",v112增量 shard 10 | 
+Show Signal References which matches Data Type of Data Element,,isolar_ui,keep_en,过滤器选项名；整串保留英文，正文首现括注（p0397-u22）,v112增量 shard 10 | 
+Show timing requirements and guarantees,,isolar_ui,keep_en,首选项复选框标签；术语表未收录，整串保留英文（p0379-u03）,v112增量 shard 10 | 
+Show Unmapped Signal References,,isolar_ui,keep_en,过滤器选项名；整串保留英文，正文首现括注（p0397-u23）,v112增量 shard 10 | 
+Show/Hide Proxy System Constants,显示/隐藏代理系统常量,isolar_ui,translate,未收录；Proxy 代理 与 System Constant 系统常量 已收录,v112增量 shard 03 | p0071-u03
+Shown In,在其中显示,isolar_ui,translate,搜索结果视图选项；沿用旧版先例（p0626-u08）,v112增量 shard 15 | 
+Signal and Service Based Workflow,基于信号与基于服务的工作流,isolar_ui,translate,章节标题,v112增量 shard 09 | 
+Signal Based Communication,基于信号的通信,isolar_ui,translate,页面/章节标题,v112增量 shard 09 | 
+Signal Based Workflow,基于信号的工作流,isolar_ui,translate,章节标题,v112增量 shard 09 | 
+Signal Data Mapping,信号数据映射,isolar_ui,translate,"区域名；由已收录词条组合（p0397-u12,p0397-u24）",v112增量 shard 10 | 
+Signal Flow view,信号流视图,isolar_ui,translate,视图名；术语表未收录，按已收录词条组合译出（p0557-u03）,v112增量 shard 14 | 
+Signal Info,信号信息,isolar_ui,translate,"信号信息组框标题；术语表未收录，按已收录词条组合译出（p0559-u01,p0559-u03）",v112增量 shard 14 | 
+Simple Search,简单搜索,isolar_ui,translate,搜索页面选项；沿用旧版先例（p0619-u06）,v112增量 shard 15 | 
+Simplify Variant Expressions,简化变体表达式,isolar_ui,translate,未收录；Expression 表达式 已收录,v112增量 shard 03 | p0075-u07
+Simplify Variation Point,简化变体点,isolar_ui,translate,未收录；Variant Point 变体点 已收录,v112增量 shard 03 | p0072-u02
+Skip,跳过,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Skip Confirmation Box,跳过确认框,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Slider for Adjusting Port Short Label Length,用于调整端口短标签长度的滑块,isolar_ui,translate,端口选项滑块,v112增量 shard 13 | 
+Socket address,套接字地址,isolar_ui,translate,Socket address 概念；标识符 SocketAddress 保留英文,v112增量 shard 09 | 
+Socket connection creation UI,套接字连接创建 UI,isolar_ui,translate,由图题 118/201 “Socket Connection Creation UI”确立；UI 为界面缩写，沿用既有分片写法,v112增量 shard 09 | 
+SomeIp Segment Creation,SomeIp 分段创建,isolar_ui,translate,页面标题；源文 SomeIp 拼写保留,v112增量 shard 09 | 
+SomeIp Segments,SomeIp 分段,isolar_ui,translate,SOME/IP 分段；源文 SomeIp 拼写保留,v112增量 shard 09 | 
+SomeIp Tp Configuration,SomeIp Tp 配置,isolar_ui,translate,SomeIp TP 配置页；SomeIp/Tp 为协议与元素名，Configuration 译“配置”,v112增量 shard 09 | 
+SOMEIP TP Configuration Page,SOMEIP TP 配置页面,isolar_ui,translate,页面名,v112增量 shard 09 | 
+SomeIpTPConfig Page,SomeIpTPConfig 页面,isolar_ui,translate,页面名；SomeIpTPConfig 为标识符保留，Page→页面,v112增量 shard 09 | 
+Sort connection and ports in Flat view,对扁平视图中的连接和端口进行排序,isolar_ui,translate,选项标题（p0442-u08）,v112增量 shard 12 | 
+Source Section,Source Section,isolar_ui,keep_en,映射规则文件关键字，历史与同源分片均保留英文,v112增量 shard 13 | 
+Split Contribution Set,Split Contribution Set,isolar_ui,keep_en,术语表未收录；DEXT 按钮名；整串保留英文,v112增量 shard 08 | 
+Split ContributionSet Dialog,Split ContributionSet Dialog,isolar_ui,keep_en,术语表未收录；DEXT 对话框标题；整串保留英文,v112增量 shard 08 | 
+Split File,拆分文件,isolar_ui,translate,术语表未收录；Split File Option→拆分文件选项,"v112增量 shard 01,16 | p0026-u05"
+Split System Mapping,拆分系统映射,isolar_ui,translate,上下文菜单项；沿用旧版先例译法（p0384-u08）,v112增量 shard 10 | 
+Splitable Support,可拆分支持,isolar_ui,translate,术语表未收录该复合写法（Splitable 已收录为“可拆分”）；本片按此译法统一,v112增量 shard 08 | 
+Splitable Wizard,可拆分向导,isolar_ui,translate,未收录复合词；Splitable 736→可拆分、Wizard 763→向导,v112增量 shard 02 | p0060-u08
+Splittable Explorer,可拆分浏览器,isolar_ui,translate,源文误拼；正字 Splitable Explorer 见 L309；译文按正字,v112增量 shard 01 | p0015-u06
+Splittable Support,可拆分支持,isolar_ui,translate,小节标题,v112增量 shard 09 | 
+stacked element,堆叠元素,isolar_ui,translate,未收录；语料库已稳定使用「堆叠元素」,v112增量 shard 02 | p0035-u08
+Subclipse Connectors,Subclipse Connectors,isolar_ui,keep_en,保留英文原样；本片出现的界面串/标识符，术语表未收录,v112增量 shard 17 | 
+Substep,子步骤,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+SubWorkflow,子工作流,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Support of NETS,NETS 支持,isolar_ui,translate,章节标题；NETS 保留英文（p0399-u01）,v112增量 shard 10 | 
+SW Data Props,SW Data Props,isolar_ui,keep_en,界面元素名，保留英文,v112增量 shard 11 | 
+Swc to Ecu mapping table,,isolar_ui,keep_en,表格名（源文小写写法）；保留英文（p0383-u13）,v112增量 shard 10 | 
+Swc To Impl Mapping,Swc 到 Impl 映射,isolar_ui,translate,特性列表中的条目名；Swc/Impl 为缩写，按字面保留,v112增量 shard 18 | 
+Synthesis Options,综合选项,isolar_ui,translate,组合概览的综合选项,"v112增量 shard 13,14 | "
+System,System,isolar_ui,keep_en,未收录为独立条目（仅作复合词干）；AR 浏览器分组名保留英文,"v112增量 shard 02,07 | p0040-u04;p0053-u10;p0053-u11"
+System Architecture,系统架构,isolar_ui,translate,"系统图形概览视图名；术语表未收录，按已收录词条组合译出（p0552-u04,p0553-u02,p0553-u03,p0553-u06,p0553-u07）",v112增量 shard 14 | 
+System Architecture View Legend,系统架构视图图例,isolar_ui,translate,"图例名；术语表未收录，按已收录词条组合译出（p0553-u06,p0553-u07）",v112增量 shard 14 | 
+System Data Mapping Editor Sections,系统数据映射编辑器区域,isolar_ui,translate,区域标题；由已收录词条（System Data Mapping Editor、Section）组合（p0397-u02）,v112增量 shard 10 | 
+System Explorer,System Explorer,isolar_ui,keep_en,术语表未收录；系统浏览器界面名；保留英文（AUTOSAR Explorer 与 AR Explorer 已收录为“浏览器”）,v112增量 shard 08 | 
+System Hierarchy,系统层次结构,isolar_ui,translate,连接显示过滤选项,"v112增量 shard 13,14 | "
+System Information,系统信息,isolar_ui,translate,表格列名（p0397-u03）,v112增量 shard 10 | 
+System Mapping Drop Down,,isolar_ui,keep_en,下拉列表控件名；术语表未收录，保留英文（p0383-u03）,v112增量 shard 10 | 
+System Overview,系统概览,isolar_ui,translate,术语表未收录；源文图题误拼 Systemss Overview（图 6.15）,v112增量 shard 01 | p0011-u13
+TabNoIntP CompuScale configuration dialog,TabNoIntP CompuScale 配置对话框,isolar_ui,translate,对话框标题,v112增量 shard 04 | p0117-u02
+Target Element,目标元素,isolar_ui,translate,目标元素,v112增量 shard 13 | 
+Target File Name,目标文件名,isolar_ui,translate,术语表未收录；粘贴辅助对话框字段（Target→目标 L897）,v112增量 shard 01 | p0031-u03
+TargetComponent,,isolar_ui,keep_en,"对话框字段名（大小写敏感），保留英文（p0389-u21,p0390-u19）",v112增量 shard 10 | 
+Technical Support,技术支持,isolar_ui,translate,10.1 节标题,v112增量 shard 19 | 
+Text Filter,文本过滤器,isolar_ui,translate,未收录,v112增量 shard 03 | p0071-u06
+Third party applications,第三方应用程序,isolar_ui,translate,正文界面名词（p0603-u10）,v112增量 shard 15 | 
+Three Point Merge,三点合并,isolar_ui,translate,术语表未收录空格写法（ThreePointMerge 已收录为“三点合并”）；本片按此译法统一,v112增量 shard 08 | 
+Timing Event Period,Timing Event Period,isolar_ui,keep_en,术语表未收录；Excel 模板必需列名，沿用已交付译文保留英文,v112增量 shard 06 | 
+Tool tip,工具提示,isolar_ui,translate,"界面元素；术语表未收录，沿用旧版已交付译法（p0555-u08,p0556-u01）",v112增量 shard 14 | 
+Toolbar Options,工具栏选项,isolar_ui,translate,概览工具栏分组标题,v112增量 shard 13 | 
+ToolTip,工具提示,isolar_ui,translate,界面提示名；正文首现写作「工具提示（ToolTip）」（p0379-u01）,v112增量 shard 10 | 
+TP Configuration,TP 配置,isolar_ui,translate,TP 配置页；源文亦作 Tp Configuration（标识符 TpConfig 保留英文）,v112增量 shard 09 | 
+Transformer,转换器,isolar_ui,translate,同上，与 Transformers 同译名,v112增量 shard 09 | 
+Transformers,转换器,isolar_ui,translate,数据转换中的 Transformer；首现按“转换器（Transformer）”括注，其后用中文,v112增量 shard 09 | 
+treeviewer,树视图,isolar_ui,translate,术语表未收；沿用 V10.3 已交付译文「树视图」（原文 treeviewer/Treeviewer）,v112增量 shard 11 | 
+Trigger Filter,触发过滤器,isolar_ui,translate,过滤器名,v112增量 shard 05 | p0172-u03
+Trigger to Signal Mapping,Trigger to Signal Mapping,isolar_ui,keep_en,术语表未收录；Auto Signal Mapping 页面名（图 7.6）；整串保留,v112增量 shard 01 | p0011-u22
+Type of Modes,模式类型,isolar_ui,translate,小标题（p0604-u04）,v112增量 shard 15 | 
+Type View,类型视图,isolar_ui,translate,结果视图选项（p0625-u04）,v112增量 shard 15 | 
+Un-Map inconsistency events for Ecu Partition,Un-Map inconsistency events for Ecu Partition,isolar_ui,keep_en,术语表未收录；工具项标签，引号内保留英文,v112增量 shard 06 | 
+Undo/Redo Support,撤销/重做支持,isolar_ui,translate,术语表未收录；沿用已交付译文,v112增量 shard 06 | 
+Unified Logging Format,统一日志格式,isolar_ui,translate,"日志格式名；术语表未收录，与 shard_01 译法一致（p0577-u02,p0580-u03）",v112增量 shard 14 | 
+Unmapped or Errorneous mappings,未映射或错误的映射,isolar_ui,translate,组合概览概览项标签；术语表未收录，源文拼写 Errorneous 按语义译出（p0555-u06）,v112增量 shard 14 | 
+Update,Update,isolar_ui,keep_en,术语表未收录；比较合并编辑器菜单与按钮名；保留英文,v112增量 shard 08 | 
+Update Action,Update Action,isolar_ui,keep_en,术语表未收录；比较合并编辑器操作名；保留英文（Action 已收录为“操作”）,"v112增量 shard 08,13 | "
+Update Current,更新当前项,isolar_ui,translate,合并方式下拉列表选项，与“自动更新/覆盖/手动合并”并列,v112增量 shard 13 | 
+Update existing ECUExtract,更新现有 ECUExtract,isolar_ui,translate,对话框选项标题（p0445-u01）,v112增量 shard 12 | 
+Update Variation Point,Update Variation Point,isolar_ui,keep_en,术语表未收录；操作标签，沿用已交付译文保留英文,v112增量 shard 06 | 
+URI Rule,URI 规则,isolar_ui,translate,URI 规则配置项；URI 保留英文,v112增量 shard 07 | 
+Use Existing File,Use Existing File,isolar_ui,keep_en,未收录；选项名整串保留英文,v112增量 shard 02 | p0061-u04
+Use project name as module name,使用项目名称作为模块名称,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Usecase Library,用例库,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+UseCase Progress,用例进度,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Usecase Scope,用例范围,isolar_ui,translate,报告生成向导中的选项,v112增量 shard 18 | 
+User Defined Library,用户定义库,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+User defined Naming conventions,用户自定义命名约定,isolar_ui,translate,功能名；与 shard_01 目录译法一致（p0576-u17）,v112增量 shard 14 | 
+User Mode,用户模式,isolar_ui,translate,模式名（p0603-u13）,v112增量 shard 15 | 
+Validate Button,校验按钮,isolar_ui,translate,未收录；Validation 校验 已收录,v112增量 shard 03 | p0095-u02
+Validation error highlighting,校验错误高亮显示,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Validation Rules,校验规则,isolar_ui,translate,小节标题,v112增量 shard 09 | 
+Value Column,值列,isolar_ui,translate,术语表未收录；表格列名，沿用已交付译文,v112增量 shard 06 | 
+Value Condition,Value Condition,isolar_ui,keep_en,映射规则文件关键字，历史与同源分片均保留英文,v112增量 shard 13 | 
+Variant and Splitable Configuration,变体与可拆分配置,isolar_ui,translate,编辑器页面/区域名；由已收录词条组合（p0384-u01）,v112增量 shard 10 | 
+Variant Validation Result,变体校验结果,isolar_ui,translate,未收录,v112增量 shard 03 | p0075-u09
+VariantSimplify,,isolar_ui,keep_en,变体解析选项名；保留英文（p0441-u05）,v112增量 shard 12 | 
+Variation Point Columns,变体点列,isolar_ui,translate,术语表未收录；表格小节标题，沿用已交付译文,v112增量 shard 06 | 
+Variation point setting,变体点设置,isolar_ui,translate,章节标题（p0440-u01）,v112增量 shard 12 | 
+View By,View By,isolar_ui,keep_en,未收录；表格分组视图下拉名,v112增量 shard 02 | p0066-u10
+View Menu,View Menu,isolar_ui,keep_en,未收录；对话框菜单名，整串保留英文,v112增量 shard 02 | p0033-u04
+View TableReport,查看表格报告,isolar_ui,translate,旧版已裁定；上下文菜单项,v112增量 shard 04 | p0151-u09
+Viewing/Analysis Area,查看/分析区域,isolar_ui,translate,界面区域名,v112增量 shard 13 | 
+What is NET ?,什么是 NET？,isolar_ui,translate,小标题；NET 保留英文（p0399-u02）,v112增量 shard 10 | 
+Whole word,全字匹配,isolar_ui,translate,搜索选项名；沿用旧版先例（p0620-u11）,v112增量 shard 15 | 
+Win32,,isolar_ui,keep_en,平台专名（p0611 图内文字）,v112增量 shard 15 | 
+Window > Preference,Window > Preference,isolar_ui,keep_en,术语表未收录；菜单点击路径，整条保留英文,v112增量 shard 06 | 
+Window->Preference,Window->Preference,isolar_ui,keep_en,英文界面点击路径，按 class-1 规则保留英文（菜单名不译）,v112增量 shard 11 | 
+Windows command prompt,Windows 命令提示符,isolar_ui,translate,系统界面（p0603-u11）,v112增量 shard 15 | 
+WiperControl,,isolar_ui,keep_en,示例项目/系统名（p0609-u06）,v112增量 shard 15 | 
+WiperControl_SubComposition,,isolar_ui,keep_en,示例组合名（p0618-u05）,v112增量 shard 15 | 
+WiperControlCommunicationMatrix,,isolar_ui,keep_en,示例路径段（p0594-u18）,v112增量 shard 15 | 
+Workflow Execution Log,工作流执行日志,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Workflow Hints,工作流提示,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Workflow Steps,工作流步骤,isolar_ui,translate,小节标题,v112增量 shard 09 | 
+Workflow Title,工作流标题,isolar_ui,translate,本片新出现界面名词候选，按 V10.3 已交付译法归纳，术语表未收录,v112增量 shard 17 | 
+Zoom,缩放,isolar_ui,translate,工具栏按钮,v112增量 shard 13 | 
+“Unconnected_”,“Unconnected_”,isolar_ui,keep_en,shortname 前缀，保留英文,v112增量 shard 11 | 
+ALLOW_SAME_SYSTEM_SIGNAL_MAPPED_TO_MULTIPLE_DATA_ELEMENT_OR_COMPOSITE_ELEMENT,ALLOW_SAME_SYSTEM_SIGNAL_MAPPED_TO_MULTIPLE_DATA_ELEMENT_OR_COMPOSITE_ELEMENT,option_key,keep_en,选项名（源页跨行断为两个单元）,v112增量 shard 19 | 
+New SystemComposition,,pattern,keep_en,SWC 分解生成的组合命名,v112增量 shard 16 | 
+SystemComposition,,pattern,keep_en,SWC 分解生成的组合命名,v112增量 shard 16 | 
+Scoket,套接字,source_typo,translate,源文误拼；正字 Socket；译文按正字,v112增量 shard 01 | p0010-u26
+Description:,说明：,table_label,translate,参数表小节标签，术语表未收录,v112增量 shard 19 | 
+Example:,示例：,table_label,translate,参数表小节标签，术语表未收录,v112增量 shard 19 | 
+Parameters:,参数：,table_label,translate,参数表小节标签，术语表未收录,v112增量 shard 19 | 
+Return Type:,返回类型：,table_label,translate,参数表小节标签，术语表未收录,v112增量 shard 19 | 
+DextEditor,DextEditor,tool_name,keep_en,术语表未收录；ETAS 工具名；保留英文,v112增量 shard 01 | p0003-u26
+RIPS,RIPS,tool_name,keep_en,术语表未收录；第三方静态分析工具名；保留英文,v112增量 shard 01 | p0005-u05
+AutoConnection,,ui,keep_en,BAMF 操作名（本片第 9.11 节）,v112增量 shard 16 | 
+AutoSignalMapping,,ui,keep_en,BAMF 操作名（本片第 9.11 节）,v112增量 shard 16 | 
+AutoSwc2Ecumapping,,ui,keep_en,BAMF 操作名（本片第 9.11 节）,v112增量 shard 16 | 
+AutoSwc2ImplMapping,,ui,keep_en,BAMF 操作名（本片第 9.11 节）,v112增量 shard 16 | 
+ECU Extract Preferences,ECU 提取首选项,ui,translate,适配器生成首选项页面超链接,v112增量 shard 16 | 
+Merge Runnables,合并可运行实体,ui,translate,可运行实体右键菜单项,v112增量 shard 16 | 
+Post Build Variant Configuration,构建后变体配置,ui,translate,首现处按 C2 式补括注,v112增量 shard 16 | 
+Properties Editor,属性编辑器,ui,translate,首现处按 C2 式补括注（属性编辑器（Properties Editor））,v112增量 shard 16 | 
+RunScript,,ui,keep_en,BAMF 操作名（本片第 9.11 节）,v112增量 shard 16 | 
+Supplier Specific Attribute,供应商特定属性,ui,translate,MCAL 通用编辑器着色说明,v112增量 shard 16 | 
+Variation Point Configuration,变体点配置,ui,translate,首现处按 C2 式补括注,v112增量 shard 16 | 

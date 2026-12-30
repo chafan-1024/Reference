@@ -1,0 +1,110 @@
+#ifndef DCM_CFG_H
+#define DCM_CFG_H
+
+#include "Os.h"
+
+
+
+
+
+
+#define DCM_RX_BUF_SIZE (0xFFFU)
+
+
+
+#define DCM_TX_BUF_SIZE (1026U)
+
+
+
+//#define DCM_TX_PDU_ID 0xAAu
+#define DCM_TX_PDU_ID 0x01
+
+//#define DCM_RX_PHY_PDU_ID 0xCCu
+#define DCM_RX_PHY_PDU_ID 0x01
+
+//#define DCM_RX_FUNC_PDU_ID 0xDDu
+#define DCM_RX_FUNC_PDU_ID 0x02
+
+
+#define DCM_P2MAX_TIME 50u
+
+
+
+#define DCM_P2SMAX_TIME (2000U)
+
+
+#define DCM_P3MAX_TIME 5000u
+
+
+
+#define DCM_MAIN_TICK (OS_PERIOD_TIME)
+
+
+
+#define DCM_PENDING_ATTEMPT_NUM 10u
+
+
+
+
+#define DCM_SECURITY_TIME_ON_BOOT (0U)
+
+
+
+#define DCM_SECURITY_TIME 10000u
+
+
+
+#define DCM_SECURITY_ATTEMPT_NUM 2u
+
+
+
+#define DCM_SESSION_SUPPORT_NUM 3
+
+
+
+#define DCM_SECURITY_SUPPORT_NUM 3
+
+
+
+#define DCM_SERVICE_NUM (11U)
+
+
+
+#define DCM_FUNCADDR_SESSION_NUM 1
+#define DCM_SESSION_NUM 2
+
+
+
+#define DCM_RESET_NUM 1
+
+
+
+#define DCM_READDID_PBL_NUM (16U)
+
+#define DCM_READDID_SBL_NUM (17U)
+
+
+#define DCM_SECURITY_NUM 1
+
+#define DCM_BT_SEC_INDEX	(0U)
+#define DCM_APP_SEC_INDEX	(1U)
+
+
+
+#define DCM_COM_CONTROL_NUM 3
+#define DCM_DTC_SET_NUM 2
+
+
+
+#define DCM_WRITEDID_NUM (6U)
+
+
+
+
+#define DCM_ROUTINE_CONTROL_NUM (6U)
+#define DCM_ROUTINE_CONTROL_INDEX (1U)
+
+
+#define DCM_PHY_SUPPRESSPOSITVERESPONSEBIT (1U)
+
+#endif

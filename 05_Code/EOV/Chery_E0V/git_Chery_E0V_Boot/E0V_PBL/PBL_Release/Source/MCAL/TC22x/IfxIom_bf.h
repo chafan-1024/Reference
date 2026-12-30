@@ -1,0 +1,1738 @@
+#ifndef IFXIOM_BF_H
+#define IFXIOM_BF_H 1
+
+
+
+
+
+
+#define IFX_IOM_ACCEN0_EN0_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN0_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN0_OFF (0u)
+
+
+#define IFX_IOM_ACCEN0_EN10_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN10_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN10_OFF (10u)
+
+
+#define IFX_IOM_ACCEN0_EN11_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN11_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN11_OFF (11u)
+
+
+#define IFX_IOM_ACCEN0_EN12_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN12_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN12_OFF (12u)
+
+
+#define IFX_IOM_ACCEN0_EN13_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN13_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN13_OFF (13u)
+
+
+#define IFX_IOM_ACCEN0_EN14_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN14_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN14_OFF (14u)
+
+
+#define IFX_IOM_ACCEN0_EN15_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN15_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN15_OFF (15u)
+
+
+#define IFX_IOM_ACCEN0_EN16_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN16_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN16_OFF (16u)
+
+
+#define IFX_IOM_ACCEN0_EN17_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN17_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN17_OFF (17u)
+
+
+#define IFX_IOM_ACCEN0_EN18_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN18_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN18_OFF (18u)
+
+
+#define IFX_IOM_ACCEN0_EN19_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN19_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN19_OFF (19u)
+
+
+#define IFX_IOM_ACCEN0_EN1_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN1_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN1_OFF (1u)
+
+
+#define IFX_IOM_ACCEN0_EN20_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN20_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN20_OFF (20u)
+
+
+#define IFX_IOM_ACCEN0_EN21_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN21_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN21_OFF (21u)
+
+
+#define IFX_IOM_ACCEN0_EN22_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN22_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN22_OFF (22u)
+
+
+#define IFX_IOM_ACCEN0_EN23_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN23_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN23_OFF (23u)
+
+
+#define IFX_IOM_ACCEN0_EN24_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN24_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN24_OFF (24u)
+
+
+#define IFX_IOM_ACCEN0_EN25_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN25_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN25_OFF (25u)
+
+
+#define IFX_IOM_ACCEN0_EN26_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN26_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN26_OFF (26u)
+
+
+#define IFX_IOM_ACCEN0_EN27_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN27_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN27_OFF (27u)
+
+
+#define IFX_IOM_ACCEN0_EN28_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN28_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN28_OFF (28u)
+
+
+#define IFX_IOM_ACCEN0_EN29_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN29_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN29_OFF (29u)
+
+
+#define IFX_IOM_ACCEN0_EN2_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN2_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN2_OFF (2u)
+
+
+#define IFX_IOM_ACCEN0_EN30_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN30_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN30_OFF (30u)
+
+
+#define IFX_IOM_ACCEN0_EN31_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN31_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN31_OFF (31u)
+
+
+#define IFX_IOM_ACCEN0_EN3_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN3_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN3_OFF (3u)
+
+
+#define IFX_IOM_ACCEN0_EN4_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN4_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN4_OFF (4u)
+
+
+#define IFX_IOM_ACCEN0_EN5_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN5_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN5_OFF (5u)
+
+
+#define IFX_IOM_ACCEN0_EN6_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN6_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN6_OFF (6u)
+
+
+#define IFX_IOM_ACCEN0_EN7_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN7_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN7_OFF (7u)
+
+
+#define IFX_IOM_ACCEN0_EN8_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN8_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN8_OFF (8u)
+
+
+#define IFX_IOM_ACCEN0_EN9_LEN (1u)
+
+
+#define IFX_IOM_ACCEN0_EN9_MSK (0x1u)
+
+
+#define IFX_IOM_ACCEN0_EN9_OFF (9u)
+
+
+#define IFX_IOM_CLC_DISR_LEN (1u)
+
+
+#define IFX_IOM_CLC_DISR_MSK (0x1u)
+
+
+#define IFX_IOM_CLC_DISR_OFF (0u)
+
+
+#define IFX_IOM_CLC_DISS_LEN (1u)
+
+
+#define IFX_IOM_CLC_DISS_MSK (0x1u)
+
+
+#define IFX_IOM_CLC_DISS_OFF (1u)
+
+
+#define IFX_IOM_CLC_EDIS_LEN (1u)
+
+
+#define IFX_IOM_CLC_EDIS_MSK (0x1u)
+
+
+#define IFX_IOM_CLC_EDIS_OFF (3u)
+
+
+#define IFX_IOM_CLC_RMC_LEN (8u)
+
+
+#define IFX_IOM_CLC_RMC_MSK (0xffu)
+
+
+#define IFX_IOM_CLC_RMC_OFF (8u)
+
+
+#define IFX_IOM_ECMCCFG_SELC0_LEN (4u)
+
+
+#define IFX_IOM_ECMCCFG_SELC0_MSK (0xfu)
+
+
+#define IFX_IOM_ECMCCFG_SELC0_OFF (0u)
+
+
+#define IFX_IOM_ECMCCFG_SELC1_LEN (4u)
+
+
+#define IFX_IOM_ECMCCFG_SELC1_MSK (0xfu)
+
+
+#define IFX_IOM_ECMCCFG_SELC1_OFF (8u)
+
+
+#define IFX_IOM_ECMCCFG_SELC2_LEN (4u)
+
+
+#define IFX_IOM_ECMCCFG_SELC2_MSK (0xfu)
+
+
+#define IFX_IOM_ECMCCFG_SELC2_OFF (16u)
+
+
+#define IFX_IOM_ECMCCFG_SELC3_LEN (4u)
+
+
+#define IFX_IOM_ECMCCFG_SELC3_MSK (0xfu)
+
+
+#define IFX_IOM_ECMCCFG_SELC3_OFF (24u)
+
+
+#define IFX_IOM_ECMCCFG_THCR1_LEN (4u)
+
+
+#define IFX_IOM_ECMCCFG_THCR1_MSK (0xfu)
+
+
+#define IFX_IOM_ECMCCFG_THCR1_OFF (12u)
+
+
+#define IFX_IOM_ECMCCFG_THCR2_LEN (4u)
+
+
+#define IFX_IOM_ECMCCFG_THCR2_MSK (0xfu)
+
+
+#define IFX_IOM_ECMCCFG_THCR2_OFF (20u)
+
+
+#define IFX_IOM_ECMCCFG_THCR3_LEN (4u)
+
+
+#define IFX_IOM_ECMCCFG_THCR3_MSK (0xfu)
+
+
+#define IFX_IOM_ECMCCFG_THCR3_OFF (28u)
+
+
+#define IFX_IOM_ECMCCFG_THRC0_LEN (4u)
+
+
+#define IFX_IOM_ECMCCFG_THRC0_MSK (0xfu)
+
+
+#define IFX_IOM_ECMCCFG_THRC0_OFF (4u)
+
+
+#define IFX_IOM_ECMETH0_ETA0_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA0_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA0_OFF (0u)
+
+
+#define IFX_IOM_ECMETH0_ETA10_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA10_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA10_OFF (10u)
+
+
+#define IFX_IOM_ECMETH0_ETA11_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA11_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA11_OFF (11u)
+
+
+#define IFX_IOM_ECMETH0_ETA12_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA12_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA12_OFF (12u)
+
+
+#define IFX_IOM_ECMETH0_ETA13_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA13_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA13_OFF (13u)
+
+
+#define IFX_IOM_ECMETH0_ETA14_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA14_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA14_OFF (14u)
+
+
+#define IFX_IOM_ECMETH0_ETA15_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA15_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA15_OFF (15u)
+
+
+#define IFX_IOM_ECMETH0_ETA1_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA1_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA1_OFF (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA2_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA2_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA2_OFF (2u)
+
+
+#define IFX_IOM_ECMETH0_ETA3_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA3_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA3_OFF (3u)
+
+
+#define IFX_IOM_ECMETH0_ETA4_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA4_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA4_OFF (4u)
+
+
+#define IFX_IOM_ECMETH0_ETA5_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA5_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA5_OFF (5u)
+
+
+#define IFX_IOM_ECMETH0_ETA6_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA6_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA6_OFF (6u)
+
+
+#define IFX_IOM_ECMETH0_ETA7_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA7_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA7_OFF (7u)
+
+
+#define IFX_IOM_ECMETH0_ETA8_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA8_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA8_OFF (8u)
+
+
+#define IFX_IOM_ECMETH0_ETA9_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETA9_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETA9_OFF (9u)
+
+
+#define IFX_IOM_ECMETH0_ETB0_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB0_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB0_OFF (16u)
+
+
+#define IFX_IOM_ECMETH0_ETB10_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB10_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB10_OFF (26u)
+
+
+#define IFX_IOM_ECMETH0_ETB11_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB11_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB11_OFF (27u)
+
+
+#define IFX_IOM_ECMETH0_ETB12_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB12_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB12_OFF (28u)
+
+
+#define IFX_IOM_ECMETH0_ETB13_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB13_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB13_OFF (29u)
+
+
+#define IFX_IOM_ECMETH0_ETB14_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB14_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB14_OFF (30u)
+
+
+#define IFX_IOM_ECMETH0_ETB15_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB15_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB15_OFF (31u)
+
+
+#define IFX_IOM_ECMETH0_ETB1_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB1_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB1_OFF (17u)
+
+
+#define IFX_IOM_ECMETH0_ETB2_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB2_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB2_OFF (18u)
+
+
+#define IFX_IOM_ECMETH0_ETB3_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB3_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB3_OFF (19u)
+
+
+#define IFX_IOM_ECMETH0_ETB4_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB4_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB4_OFF (20u)
+
+
+#define IFX_IOM_ECMETH0_ETB5_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB5_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB5_OFF (21u)
+
+
+#define IFX_IOM_ECMETH0_ETB6_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB6_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB6_OFF (22u)
+
+
+#define IFX_IOM_ECMETH0_ETB7_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB7_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB7_OFF (23u)
+
+
+#define IFX_IOM_ECMETH0_ETB8_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB8_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB8_OFF (24u)
+
+
+#define IFX_IOM_ECMETH0_ETB9_LEN (1u)
+
+
+#define IFX_IOM_ECMETH0_ETB9_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH0_ETB9_OFF (25u)
+
+
+#define IFX_IOM_ECMETH1_ETC0_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC0_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC0_OFF (0u)
+
+
+#define IFX_IOM_ECMETH1_ETC10_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC10_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC10_OFF (10u)
+
+
+#define IFX_IOM_ECMETH1_ETC11_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC11_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC11_OFF (11u)
+
+
+#define IFX_IOM_ECMETH1_ETC12_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC12_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC12_OFF (12u)
+
+
+#define IFX_IOM_ECMETH1_ETC13_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC13_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC13_OFF (13u)
+
+
+#define IFX_IOM_ECMETH1_ETC14_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC14_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC14_OFF (14u)
+
+
+#define IFX_IOM_ECMETH1_ETC15_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC15_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC15_OFF (15u)
+
+
+#define IFX_IOM_ECMETH1_ETC1_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC1_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC1_OFF (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC2_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC2_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC2_OFF (2u)
+
+
+#define IFX_IOM_ECMETH1_ETC3_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC3_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC3_OFF (3u)
+
+
+#define IFX_IOM_ECMETH1_ETC4_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC4_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC4_OFF (4u)
+
+
+#define IFX_IOM_ECMETH1_ETC5_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC5_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC5_OFF (5u)
+
+
+#define IFX_IOM_ECMETH1_ETC6_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC6_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC6_OFF (6u)
+
+
+#define IFX_IOM_ECMETH1_ETC7_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC7_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC7_OFF (7u)
+
+
+#define IFX_IOM_ECMETH1_ETC8_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC8_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC8_OFF (8u)
+
+
+#define IFX_IOM_ECMETH1_ETC9_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETC9_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETC9_OFF (9u)
+
+
+#define IFX_IOM_ECMETH1_ETD0_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD0_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD0_OFF (16u)
+
+
+#define IFX_IOM_ECMETH1_ETD10_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD10_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD10_OFF (26u)
+
+
+#define IFX_IOM_ECMETH1_ETD11_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD11_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD11_OFF (27u)
+
+
+#define IFX_IOM_ECMETH1_ETD12_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD12_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD12_OFF (28u)
+
+
+#define IFX_IOM_ECMETH1_ETD13_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD13_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD13_OFF (29u)
+
+
+#define IFX_IOM_ECMETH1_ETD14_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD14_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD14_OFF (30u)
+
+
+#define IFX_IOM_ECMETH1_ETD15_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD15_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD15_OFF (31u)
+
+
+#define IFX_IOM_ECMETH1_ETD1_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD1_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD1_OFF (17u)
+
+
+#define IFX_IOM_ECMETH1_ETD2_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD2_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD2_OFF (18u)
+
+
+#define IFX_IOM_ECMETH1_ETD3_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD3_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD3_OFF (19u)
+
+
+#define IFX_IOM_ECMETH1_ETD4_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD4_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD4_OFF (20u)
+
+
+#define IFX_IOM_ECMETH1_ETD5_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD5_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD5_OFF (21u)
+
+
+#define IFX_IOM_ECMETH1_ETD6_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD6_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD6_OFF (22u)
+
+
+#define IFX_IOM_ECMETH1_ETD7_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD7_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD7_OFF (23u)
+
+
+#define IFX_IOM_ECMETH1_ETD8_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD8_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD8_OFF (24u)
+
+
+#define IFX_IOM_ECMETH1_ETD9_LEN (1u)
+
+
+#define IFX_IOM_ECMETH1_ETD9_MSK (0x1u)
+
+
+#define IFX_IOM_ECMETH1_ETD9_OFF (25u)
+
+
+#define IFX_IOM_ECMSELR_CES0_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES0_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES0_OFF (0u)
+
+
+#define IFX_IOM_ECMSELR_CES10_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES10_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES10_OFF (10u)
+
+
+#define IFX_IOM_ECMSELR_CES11_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES11_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES11_OFF (11u)
+
+
+#define IFX_IOM_ECMSELR_CES12_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES12_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES12_OFF (12u)
+
+
+#define IFX_IOM_ECMSELR_CES13_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES13_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES13_OFF (13u)
+
+
+#define IFX_IOM_ECMSELR_CES14_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES14_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES14_OFF (14u)
+
+
+#define IFX_IOM_ECMSELR_CES15_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES15_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES15_OFF (15u)
+
+
+#define IFX_IOM_ECMSELR_CES1_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES1_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES1_OFF (1u)
+
+
+#define IFX_IOM_ECMSELR_CES2_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES2_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES2_OFF (2u)
+
+
+#define IFX_IOM_ECMSELR_CES3_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES3_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES3_OFF (3u)
+
+
+#define IFX_IOM_ECMSELR_CES4_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES4_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES4_OFF (4u)
+
+
+#define IFX_IOM_ECMSELR_CES5_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES5_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES5_OFF (5u)
+
+
+#define IFX_IOM_ECMSELR_CES6_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES6_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES6_OFF (6u)
+
+
+#define IFX_IOM_ECMSELR_CES7_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES7_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES7_OFF (7u)
+
+
+#define IFX_IOM_ECMSELR_CES8_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES8_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES8_OFF (8u)
+
+
+#define IFX_IOM_ECMSELR_CES9_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CES9_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CES9_OFF (9u)
+
+
+#define IFX_IOM_ECMSELR_CTS0_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CTS0_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CTS0_OFF (16u)
+
+
+#define IFX_IOM_ECMSELR_CTS1_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CTS1_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CTS1_OFF (17u)
+
+
+#define IFX_IOM_ECMSELR_CTS2_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CTS2_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CTS2_OFF (18u)
+
+
+#define IFX_IOM_ECMSELR_CTS3_LEN (1u)
+
+
+#define IFX_IOM_ECMSELR_CTS3_MSK (0x1u)
+
+
+#define IFX_IOM_ECMSELR_CTS3_OFF (19u)
+
+
+#define IFX_IOM_FPCCTR_CMP_LEN (16u)
+
+
+#define IFX_IOM_FPCCTR_CMP_MSK (0xffffu)
+
+
+#define IFX_IOM_FPCCTR_CMP_OFF (0u)
+
+
+#define IFX_IOM_FPCCTR_ISM_LEN (2u)
+
+
+#define IFX_IOM_FPCCTR_ISM_MSK (0x3u)
+
+
+#define IFX_IOM_FPCCTR_ISM_OFF (19u)
+
+
+#define IFX_IOM_FPCCTR_ISR_LEN (3u)
+
+
+#define IFX_IOM_FPCCTR_ISR_MSK (0x7u)
+
+
+#define IFX_IOM_FPCCTR_ISR_OFF (24u)
+
+
+#define IFX_IOM_FPCCTR_MOD_LEN (3u)
+
+
+#define IFX_IOM_FPCCTR_MOD_MSK (0x7u)
+
+
+#define IFX_IOM_FPCCTR_MOD_OFF (16u)
+
+
+#define IFX_IOM_FPCCTR_RTG_LEN (1u)
+
+
+#define IFX_IOM_FPCCTR_RTG_MSK (0x1u)
+
+
+#define IFX_IOM_FPCCTR_RTG_OFF (22u)
+
+
+#define IFX_IOM_FPCESR_FEG0_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG0_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG0_OFF (0u)
+
+
+#define IFX_IOM_FPCESR_FEG10_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG10_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG10_OFF (10u)
+
+
+#define IFX_IOM_FPCESR_FEG11_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG11_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG11_OFF (11u)
+
+
+#define IFX_IOM_FPCESR_FEG12_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG12_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG12_OFF (12u)
+
+
+#define IFX_IOM_FPCESR_FEG13_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG13_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG13_OFF (13u)
+
+
+#define IFX_IOM_FPCESR_FEG14_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG14_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG14_OFF (14u)
+
+
+#define IFX_IOM_FPCESR_FEG15_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG15_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG15_OFF (15u)
+
+
+#define IFX_IOM_FPCESR_FEG1_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG1_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG1_OFF (1u)
+
+
+#define IFX_IOM_FPCESR_FEG2_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG2_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG2_OFF (2u)
+
+
+#define IFX_IOM_FPCESR_FEG3_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG3_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG3_OFF (3u)
+
+
+#define IFX_IOM_FPCESR_FEG4_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG4_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG4_OFF (4u)
+
+
+#define IFX_IOM_FPCESR_FEG5_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG5_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG5_OFF (5u)
+
+
+#define IFX_IOM_FPCESR_FEG6_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG6_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG6_OFF (6u)
+
+
+#define IFX_IOM_FPCESR_FEG7_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG7_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG7_OFF (7u)
+
+
+#define IFX_IOM_FPCESR_FEG8_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG8_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG8_OFF (8u)
+
+
+#define IFX_IOM_FPCESR_FEG9_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_FEG9_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_FEG9_OFF (9u)
+
+
+#define IFX_IOM_FPCESR_REG0_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG0_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG0_OFF (16u)
+
+
+#define IFX_IOM_FPCESR_REG10_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG10_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG10_OFF (26u)
+
+
+#define IFX_IOM_FPCESR_REG11_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG11_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG11_OFF (27u)
+
+
+#define IFX_IOM_FPCESR_REG12_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG12_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG12_OFF (28u)
+
+
+#define IFX_IOM_FPCESR_REG13_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG13_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG13_OFF (29u)
+
+
+#define IFX_IOM_FPCESR_REG14_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG14_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG14_OFF (30u)
+
+
+#define IFX_IOM_FPCESR_REG15_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG15_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG15_OFF (31u)
+
+
+#define IFX_IOM_FPCESR_REG1_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG1_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG1_OFF (17u)
+
+
+#define IFX_IOM_FPCESR_REG2_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG2_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG2_OFF (18u)
+
+
+#define IFX_IOM_FPCESR_REG3_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG3_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG3_OFF (19u)
+
+
+#define IFX_IOM_FPCESR_REG4_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG4_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG4_OFF (20u)
+
+
+#define IFX_IOM_FPCESR_REG5_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG5_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG5_OFF (21u)
+
+
+#define IFX_IOM_FPCESR_REG6_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG6_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG6_OFF (22u)
+
+
+#define IFX_IOM_FPCESR_REG7_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG7_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG7_OFF (23u)
+
+
+#define IFX_IOM_FPCESR_REG8_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG8_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG8_OFF (24u)
+
+
+#define IFX_IOM_FPCESR_REG9_LEN (1u)
+
+
+#define IFX_IOM_FPCESR_REG9_MSK (0x1u)
+
+
+#define IFX_IOM_FPCESR_REG9_OFF (25u)
+
+
+#define IFX_IOM_FPCTIM_TIM_LEN (16u)
+
+
+#define IFX_IOM_FPCTIM_TIM_MSK (0xffffu)
+
+
+#define IFX_IOM_FPCTIM_TIM_OFF (0u)
+
+
+#define IFX_IOM_GTMEXR_EN0_LEN (1u)
+
+
+#define IFX_IOM_GTMEXR_EN0_MSK (0x1u)
+
+
+#define IFX_IOM_GTMEXR_EN0_OFF (0u)
+
+
+#define IFX_IOM_GTMEXR_EN1_LEN (1u)
+
+
+#define IFX_IOM_GTMEXR_EN1_MSK (0x1u)
+
+
+#define IFX_IOM_GTMEXR_EN1_OFF (1u)
+
+
+#define IFX_IOM_GTMEXR_EN2_LEN (1u)
+
+
+#define IFX_IOM_GTMEXR_EN2_MSK (0x1u)
+
+
+#define IFX_IOM_GTMEXR_EN2_OFF (2u)
+
+
+#define IFX_IOM_GTMEXR_EN3_LEN (1u)
+
+
+#define IFX_IOM_GTMEXR_EN3_MSK (0x1u)
+
+
+#define IFX_IOM_GTMEXR_EN3_OFF (3u)
+
+
+#define IFX_IOM_GTMEXR_EN4_LEN (1u)
+
+
+#define IFX_IOM_GTMEXR_EN4_MSK (0x1u)
+
+
+#define IFX_IOM_GTMEXR_EN4_OFF (4u)
+
+
+#define IFX_IOM_GTMEXR_EN5_LEN (1u)
+
+
+#define IFX_IOM_GTMEXR_EN5_MSK (0x1u)
+
+
+#define IFX_IOM_GTMEXR_EN5_OFF (5u)
+
+
+#define IFX_IOM_GTMEXR_EN6_LEN (1u)
+
+
+#define IFX_IOM_GTMEXR_EN6_MSK (0x1u)
+
+
+#define IFX_IOM_GTMEXR_EN6_OFF (6u)
+
+
+#define IFX_IOM_GTMEXR_EN7_LEN (1u)
+
+
+#define IFX_IOM_GTMEXR_EN7_MSK (0x1u)
+
+
+#define IFX_IOM_GTMEXR_EN7_OFF (7u)
+
+
+#define IFX_IOM_ID_MODNUMBER_LEN (16u)
+
+
+#define IFX_IOM_ID_MODNUMBER_MSK (0xffffu)
+
+
+#define IFX_IOM_ID_MODNUMBER_OFF (16u)
+
+
+#define IFX_IOM_ID_MODREV_LEN (8u)
+
+
+#define IFX_IOM_ID_MODREV_MSK (0xffu)
+
+
+#define IFX_IOM_ID_MODREV_OFF (0u)
+
+
+#define IFX_IOM_ID_MODTYPE_LEN (8u)
+
+
+#define IFX_IOM_ID_MODTYPE_MSK (0xffu)
+
+
+#define IFX_IOM_ID_MODTYPE_OFF (8u)
+
+
+#define IFX_IOM_KRST0_RST_LEN (1u)
+
+
+#define IFX_IOM_KRST0_RST_MSK (0x1u)
+
+
+#define IFX_IOM_KRST0_RST_OFF (0u)
+
+
+#define IFX_IOM_KRST0_RSTSTAT_LEN (1u)
+
+
+#define IFX_IOM_KRST0_RSTSTAT_MSK (0x1u)
+
+
+#define IFX_IOM_KRST0_RSTSTAT_OFF (1u)
+
+
+#define IFX_IOM_KRST1_RST_LEN (1u)
+
+
+#define IFX_IOM_KRST1_RST_MSK (0x1u)
+
+
+#define IFX_IOM_KRST1_RST_OFF (0u)
+
+
+#define IFX_IOM_KRSTCLR_CLR_LEN (1u)
+
+
+#define IFX_IOM_KRSTCLR_CLR_MSK (0x1u)
+
+
+#define IFX_IOM_KRSTCLR_CLR_OFF (0u)
+
+
+#define IFX_IOM_LAMCFG_EDS_LEN (4u)
+
+
+#define IFX_IOM_LAMCFG_EDS_MSK (0xfu)
+
+
+#define IFX_IOM_LAMCFG_EDS_OFF (8u)
+
+
+#define IFX_IOM_LAMCFG_EWS_LEN (1u)
+
+
+#define IFX_IOM_LAMCFG_EWS_MSK (0x1u)
+
+
+#define IFX_IOM_LAMCFG_EWS_OFF (4u)
+
+
+#define IFX_IOM_LAMCFG_IVM_LEN (1u)
+
+
+#define IFX_IOM_LAMCFG_IVM_MSK (0x1u)
+
+
+#define IFX_IOM_LAMCFG_IVM_OFF (1u)
+
+
+#define IFX_IOM_LAMCFG_IVR_LEN (1u)
+
+
+#define IFX_IOM_LAMCFG_IVR_MSK (0x1u)
+
+
+#define IFX_IOM_LAMCFG_IVR_OFF (0u)
+
+
+#define IFX_IOM_LAMCFG_IVW_LEN (1u)
+
+
+#define IFX_IOM_LAMCFG_IVW_MSK (0x1u)
+
+
+#define IFX_IOM_LAMCFG_IVW_OFF (12u)
+
+
+#define IFX_IOM_LAMCFG_MCS_LEN (4u)
+
+
+#define IFX_IOM_LAMCFG_MCS_MSK (0xfu)
+
+
+#define IFX_IOM_LAMCFG_MCS_OFF (16u)
+
+
+#define IFX_IOM_LAMCFG_MOS_LEN (1u)
+
+
+#define IFX_IOM_LAMCFG_MOS_MSK (0x1u)
+
+
+#define IFX_IOM_LAMCFG_MOS_OFF (2u)
+
+
+#define IFX_IOM_LAMCFG_RCS_LEN (4u)
+
+
+#define IFX_IOM_LAMCFG_RCS_MSK (0xfu)
+
+
+#define IFX_IOM_LAMCFG_RCS_OFF (20u)
+
+
+#define IFX_IOM_LAMCFG_RMS_LEN (1u)
+
+
+#define IFX_IOM_LAMCFG_RMS_MSK (0x1u)
+
+
+#define IFX_IOM_LAMCFG_RMS_OFF (3u)
+
+
+#define IFX_IOM_LAMEWC_CNT_LEN (24u)
+
+
+#define IFX_IOM_LAMEWC_CNT_MSK (0xffffffu)
+
+
+#define IFX_IOM_LAMEWC_CNT_OFF (0u)
+
+
+#define IFX_IOM_LAMEWS_THR_LEN (24u)
+
+
+#define IFX_IOM_LAMEWS_THR_MSK (0xffffffu)
+
+
+#define IFX_IOM_LAMEWS_THR_OFF (0u)
+
+
+
+#endif

@@ -1,0 +1,136 @@
+#ifndef IFXOVC_BF_H
+#define IFXOVC_BF_H 1
+
+
+
+
+
+
+#define IFX_OVC_BLK_OMASK_OMASK_LEN (12u)
+
+
+#define IFX_OVC_BLK_OMASK_OMASK_MSK (0xfffu)
+
+
+#define IFX_OVC_BLK_OMASK_OMASK_OFF (5u)
+
+
+#define IFX_OVC_BLK_OMASK_ONE_LEN (11u)
+
+
+#define IFX_OVC_BLK_OMASK_ONE_MSK (0x7ffu)
+
+
+#define IFX_OVC_BLK_OMASK_ONE_OFF (17u)
+
+
+#define IFX_OVC_BLK_OTAR_TBASE_LEN (23u)
+
+
+#define IFX_OVC_BLK_OTAR_TBASE_MSK (0x7fffffu)
+
+
+#define IFX_OVC_BLK_OTAR_TBASE_OFF (5u)
+
+
+#define IFX_OVC_BLK_RABR_OBASE_LEN (17u)
+
+
+#define IFX_OVC_BLK_RABR_OBASE_MSK (0x1ffffu)
+
+
+#define IFX_OVC_BLK_RABR_OBASE_OFF (5u)
+
+
+#define IFX_OVC_BLK_RABR_OMEM_LEN (3u)
+
+
+#define IFX_OVC_BLK_RABR_OMEM_MSK (0x7u)
+
+
+#define IFX_OVC_BLK_RABR_OMEM_OFF (24u)
+
+
+#define IFX_OVC_BLK_RABR_OVEN_LEN (1u)
+
+
+#define IFX_OVC_BLK_RABR_OVEN_MSK (0x1u)
+
+
+#define IFX_OVC_BLK_RABR_OVEN_OFF (31u)
+
+
+#define IFX_OVC_OSEL_SHOVEN0_LEN (1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN0_MSK (0x1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN0_OFF (0u)
+
+
+#define IFX_OVC_OSEL_SHOVEN1_LEN (1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN1_MSK (0x1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN1_OFF (1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN2_LEN (1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN2_MSK (0x1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN2_OFF (2u)
+
+
+#define IFX_OVC_OSEL_SHOVEN3_LEN (1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN3_MSK (0x1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN3_OFF (3u)
+
+
+#define IFX_OVC_OSEL_SHOVEN4_LEN (1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN4_MSK (0x1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN4_OFF (4u)
+
+
+#define IFX_OVC_OSEL_SHOVEN5_LEN (1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN5_MSK (0x1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN5_OFF (5u)
+
+
+#define IFX_OVC_OSEL_SHOVEN6_LEN (1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN6_MSK (0x1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN6_OFF (6u)
+
+
+#define IFX_OVC_OSEL_SHOVEN7_LEN (1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN7_MSK (0x1u)
+
+
+#define IFX_OVC_OSEL_SHOVEN7_OFF (7u)
+
+
+
+#endif

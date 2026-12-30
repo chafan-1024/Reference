@@ -1,0 +1,2368 @@
+#ifndef IFXCCU6_BF_H
+#define IFXCCU6_BF_H 1
+
+
+
+
+
+
+#define IFX_CCU6_ACCEN0_EN0_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN0_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN0_OFF (0u)
+
+
+#define IFX_CCU6_ACCEN0_EN10_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN10_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN10_OFF (10u)
+
+
+#define IFX_CCU6_ACCEN0_EN11_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN11_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN11_OFF (11u)
+
+
+#define IFX_CCU6_ACCEN0_EN12_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN12_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN12_OFF (12u)
+
+
+#define IFX_CCU6_ACCEN0_EN13_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN13_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN13_OFF (13u)
+
+
+#define IFX_CCU6_ACCEN0_EN14_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN14_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN14_OFF (14u)
+
+
+#define IFX_CCU6_ACCEN0_EN15_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN15_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN15_OFF (15u)
+
+
+#define IFX_CCU6_ACCEN0_EN16_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN16_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN16_OFF (16u)
+
+
+#define IFX_CCU6_ACCEN0_EN17_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN17_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN17_OFF (17u)
+
+
+#define IFX_CCU6_ACCEN0_EN18_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN18_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN18_OFF (18u)
+
+
+#define IFX_CCU6_ACCEN0_EN19_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN19_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN19_OFF (19u)
+
+
+#define IFX_CCU6_ACCEN0_EN1_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN1_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN1_OFF (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN20_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN20_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN20_OFF (20u)
+
+
+#define IFX_CCU6_ACCEN0_EN21_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN21_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN21_OFF (21u)
+
+
+#define IFX_CCU6_ACCEN0_EN22_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN22_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN22_OFF (22u)
+
+
+#define IFX_CCU6_ACCEN0_EN23_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN23_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN23_OFF (23u)
+
+
+#define IFX_CCU6_ACCEN0_EN24_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN24_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN24_OFF (24u)
+
+
+#define IFX_CCU6_ACCEN0_EN25_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN25_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN25_OFF (25u)
+
+
+#define IFX_CCU6_ACCEN0_EN26_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN26_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN26_OFF (26u)
+
+
+#define IFX_CCU6_ACCEN0_EN27_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN27_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN27_OFF (27u)
+
+
+#define IFX_CCU6_ACCEN0_EN28_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN28_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN28_OFF (28u)
+
+
+#define IFX_CCU6_ACCEN0_EN29_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN29_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN29_OFF (29u)
+
+
+#define IFX_CCU6_ACCEN0_EN2_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN2_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN2_OFF (2u)
+
+
+#define IFX_CCU6_ACCEN0_EN30_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN30_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN30_OFF (30u)
+
+
+#define IFX_CCU6_ACCEN0_EN31_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN31_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN31_OFF (31u)
+
+
+#define IFX_CCU6_ACCEN0_EN3_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN3_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN3_OFF (3u)
+
+
+#define IFX_CCU6_ACCEN0_EN4_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN4_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN4_OFF (4u)
+
+
+#define IFX_CCU6_ACCEN0_EN5_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN5_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN5_OFF (5u)
+
+
+#define IFX_CCU6_ACCEN0_EN6_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN6_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN6_OFF (6u)
+
+
+#define IFX_CCU6_ACCEN0_EN7_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN7_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN7_OFF (7u)
+
+
+#define IFX_CCU6_ACCEN0_EN8_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN8_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN8_OFF (8u)
+
+
+#define IFX_CCU6_ACCEN0_EN9_LEN (1u)
+
+
+#define IFX_CCU6_ACCEN0_EN9_MSK (0x1u)
+
+
+#define IFX_CCU6_ACCEN0_EN9_OFF (9u)
+
+
+#define IFX_CCU6_CC60R_CCV_LEN (16u)
+
+
+#define IFX_CCU6_CC60R_CCV_MSK (0xffffu)
+
+
+#define IFX_CCU6_CC60R_CCV_OFF (0u)
+
+
+#define IFX_CCU6_CC60SR_CCS_LEN (16u)
+
+
+#define IFX_CCU6_CC60SR_CCS_MSK (0xffffu)
+
+
+#define IFX_CCU6_CC60SR_CCS_OFF (0u)
+
+
+#define IFX_CCU6_CC61R_CCV_LEN (16u)
+
+
+#define IFX_CCU6_CC61R_CCV_MSK (0xffffu)
+
+
+#define IFX_CCU6_CC61R_CCV_OFF (0u)
+
+
+#define IFX_CCU6_CC61SR_CCS_LEN (16u)
+
+
+#define IFX_CCU6_CC61SR_CCS_MSK (0xffffu)
+
+
+#define IFX_CCU6_CC61SR_CCS_OFF (0u)
+
+
+#define IFX_CCU6_CC62R_CCV_LEN (16u)
+
+
+#define IFX_CCU6_CC62R_CCV_MSK (0xffffu)
+
+
+#define IFX_CCU6_CC62R_CCV_OFF (0u)
+
+
+#define IFX_CCU6_CC62SR_CCS_LEN (16u)
+
+
+#define IFX_CCU6_CC62SR_CCS_MSK (0xffffu)
+
+
+#define IFX_CCU6_CC62SR_CCS_OFF (0u)
+
+
+#define IFX_CCU6_CC63R_CCV_LEN (16u)
+
+
+#define IFX_CCU6_CC63R_CCV_MSK (0xffffu)
+
+
+#define IFX_CCU6_CC63R_CCV_OFF (0u)
+
+
+#define IFX_CCU6_CC63SR_CCS_LEN (16u)
+
+
+#define IFX_CCU6_CC63SR_CCS_MSK (0xffffu)
+
+
+#define IFX_CCU6_CC63SR_CCS_OFF (0u)
+
+
+#define IFX_CCU6_CLC_DISR_LEN (1u)
+
+
+#define IFX_CCU6_CLC_DISR_MSK (0x1u)
+
+
+#define IFX_CCU6_CLC_DISR_OFF (0u)
+
+
+#define IFX_CCU6_CLC_DISS_LEN (1u)
+
+
+#define IFX_CCU6_CLC_DISS_MSK (0x1u)
+
+
+#define IFX_CCU6_CLC_DISS_OFF (1u)
+
+
+#define IFX_CCU6_CLC_EDIS_LEN (1u)
+
+
+#define IFX_CCU6_CLC_EDIS_MSK (0x1u)
+
+
+#define IFX_CCU6_CLC_EDIS_OFF (3u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC60R_LEN (1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC60R_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC60R_OFF (8u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC60S_LEN (1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC60S_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC60S_OFF (0u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC61R_LEN (1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC61R_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC61R_OFF (9u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC61S_LEN (1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC61S_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC61S_OFF (1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC62R_LEN (1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC62R_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC62R_OFF (10u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC62S_LEN (1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC62S_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC62S_OFF (2u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC63R_LEN (1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC63R_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC63R_OFF (14u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC63S_LEN (1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC63S_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPMODIF_MCC63S_OFF (6u)
+
+
+#define IFX_CCU6_CMPSTAT_CC60PS_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC60PS_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC60PS_OFF (8u)
+
+
+#define IFX_CCU6_CMPSTAT_CC60ST_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC60ST_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC60ST_OFF (0u)
+
+
+#define IFX_CCU6_CMPSTAT_CC61PS_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC61PS_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC61PS_OFF (10u)
+
+
+#define IFX_CCU6_CMPSTAT_CC61ST_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC61ST_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC61ST_OFF (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC62PS_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC62PS_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC62PS_OFF (12u)
+
+
+#define IFX_CCU6_CMPSTAT_CC62ST_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC62ST_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC62ST_OFF (2u)
+
+
+#define IFX_CCU6_CMPSTAT_CC63ST_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC63ST_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_CC63ST_OFF (6u)
+
+
+#define IFX_CCU6_CMPSTAT_CCPOS60_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CCPOS60_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_CCPOS60_OFF (3u)
+
+
+#define IFX_CCU6_CMPSTAT_CCPOS61_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CCPOS61_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_CCPOS61_OFF (4u)
+
+
+#define IFX_CCU6_CMPSTAT_CCPOS62_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_CCPOS62_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_CCPOS62_OFF (5u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT60PS_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT60PS_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT60PS_OFF (9u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT61PS_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT61PS_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT61PS_OFF (11u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT62PS_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT62PS_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT62PS_OFF (13u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT63PS_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT63PS_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_COUT63PS_OFF (14u)
+
+
+#define IFX_CCU6_CMPSTAT_T13IM_LEN (1u)
+
+
+#define IFX_CCU6_CMPSTAT_T13IM_MSK (0x1u)
+
+
+#define IFX_CCU6_CMPSTAT_T13IM_OFF (15u)
+
+
+#define IFX_CCU6_ID_MODNUMBER_LEN (8u)
+
+
+#define IFX_CCU6_ID_MODNUMBER_MSK (0xffu)
+
+
+#define IFX_CCU6_ID_MODNUMBER_OFF (8u)
+
+
+#define IFX_CCU6_ID_MODREV_LEN (8u)
+
+
+#define IFX_CCU6_ID_MODREV_MSK (0xffu)
+
+
+#define IFX_CCU6_ID_MODREV_OFF (0u)
+
+
+#define IFX_CCU6_IEN_ENCC60F_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENCC60F_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENCC60F_OFF (1u)
+
+
+#define IFX_CCU6_IEN_ENCC60R_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENCC60R_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENCC60R_OFF (0u)
+
+
+#define IFX_CCU6_IEN_ENCC61F_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENCC61F_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENCC61F_OFF (3u)
+
+
+#define IFX_CCU6_IEN_ENCC61R_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENCC61R_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENCC61R_OFF (2u)
+
+
+#define IFX_CCU6_IEN_ENCC62F_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENCC62F_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENCC62F_OFF (5u)
+
+
+#define IFX_CCU6_IEN_ENCC62R_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENCC62R_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENCC62R_OFF (4u)
+
+
+#define IFX_CCU6_IEN_ENCHE_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENCHE_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENCHE_OFF (12u)
+
+
+#define IFX_CCU6_IEN_ENIDLE_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENIDLE_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENIDLE_OFF (14u)
+
+
+#define IFX_CCU6_IEN_ENSTR_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENSTR_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENSTR_OFF (15u)
+
+
+#define IFX_CCU6_IEN_ENT12OM_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENT12OM_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENT12OM_OFF (6u)
+
+
+#define IFX_CCU6_IEN_ENT12PM_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENT12PM_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENT12PM_OFF (7u)
+
+
+#define IFX_CCU6_IEN_ENT13CM_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENT13CM_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENT13CM_OFF (8u)
+
+
+#define IFX_CCU6_IEN_ENT13PM_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENT13PM_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENT13PM_OFF (9u)
+
+
+#define IFX_CCU6_IEN_ENTRPF_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENTRPF_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENTRPF_OFF (10u)
+
+
+#define IFX_CCU6_IEN_ENWHE_LEN (1u)
+
+
+#define IFX_CCU6_IEN_ENWHE_MSK (0x1u)
+
+
+#define IFX_CCU6_IEN_ENWHE_OFF (13u)
+
+
+#define IFX_CCU6_IMON_CC60INI_LEN (1u)
+
+
+#define IFX_CCU6_IMON_CC60INI_MSK (0x1u)
+
+
+#define IFX_CCU6_IMON_CC60INI_OFF (4u)
+
+
+#define IFX_CCU6_IMON_CC61INI_LEN (1u)
+
+
+#define IFX_CCU6_IMON_CC61INI_MSK (0x1u)
+
+
+#define IFX_CCU6_IMON_CC61INI_OFF (5u)
+
+
+#define IFX_CCU6_IMON_CC62INI_LEN (1u)
+
+
+#define IFX_CCU6_IMON_CC62INI_MSK (0x1u)
+
+
+#define IFX_CCU6_IMON_CC62INI_OFF (6u)
+
+
+#define IFX_CCU6_IMON_CCPOS0I_LEN (1u)
+
+
+#define IFX_CCU6_IMON_CCPOS0I_MSK (0x1u)
+
+
+#define IFX_CCU6_IMON_CCPOS0I_OFF (1u)
+
+
+#define IFX_CCU6_IMON_CCPOS1I_LEN (1u)
+
+
+#define IFX_CCU6_IMON_CCPOS1I_MSK (0x1u)
+
+
+#define IFX_CCU6_IMON_CCPOS1I_OFF (2u)
+
+
+#define IFX_CCU6_IMON_CCPOS2I_LEN (1u)
+
+
+#define IFX_CCU6_IMON_CCPOS2I_MSK (0x1u)
+
+
+#define IFX_CCU6_IMON_CCPOS2I_OFF (3u)
+
+
+#define IFX_CCU6_IMON_CTRAPI_LEN (1u)
+
+
+#define IFX_CCU6_IMON_CTRAPI_MSK (0x1u)
+
+
+#define IFX_CCU6_IMON_CTRAPI_OFF (7u)
+
+
+#define IFX_CCU6_IMON_LBE_LEN (1u)
+
+
+#define IFX_CCU6_IMON_LBE_MSK (0x1u)
+
+
+#define IFX_CCU6_IMON_LBE_OFF (0u)
+
+
+#define IFX_CCU6_IMON_T12HRI_LEN (1u)
+
+
+#define IFX_CCU6_IMON_T12HRI_MSK (0x1u)
+
+
+#define IFX_CCU6_IMON_T12HRI_OFF (8u)
+
+
+#define IFX_CCU6_IMON_T13HRI_LEN (1u)
+
+
+#define IFX_CCU6_IMON_T13HRI_MSK (0x1u)
+
+
+#define IFX_CCU6_IMON_T13HRI_OFF (9u)
+
+
+#define IFX_CCU6_INP_INPCC60_LEN (2u)
+
+
+#define IFX_CCU6_INP_INPCC60_MSK (0x3u)
+
+
+#define IFX_CCU6_INP_INPCC60_OFF (0u)
+
+
+#define IFX_CCU6_INP_INPCC61_LEN (2u)
+
+
+#define IFX_CCU6_INP_INPCC61_MSK (0x3u)
+
+
+#define IFX_CCU6_INP_INPCC61_OFF (2u)
+
+
+#define IFX_CCU6_INP_INPCC62_LEN (2u)
+
+
+#define IFX_CCU6_INP_INPCC62_MSK (0x3u)
+
+
+#define IFX_CCU6_INP_INPCC62_OFF (4u)
+
+
+#define IFX_CCU6_INP_INPCHE_LEN (2u)
+
+
+#define IFX_CCU6_INP_INPCHE_MSK (0x3u)
+
+
+#define IFX_CCU6_INP_INPCHE_OFF (6u)
+
+
+#define IFX_CCU6_INP_INPERR_LEN (2u)
+
+
+#define IFX_CCU6_INP_INPERR_MSK (0x3u)
+
+
+#define IFX_CCU6_INP_INPERR_OFF (8u)
+
+
+#define IFX_CCU6_INP_INPT12_LEN (2u)
+
+
+#define IFX_CCU6_INP_INPT12_MSK (0x3u)
+
+
+#define IFX_CCU6_INP_INPT12_OFF (10u)
+
+
+#define IFX_CCU6_INP_INPT13_LEN (2u)
+
+
+#define IFX_CCU6_INP_INPT13_MSK (0x3u)
+
+
+#define IFX_CCU6_INP_INPT13_OFF (12u)
+
+
+#define IFX_CCU6_IS_CHE_LEN (1u)
+
+
+#define IFX_CCU6_IS_CHE_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_CHE_OFF (12u)
+
+
+#define IFX_CCU6_IS_ICC60F_LEN (1u)
+
+
+#define IFX_CCU6_IS_ICC60F_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_ICC60F_OFF (1u)
+
+
+#define IFX_CCU6_IS_ICC60R_LEN (1u)
+
+
+#define IFX_CCU6_IS_ICC60R_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_ICC60R_OFF (0u)
+
+
+#define IFX_CCU6_IS_ICC61F_LEN (1u)
+
+
+#define IFX_CCU6_IS_ICC61F_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_ICC61F_OFF (3u)
+
+
+#define IFX_CCU6_IS_ICC61R_LEN (1u)
+
+
+#define IFX_CCU6_IS_ICC61R_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_ICC61R_OFF (2u)
+
+
+#define IFX_CCU6_IS_ICC62F_LEN (1u)
+
+
+#define IFX_CCU6_IS_ICC62F_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_ICC62F_OFF (5u)
+
+
+#define IFX_CCU6_IS_ICC62R_LEN (1u)
+
+
+#define IFX_CCU6_IS_ICC62R_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_ICC62R_OFF (4u)
+
+
+#define IFX_CCU6_IS_IDLE_LEN (1u)
+
+
+#define IFX_CCU6_IS_IDLE_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_IDLE_OFF (14u)
+
+
+#define IFX_CCU6_IS_STR_LEN (1u)
+
+
+#define IFX_CCU6_IS_STR_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_STR_OFF (15u)
+
+
+#define IFX_CCU6_IS_T12OM_LEN (1u)
+
+
+#define IFX_CCU6_IS_T12OM_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_T12OM_OFF (6u)
+
+
+#define IFX_CCU6_IS_T12PM_LEN (1u)
+
+
+#define IFX_CCU6_IS_T12PM_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_T12PM_OFF (7u)
+
+
+#define IFX_CCU6_IS_T13CM_LEN (1u)
+
+
+#define IFX_CCU6_IS_T13CM_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_T13CM_OFF (8u)
+
+
+#define IFX_CCU6_IS_T13PM_LEN (1u)
+
+
+#define IFX_CCU6_IS_T13PM_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_T13PM_OFF (9u)
+
+
+#define IFX_CCU6_IS_TRPF_LEN (1u)
+
+
+#define IFX_CCU6_IS_TRPF_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_TRPF_OFF (10u)
+
+
+#define IFX_CCU6_IS_TRPS_LEN (1u)
+
+
+#define IFX_CCU6_IS_TRPS_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_TRPS_OFF (11u)
+
+
+#define IFX_CCU6_IS_WHE_LEN (1u)
+
+
+#define IFX_CCU6_IS_WHE_MSK (0x1u)
+
+
+#define IFX_CCU6_IS_WHE_OFF (13u)
+
+
+#define IFX_CCU6_ISR_RCC60F_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RCC60F_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RCC60F_OFF (1u)
+
+
+#define IFX_CCU6_ISR_RCC60R_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RCC60R_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RCC60R_OFF (0u)
+
+
+#define IFX_CCU6_ISR_RCC61F_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RCC61F_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RCC61F_OFF (3u)
+
+
+#define IFX_CCU6_ISR_RCC61R_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RCC61R_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RCC61R_OFF (2u)
+
+
+#define IFX_CCU6_ISR_RCC62F_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RCC62F_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RCC62F_OFF (5u)
+
+
+#define IFX_CCU6_ISR_RCC62R_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RCC62R_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RCC62R_OFF (4u)
+
+
+#define IFX_CCU6_ISR_RCHE_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RCHE_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RCHE_OFF (12u)
+
+
+#define IFX_CCU6_ISR_RIDLE_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RIDLE_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RIDLE_OFF (14u)
+
+
+#define IFX_CCU6_ISR_RSTR_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RSTR_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RSTR_OFF (15u)
+
+
+#define IFX_CCU6_ISR_RT12OM_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RT12OM_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RT12OM_OFF (6u)
+
+
+#define IFX_CCU6_ISR_RT12PM_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RT12PM_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RT12PM_OFF (7u)
+
+
+#define IFX_CCU6_ISR_RT13CM_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RT13CM_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RT13CM_OFF (8u)
+
+
+#define IFX_CCU6_ISR_RT13PM_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RT13PM_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RT13PM_OFF (9u)
+
+
+#define IFX_CCU6_ISR_RTRPF_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RTRPF_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RTRPF_OFF (10u)
+
+
+#define IFX_CCU6_ISR_RWHE_LEN (1u)
+
+
+#define IFX_CCU6_ISR_RWHE_MSK (0x1u)
+
+
+#define IFX_CCU6_ISR_RWHE_OFF (13u)
+
+
+#define IFX_CCU6_ISS_SCC60F_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SCC60F_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SCC60F_OFF (1u)
+
+
+#define IFX_CCU6_ISS_SCC60R_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SCC60R_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SCC60R_OFF (0u)
+
+
+#define IFX_CCU6_ISS_SCC61F_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SCC61F_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SCC61F_OFF (3u)
+
+
+#define IFX_CCU6_ISS_SCC61R_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SCC61R_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SCC61R_OFF (2u)
+
+
+#define IFX_CCU6_ISS_SCC62F_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SCC62F_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SCC62F_OFF (5u)
+
+
+#define IFX_CCU6_ISS_SCC62R_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SCC62R_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SCC62R_OFF (4u)
+
+
+#define IFX_CCU6_ISS_SCHE_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SCHE_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SCHE_OFF (12u)
+
+
+#define IFX_CCU6_ISS_SIDLE_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SIDLE_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SIDLE_OFF (14u)
+
+
+#define IFX_CCU6_ISS_SSTR_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SSTR_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SSTR_OFF (15u)
+
+
+#define IFX_CCU6_ISS_ST12OM_LEN (1u)
+
+
+#define IFX_CCU6_ISS_ST12OM_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_ST12OM_OFF (6u)
+
+
+#define IFX_CCU6_ISS_ST12PM_LEN (1u)
+
+
+#define IFX_CCU6_ISS_ST12PM_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_ST12PM_OFF (7u)
+
+
+#define IFX_CCU6_ISS_ST13CM_LEN (1u)
+
+
+#define IFX_CCU6_ISS_ST13CM_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_ST13CM_OFF (8u)
+
+
+#define IFX_CCU6_ISS_ST13PM_LEN (1u)
+
+
+#define IFX_CCU6_ISS_ST13PM_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_ST13PM_OFF (9u)
+
+
+#define IFX_CCU6_ISS_STRPF_LEN (1u)
+
+
+#define IFX_CCU6_ISS_STRPF_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_STRPF_OFF (10u)
+
+
+#define IFX_CCU6_ISS_SWHC_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SWHC_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SWHC_OFF (11u)
+
+
+#define IFX_CCU6_ISS_SWHE_LEN (1u)
+
+
+#define IFX_CCU6_ISS_SWHE_MSK (0x1u)
+
+
+#define IFX_CCU6_ISS_SWHE_OFF (13u)
+
+
+#define IFX_CCU6_KRST0_RST_LEN (1u)
+
+
+#define IFX_CCU6_KRST0_RST_MSK (0x1u)
+
+
+#define IFX_CCU6_KRST0_RST_OFF (0u)
+
+
+#define IFX_CCU6_KRST0_RSTSTAT_LEN (1u)
+
+
+#define IFX_CCU6_KRST0_RSTSTAT_MSK (0x1u)
+
+
+#define IFX_CCU6_KRST0_RSTSTAT_OFF (1u)
+
+
+#define IFX_CCU6_KRST1_RST_LEN (1u)
+
+
+#define IFX_CCU6_KRST1_RST_MSK (0x1u)
+
+
+#define IFX_CCU6_KRST1_RST_OFF (0u)
+
+
+#define IFX_CCU6_KRSTCLR_CLR_LEN (1u)
+
+
+#define IFX_CCU6_KRSTCLR_CLR_MSK (0x1u)
+
+
+#define IFX_CCU6_KRSTCLR_CLR_OFF (0u)
+
+
+#define IFX_CCU6_KSCSR_SB0_LEN (1u)
+
+
+#define IFX_CCU6_KSCSR_SB0_MSK (0x1u)
+
+
+#define IFX_CCU6_KSCSR_SB0_OFF (0u)
+
+
+#define IFX_CCU6_KSCSR_SB1_LEN (1u)
+
+
+#define IFX_CCU6_KSCSR_SB1_MSK (0x1u)
+
+
+#define IFX_CCU6_KSCSR_SB1_OFF (1u)
+
+
+#define IFX_CCU6_KSCSR_SB2_LEN (1u)
+
+
+#define IFX_CCU6_KSCSR_SB2_MSK (0x1u)
+
+
+#define IFX_CCU6_KSCSR_SB2_OFF (2u)
+
+
+#define IFX_CCU6_KSCSR_SB3_LEN (1u)
+
+
+#define IFX_CCU6_KSCSR_SB3_MSK (0x1u)
+
+
+#define IFX_CCU6_KSCSR_SB3_OFF (3u)
+
+
+#define IFX_CCU6_LI_CC60INEN_LEN (1u)
+
+
+#define IFX_CCU6_LI_CC60INEN_MSK (0x1u)
+
+
+#define IFX_CCU6_LI_CC60INEN_OFF (4u)
+
+
+#define IFX_CCU6_LI_CC61INEN_LEN (1u)
+
+
+#define IFX_CCU6_LI_CC61INEN_MSK (0x1u)
+
+
+#define IFX_CCU6_LI_CC61INEN_OFF (5u)
+
+
+#define IFX_CCU6_LI_CC62INEN_LEN (1u)
+
+
+#define IFX_CCU6_LI_CC62INEN_MSK (0x1u)
+
+
+#define IFX_CCU6_LI_CC62INEN_OFF (6u)
+
+
+#define IFX_CCU6_LI_CCPOS0EN_LEN (1u)
+
+
+#define IFX_CCU6_LI_CCPOS0EN_MSK (0x1u)
+
+
+#define IFX_CCU6_LI_CCPOS0EN_OFF (1u)
+
+
+#define IFX_CCU6_LI_CCPOS1EN_LEN (1u)
+
+
+#define IFX_CCU6_LI_CCPOS1EN_MSK (0x1u)
+
+
+#define IFX_CCU6_LI_CCPOS1EN_OFF (2u)
+
+
+#define IFX_CCU6_LI_CCPOS2EN_LEN (1u)
+
+
+#define IFX_CCU6_LI_CCPOS2EN_MSK (0x1u)
+
+
+#define IFX_CCU6_LI_CCPOS2EN_OFF (3u)
+
+
+#define IFX_CCU6_LI_CTRAPEN_LEN (1u)
+
+
+#define IFX_CCU6_LI_CTRAPEN_MSK (0x1u)
+
+
+#define IFX_CCU6_LI_CTRAPEN_OFF (7u)
+
+
+#define IFX_CCU6_LI_INPLBE_LEN (2u)
+
+
+#define IFX_CCU6_LI_INPLBE_MSK (0x3u)
+
+
+#define IFX_CCU6_LI_INPLBE_OFF (14u)
+
+
+#define IFX_CCU6_LI_LBEEN_LEN (1u)
+
+
+#define IFX_CCU6_LI_LBEEN_MSK (0x1u)
+
+
+#define IFX_CCU6_LI_LBEEN_OFF (13u)
+
+
+#define IFX_CCU6_LI_T12HREN_LEN (1u)
+
+
+#define IFX_CCU6_LI_T12HREN_MSK (0x1u)
+
+
+#define IFX_CCU6_LI_T12HREN_OFF (8u)
+
+
+#define IFX_CCU6_LI_T13HREN_LEN (1u)
+
+
+#define IFX_CCU6_LI_T13HREN_MSK (0x1u)
+
+
+#define IFX_CCU6_LI_T13HREN_OFF (9u)
+
+
+#define IFX_CCU6_MCFG_MCM_LEN (1u)
+
+
+#define IFX_CCU6_MCFG_MCM_MSK (0x1u)
+
+
+#define IFX_CCU6_MCFG_MCM_OFF (2u)
+
+
+#define IFX_CCU6_MCFG_T12_LEN (1u)
+
+
+#define IFX_CCU6_MCFG_T12_MSK (0x1u)
+
+
+#define IFX_CCU6_MCFG_T12_OFF (0u)
+
+
+#define IFX_CCU6_MCFG_T13_LEN (1u)
+
+
+#define IFX_CCU6_MCFG_T13_MSK (0x1u)
+
+
+#define IFX_CCU6_MCFG_T13_OFF (1u)
+
+
+#define IFX_CCU6_MCMCTR_STE12D_LEN (1u)
+
+
+#define IFX_CCU6_MCMCTR_STE12D_MSK (0x1u)
+
+
+#define IFX_CCU6_MCMCTR_STE12D_OFF (9u)
+
+
+#define IFX_CCU6_MCMCTR_STE12U_LEN (1u)
+
+
+#define IFX_CCU6_MCMCTR_STE12U_MSK (0x1u)
+
+
+#define IFX_CCU6_MCMCTR_STE12U_OFF (8u)
+
+
+#define IFX_CCU6_MCMCTR_STE13U_LEN (1u)
+
+
+#define IFX_CCU6_MCMCTR_STE13U_MSK (0x1u)
+
+
+#define IFX_CCU6_MCMCTR_STE13U_OFF (10u)
+
+
+#define IFX_CCU6_MCMCTR_SWSEL_LEN (3u)
+
+
+#define IFX_CCU6_MCMCTR_SWSEL_MSK (0x7u)
+
+
+#define IFX_CCU6_MCMCTR_SWSEL_OFF (0u)
+
+
+#define IFX_CCU6_MCMCTR_SWSYN_LEN (2u)
+
+
+#define IFX_CCU6_MCMCTR_SWSYN_MSK (0x3u)
+
+
+#define IFX_CCU6_MCMCTR_SWSYN_OFF (4u)
+
+
+#define IFX_CCU6_MCMOUT_CURH_LEN (3u)
+
+
+#define IFX_CCU6_MCMOUT_CURH_MSK (0x7u)
+
+
+#define IFX_CCU6_MCMOUT_CURH_OFF (11u)
+
+
+#define IFX_CCU6_MCMOUT_EXPH_LEN (3u)
+
+
+#define IFX_CCU6_MCMOUT_EXPH_MSK (0x7u)
+
+
+#define IFX_CCU6_MCMOUT_EXPH_OFF (8u)
+
+
+#define IFX_CCU6_MCMOUT_MCMP_LEN (6u)
+
+
+#define IFX_CCU6_MCMOUT_MCMP_MSK (0x3fu)
+
+
+#define IFX_CCU6_MCMOUT_MCMP_OFF (0u)
+
+
+#define IFX_CCU6_MCMOUT_R_LEN (1u)
+
+
+#define IFX_CCU6_MCMOUT_R_MSK (0x1u)
+
+
+#define IFX_CCU6_MCMOUT_R_OFF (6u)
+
+
+#define IFX_CCU6_MCMOUTS_CURHS_LEN (3u)
+
+
+#define IFX_CCU6_MCMOUTS_CURHS_MSK (0x7u)
+
+
+#define IFX_CCU6_MCMOUTS_CURHS_OFF (11u)
+
+
+#define IFX_CCU6_MCMOUTS_EXPHS_LEN (3u)
+
+
+#define IFX_CCU6_MCMOUTS_EXPHS_MSK (0x7u)
+
+
+#define IFX_CCU6_MCMOUTS_EXPHS_OFF (8u)
+
+
+#define IFX_CCU6_MCMOUTS_MCMPS_LEN (6u)
+
+
+#define IFX_CCU6_MCMOUTS_MCMPS_MSK (0x3fu)
+
+
+#define IFX_CCU6_MCMOUTS_MCMPS_OFF (0u)
+
+
+#define IFX_CCU6_MCMOUTS_STRHP_LEN (1u)
+
+
+#define IFX_CCU6_MCMOUTS_STRHP_MSK (0x1u)
+
+
+#define IFX_CCU6_MCMOUTS_STRHP_OFF (15u)
+
+
+#define IFX_CCU6_MCMOUTS_STRMCM_LEN (1u)
+
+
+#define IFX_CCU6_MCMOUTS_STRMCM_MSK (0x1u)
+
+
+#define IFX_CCU6_MCMOUTS_STRMCM_OFF (7u)
+
+
+#define IFX_CCU6_MODCTR_ECT13O_LEN (1u)
+
+
+#define IFX_CCU6_MODCTR_ECT13O_MSK (0x1u)
+
+
+#define IFX_CCU6_MODCTR_ECT13O_OFF (15u)
+
+
+#define IFX_CCU6_MODCTR_MCMEN_LEN (1u)
+
+
+#define IFX_CCU6_MODCTR_MCMEN_MSK (0x1u)
+
+
+#define IFX_CCU6_MODCTR_MCMEN_OFF (7u)
+
+
+#define IFX_CCU6_MODCTR_T12MODEN_LEN (6u)
+
+
+#define IFX_CCU6_MODCTR_T12MODEN_MSK (0x3fu)
+
+
+#define IFX_CCU6_MODCTR_T12MODEN_OFF (0u)
+
+
+#define IFX_CCU6_MODCTR_T13MODEN_LEN (6u)
+
+
+#define IFX_CCU6_MODCTR_T13MODEN_MSK (0x3fu)
+
+
+#define IFX_CCU6_MODCTR_T13MODEN_OFF (8u)
+
+
+#define IFX_CCU6_MOSEL_TRIG0SEL_LEN (3u)
+
+
+#define IFX_CCU6_MOSEL_TRIG0SEL_MSK (0x7u)
+
+
+#define IFX_CCU6_MOSEL_TRIG0SEL_OFF (0u)
+
+
+#define IFX_CCU6_MOSEL_TRIG1SEL_LEN (3u)
+
+
+#define IFX_CCU6_MOSEL_TRIG1SEL_MSK (0x7u)
+
+
+#define IFX_CCU6_MOSEL_TRIG1SEL_OFF (3u)
+
+
+#define IFX_CCU6_MOSEL_TRIG2SEL_LEN (3u)
+
+
+#define IFX_CCU6_MOSEL_TRIG2SEL_MSK (0x7u)
+
+
+#define IFX_CCU6_MOSEL_TRIG2SEL_OFF (6u)
+
+
+#define IFX_CCU6_OCS_SUS_LEN (4u)
+
+
+#define IFX_CCU6_OCS_SUS_MSK (0xfu)
+
+
+#define IFX_CCU6_OCS_SUS_OFF (24u)
+
+
+#define IFX_CCU6_OCS_SUS_P_LEN (1u)
+
+
+#define IFX_CCU6_OCS_SUS_P_MSK (0x1u)
+
+
+#define IFX_CCU6_OCS_SUS_P_OFF (28u)
+
+
+#define IFX_CCU6_OCS_SUSSTA_LEN (1u)
+
+
+#define IFX_CCU6_OCS_SUSSTA_MSK (0x1u)
+
+
+#define IFX_CCU6_OCS_SUSSTA_OFF (29u)
+
+
+#define IFX_CCU6_OCS_TG_P_LEN (1u)
+
+
+#define IFX_CCU6_OCS_TG_P_MSK (0x1u)
+
+
+#define IFX_CCU6_OCS_TG_P_OFF (3u)
+
+
+#define IFX_CCU6_OCS_TGB_LEN (1u)
+
+
+#define IFX_CCU6_OCS_TGB_MSK (0x1u)
+
+
+#define IFX_CCU6_OCS_TGB_OFF (2u)
+
+
+#define IFX_CCU6_OCS_TGS_LEN (2u)
+
+
+#define IFX_CCU6_OCS_TGS_MSK (0x3u)
+
+
+#define IFX_CCU6_OCS_TGS_OFF (0u)
+
+
+#define IFX_CCU6_PISEL0_ISCC60_LEN (2u)
+
+
+#define IFX_CCU6_PISEL0_ISCC60_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL0_ISCC60_OFF (0u)
+
+
+#define IFX_CCU6_PISEL0_ISCC61_LEN (2u)
+
+
+#define IFX_CCU6_PISEL0_ISCC61_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL0_ISCC61_OFF (2u)
+
+
+#define IFX_CCU6_PISEL0_ISCC62_LEN (2u)
+
+
+#define IFX_CCU6_PISEL0_ISCC62_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL0_ISCC62_OFF (4u)
+
+
+#define IFX_CCU6_PISEL0_ISPOS0_LEN (2u)
+
+
+#define IFX_CCU6_PISEL0_ISPOS0_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL0_ISPOS0_OFF (8u)
+
+
+#define IFX_CCU6_PISEL0_ISPOS1_LEN (2u)
+
+
+#define IFX_CCU6_PISEL0_ISPOS1_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL0_ISPOS1_OFF (10u)
+
+
+#define IFX_CCU6_PISEL0_ISPOS2_LEN (2u)
+
+
+#define IFX_CCU6_PISEL0_ISPOS2_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL0_ISPOS2_OFF (12u)
+
+
+#define IFX_CCU6_PISEL0_IST12HR_LEN (2u)
+
+
+#define IFX_CCU6_PISEL0_IST12HR_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL0_IST12HR_OFF (14u)
+
+
+#define IFX_CCU6_PISEL0_ISTRP_LEN (2u)
+
+
+#define IFX_CCU6_PISEL0_ISTRP_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL0_ISTRP_OFF (6u)
+
+
+#define IFX_CCU6_PISEL2_ISCNT12_LEN (2u)
+
+
+#define IFX_CCU6_PISEL2_ISCNT12_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL2_ISCNT12_OFF (2u)
+
+
+#define IFX_CCU6_PISEL2_ISCNT13_LEN (2u)
+
+
+#define IFX_CCU6_PISEL2_ISCNT13_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL2_ISCNT13_OFF (4u)
+
+
+#define IFX_CCU6_PISEL2_IST13HR_LEN (2u)
+
+
+#define IFX_CCU6_PISEL2_IST13HR_MSK (0x3u)
+
+
+#define IFX_CCU6_PISEL2_IST13HR_OFF (0u)
+
+
+#define IFX_CCU6_PISEL2_T12EXT_LEN (1u)
+
+
+#define IFX_CCU6_PISEL2_T12EXT_MSK (0x1u)
+
+
+#define IFX_CCU6_PISEL2_T12EXT_OFF (6u)
+
+
+#define IFX_CCU6_PISEL2_T13EXT_LEN (1u)
+
+
+#define IFX_CCU6_PISEL2_T13EXT_MSK (0x1u)
+
+
+#define IFX_CCU6_PISEL2_T13EXT_OFF (7u)
+
+
+#define IFX_CCU6_PSLR_PSL63_LEN (1u)
+
+
+#define IFX_CCU6_PSLR_PSL63_MSK (0x1u)
+
+
+#define IFX_CCU6_PSLR_PSL63_OFF (7u)
+
+
+#define IFX_CCU6_PSLR_PSL_LEN (6u)
+
+
+#define IFX_CCU6_PSLR_PSL_MSK (0x3fu)
+
+
+#define IFX_CCU6_PSLR_PSL_OFF (0u)
+
+
+#define IFX_CCU6_T12_T12CV_LEN (16u)
+
+
+#define IFX_CCU6_T12_T12CV_MSK (0xffffu)
+
+
+#define IFX_CCU6_T12_T12CV_OFF (0u)
+
+
+#define IFX_CCU6_T12DTC_DTE0_LEN (1u)
+
+
+#define IFX_CCU6_T12DTC_DTE0_MSK (0x1u)
+
+
+#define IFX_CCU6_T12DTC_DTE0_OFF (8u)
+
+
+#define IFX_CCU6_T12DTC_DTE1_LEN (1u)
+
+
+#define IFX_CCU6_T12DTC_DTE1_MSK (0x1u)
+
+
+#define IFX_CCU6_T12DTC_DTE1_OFF (9u)
+
+
+#define IFX_CCU6_T12DTC_DTE2_LEN (1u)
+
+
+#define IFX_CCU6_T12DTC_DTE2_MSK (0x1u)
+
+
+#define IFX_CCU6_T12DTC_DTE2_OFF (10u)
+
+
+#define IFX_CCU6_T12DTC_DTM_LEN (8u)
+
+
+#define IFX_CCU6_T12DTC_DTM_MSK (0xffu)
+
+
+#define IFX_CCU6_T12DTC_DTM_OFF (0u)
+
+
+#define IFX_CCU6_T12DTC_DTR0_LEN (1u)
+
+
+#define IFX_CCU6_T12DTC_DTR0_MSK (0x1u)
+
+
+#define IFX_CCU6_T12DTC_DTR0_OFF (12u)
+
+
+#define IFX_CCU6_T12DTC_DTR1_LEN (1u)
+
+
+#define IFX_CCU6_T12DTC_DTR1_MSK (0x1u)
+
+
+#define IFX_CCU6_T12DTC_DTR1_OFF (13u)
+
+
+#define IFX_CCU6_T12DTC_DTR2_LEN (1u)
+
+
+#define IFX_CCU6_T12DTC_DTR2_MSK (0x1u)
+
+
+#define IFX_CCU6_T12DTC_DTR2_OFF (14u)
+
+
+#define IFX_CCU6_T12MSEL_DBYP_LEN (1u)
+
+
+#define IFX_CCU6_T12MSEL_DBYP_MSK (0x1u)
+
+
+#define IFX_CCU6_T12MSEL_DBYP_OFF (15u)
+
+
+#define IFX_CCU6_T12MSEL_HSYNC_LEN (3u)
+
+
+#define IFX_CCU6_T12MSEL_HSYNC_MSK (0x7u)
+
+
+#define IFX_CCU6_T12MSEL_HSYNC_OFF (12u)
+
+
+#define IFX_CCU6_T12MSEL_MSEL60_LEN (4u)
+
+
+#define IFX_CCU6_T12MSEL_MSEL60_MSK (0xfu)
+
+
+#define IFX_CCU6_T12MSEL_MSEL60_OFF (0u)
+
+
+#define IFX_CCU6_T12MSEL_MSEL61_LEN (4u)
+
+
+#define IFX_CCU6_T12MSEL_MSEL61_MSK (0xfu)
+
+
+#define IFX_CCU6_T12MSEL_MSEL61_OFF (4u)
+
+
+#define IFX_CCU6_T12MSEL_MSEL62_LEN (4u)
+
+
+#define IFX_CCU6_T12MSEL_MSEL62_MSK (0xfu)
+
+
+#define IFX_CCU6_T12MSEL_MSEL62_OFF (8u)
+
+
+#define IFX_CCU6_T12PR_T12PV_LEN (16u)
+
+
+#define IFX_CCU6_T12PR_T12PV_MSK (0xffffu)
+
+
+#define IFX_CCU6_T12PR_T12PV_OFF (0u)
+
+
+#define IFX_CCU6_T13_T13CV_LEN (16u)
+
+
+#define IFX_CCU6_T13_T13CV_MSK (0xffffu)
+
+
+#define IFX_CCU6_T13_T13CV_OFF (0u)
+
+
+#define IFX_CCU6_T13PR_T13PV_LEN (16u)
+
+
+#define IFX_CCU6_T13PR_T13PV_MSK (0xffffu)
+
+
+#define IFX_CCU6_T13PR_T13PV_OFF (0u)
+
+
+#define IFX_CCU6_TCTR0_CDIR_LEN (1u)
+
+
+#define IFX_CCU6_TCTR0_CDIR_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR0_CDIR_OFF (6u)
+
+
+#define IFX_CCU6_TCTR0_CTM_LEN (1u)
+
+
+#define IFX_CCU6_TCTR0_CTM_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR0_CTM_OFF (7u)
+
+
+#define IFX_CCU6_TCTR0_STE12_LEN (1u)
+
+
+#define IFX_CCU6_TCTR0_STE12_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR0_STE12_OFF (5u)
+
+
+#define IFX_CCU6_TCTR0_STE13_LEN (1u)
+
+
+#define IFX_CCU6_TCTR0_STE13_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR0_STE13_OFF (13u)
+
+
+#define IFX_CCU6_TCTR0_T12CLK_LEN (3u)
+
+
+#define IFX_CCU6_TCTR0_T12CLK_MSK (0x7u)
+
+
+#define IFX_CCU6_TCTR0_T12CLK_OFF (0u)
+
+
+#define IFX_CCU6_TCTR0_T12PRE_LEN (1u)
+
+
+#define IFX_CCU6_TCTR0_T12PRE_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR0_T12PRE_OFF (3u)
+
+
+#define IFX_CCU6_TCTR0_T12R_LEN (1u)
+
+
+#define IFX_CCU6_TCTR0_T12R_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR0_T12R_OFF (4u)
+
+
+#define IFX_CCU6_TCTR0_T13CLK_LEN (3u)
+
+
+#define IFX_CCU6_TCTR0_T13CLK_MSK (0x7u)
+
+
+#define IFX_CCU6_TCTR0_T13CLK_OFF (8u)
+
+
+#define IFX_CCU6_TCTR0_T13PRE_LEN (1u)
+
+
+#define IFX_CCU6_TCTR0_T13PRE_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR0_T13PRE_OFF (11u)
+
+
+#define IFX_CCU6_TCTR0_T13R_LEN (1u)
+
+
+#define IFX_CCU6_TCTR0_T13R_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR0_T13R_OFF (12u)
+
+
+#define IFX_CCU6_TCTR2_T12RSEL_LEN (2u)
+
+
+#define IFX_CCU6_TCTR2_T12RSEL_MSK (0x3u)
+
+
+#define IFX_CCU6_TCTR2_T12RSEL_OFF (8u)
+
+
+#define IFX_CCU6_TCTR2_T12SSC_LEN (1u)
+
+
+#define IFX_CCU6_TCTR2_T12SSC_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR2_T12SSC_OFF (0u)
+
+
+#define IFX_CCU6_TCTR2_T13RSEL_LEN (2u)
+
+
+#define IFX_CCU6_TCTR2_T13RSEL_MSK (0x3u)
+
+
+#define IFX_CCU6_TCTR2_T13RSEL_OFF (10u)
+
+
+#define IFX_CCU6_TCTR2_T13SSC_LEN (1u)
+
+
+#define IFX_CCU6_TCTR2_T13SSC_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR2_T13SSC_OFF (1u)
+
+
+#define IFX_CCU6_TCTR2_T13TEC_LEN (3u)
+
+
+#define IFX_CCU6_TCTR2_T13TEC_MSK (0x7u)
+
+
+#define IFX_CCU6_TCTR2_T13TEC_OFF (2u)
+
+
+#define IFX_CCU6_TCTR2_T13TED_LEN (2u)
+
+
+#define IFX_CCU6_TCTR2_T13TED_MSK (0x3u)
+
+
+#define IFX_CCU6_TCTR2_T13TED_OFF (5u)
+
+
+#define IFX_CCU6_TCTR4_DTRES_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_DTRES_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_DTRES_OFF (3u)
+
+
+#define IFX_CCU6_TCTR4_T12CNT_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T12CNT_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T12CNT_OFF (5u)
+
+
+#define IFX_CCU6_TCTR4_T12RES_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T12RES_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T12RES_OFF (2u)
+
+
+#define IFX_CCU6_TCTR4_T12RR_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T12RR_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T12RR_OFF (0u)
+
+
+#define IFX_CCU6_TCTR4_T12RS_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T12RS_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T12RS_OFF (1u)
+
+
+#define IFX_CCU6_TCTR4_T12STD_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T12STD_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T12STD_OFF (7u)
+
+
+#define IFX_CCU6_TCTR4_T12STR_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T12STR_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T12STR_OFF (6u)
+
+
+#define IFX_CCU6_TCTR4_T13CNT_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T13CNT_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T13CNT_OFF (13u)
+
+
+#define IFX_CCU6_TCTR4_T13RES_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T13RES_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T13RES_OFF (10u)
+
+
+#define IFX_CCU6_TCTR4_T13RR_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T13RR_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T13RR_OFF (8u)
+
+
+#define IFX_CCU6_TCTR4_T13RS_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T13RS_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T13RS_OFF (9u)
+
+
+#define IFX_CCU6_TCTR4_T13STD_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T13STD_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T13STD_OFF (15u)
+
+
+#define IFX_CCU6_TCTR4_T13STR_LEN (1u)
+
+
+#define IFX_CCU6_TCTR4_T13STR_MSK (0x1u)
+
+
+#define IFX_CCU6_TCTR4_T13STR_OFF (14u)
+
+
+#define IFX_CCU6_TRPCTR_TRPEN13_LEN (1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPEN13_MSK (0x1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPEN13_OFF (14u)
+
+
+#define IFX_CCU6_TRPCTR_TRPEN_LEN (6u)
+
+
+#define IFX_CCU6_TRPCTR_TRPEN_MSK (0x3fu)
+
+
+#define IFX_CCU6_TRPCTR_TRPEN_OFF (8u)
+
+
+#define IFX_CCU6_TRPCTR_TRPM0_LEN (1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPM0_MSK (0x1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPM0_OFF (0u)
+
+
+#define IFX_CCU6_TRPCTR_TRPM1_LEN (1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPM1_MSK (0x1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPM1_OFF (1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPM2_LEN (1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPM2_MSK (0x1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPM2_OFF (2u)
+
+
+#define IFX_CCU6_TRPCTR_TRPPEN_LEN (1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPPEN_MSK (0x1u)
+
+
+#define IFX_CCU6_TRPCTR_TRPPEN_OFF (15u)
+
+
+
+#endif

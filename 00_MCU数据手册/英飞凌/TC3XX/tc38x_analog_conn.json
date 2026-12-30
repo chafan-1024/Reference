@@ -1,0 +1,1882 @@
+[
+ {
+  "sec": true,
+  "cells": [
+   "30.3 Connectivity",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "The EVADC is connected to its environment through a number of analog input signals and also digital input and",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "output signals. These connections establish communication with other peripherals, with the system blocks, and",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "with external components. The following tables list:",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "• Analog Module Connections",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "• Digital Module Connections",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "30.3.1 Analog Module Connections",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "The EVADC module accepts a number of analog input signals. The analog input multiplexers select the input",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "channels to be converted from the signals available in this product.",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Note: If an analog input channel is connected to an I/O port pin, make sure the output driver and/or pull",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "devices and/or the digital input path are disabled during normal operation (Px_PDISC.PDISy = 1).",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "For diagnostic functions (MD, PDD) ports must be configured differently (see family description).",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "The exact number of analog input channels and the available connection to port pins depend on the employed",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "product type and package (refer to Table 311 and to the corresponding Data Sheets).",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "A summary of channels can be found in the table below.",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Note: Most analog input pins are also connected either to other channels of the EVADC or to channels of the",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "EDSADC. These connections are listed in column “Overlay”",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Special Markings",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "• Input channels marked “PDD” provide a pull-down device for pull-down diagnostics.",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Note: G9CH3, G10CH3: No PDD because of IO pads, G11CH3: No PDD because already provided by G0CH7.",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "• Input channels marked “MD” can activate the pullup and pulldown devices for multiplexer diagnostics.",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Note: G10CH1/2: No MD because not supported by P33, G11CH1/2: No MD to avoid influence on G0CH5/6.",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "• Input channels marked “AltRef” can be selected as an alternate reference voltage for conversions on channels",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "of the same group.",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "• Input channels marked “FixRef” cannot select an alternate reference voltage, but only the corresponding",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "standard reference voltage.",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Reference Inputs",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": false,
+  "cells": [
+   "VAREF",
+   "VAREF2/3",
+   "- positive analog reference"
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": false,
+  "cells": [
+   "VAGND",
+   "VAGND2/3",
+   "- negative analog reference"
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 0 (Primary)",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G0CH0 (AltRef)",
+   "AN0",
+   "EDS3PA analog input channel 0 of group 0"
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G0CH1 (MD)",
+   "AN1",
+   "EDS3NA analog input channel 1 of group 0"
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G0CH2 (MD)",
+   "AN2",
+   "EDS0PA analog input channel 2 of group 0"
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G0CH3",
+   "AN3",
+   "EDS0NA analog input channel 3 of group 0"
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G0CH4 (FixRef,",
+   "AN4",
+   "G11CH0 analog input channel 4 of group 0"
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": true,
+  "cells": [
+   "ARefG11))",
+   "",
+   ""
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G0CH5 (FixRef)",
+   "AN5",
+   "G11CH1 analog input channel 5 of group 0"
+  ],
+  "pdf_page": 859,
+  "um_page": 4
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G0CH6 (FixRef)",
+   "AN6",
+   "G11CH2 analog input channel 6 of group 0"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G0CH7 (PDD, FixRef)",
+   "AN7",
+   "G11CH3 analog input channel 7 of group 0"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 1 (Primary)",
+   "",
+   ""
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G1CH0 (AltRef)",
+   "AN8",
+   "G11CH4 analog input channel 0 of group 1"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G1CH1 (MD)",
+   "AN9",
+   "G11CH5 analog input channel 1 of group 1"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G1CH2 (MD)",
+   "AN10",
+   "G11CH6 analog input channel 2 of group 1"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G1CH3 (PDD)",
+   "AN11",
+   "G11CH7 analog input channel 3 of group 1"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G1CH4",
+   "AN12",
+   "EDS0PB analog input channel 4 of group 1"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G1CH5",
+   "AN13",
+   "EDS0NB analog input channel 5 of group 1"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G1CH6",
+   "AN14",
+   "EDS3PB analog input channel 6 of group 1"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G1CH7",
+   "AN15",
+   "EDS3NB analog input channel 7 of group 1"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 2 (Primary)",
+   "",
+   ""
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G2CH0 (AltRef)",
+   "AN16",
+   "FC0CH0 analog input channel 0 of group 2"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G2CH1 (MD)",
+   "AN17",
+   "FC1CH0/SENT10A analog input channel 1 of group 2"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G2CH2 (MD)",
+   "AN18",
+   "G11CH8/SENT11A analog input channel 2 of group 2"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G2CH3 (PDD)",
+   "AN19",
+   "G11CH9/SENT12A analog input channel 3 of group 2"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G2CH4",
+   "AN20",
+   "EDS2PA analog input channel 4 of group 2"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G2CH5",
+   "AN21",
+   "EDS2NA analog input channel 5 of group 2"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G2CH6",
+   "AN22",
+   "- analog input channel 6 of group 2"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G2CH7",
+   "AN23",
+   "- analog input channel 7 of group 2"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 3 (Primary)",
+   "",
+   ""
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G3CH0 (AltRef)",
+   "AN24",
+   "EDS2PB/SENT0A analog input channel 0 of group 3"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G3CH1 (MD)",
+   "AN25",
+   "EDS2NB/SENT1A analog input channel 1 of group 3"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G3CH2 (MD)",
+   "AN26",
+   "G11CH10/SENT2A analog input channel 2 of group 3"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G3CH3 (PDD)",
+   "AN27",
+   "G11CH11/SENT3A analog input channel 3 of group 3"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G3CH4",
+   "AN28",
+   "G4CH4/SENT13A analog input channel 4 of group 3"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G3CH5",
+   "AN29",
+   "G4CH5/SENT14A analog input channel 5 of group 3"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G3CH6",
+   "AN30",
+   "G4CH6 analog input channel 6 of group 3"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G3CH7",
+   "AN31",
+   "G4CH7 analog input channel 7 of group 3"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 4 (Primary)",
+   "",
+   ""
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G4CH0 (AltRef)",
+   "AN40",
+   "G8CH8 analog input channel 0 of group 4"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G4CH1 (MD)",
+   "AN41",
+   "G8CH9 analog input channel 1 of group 4"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G4CH2 (MD)",
+   "AN42",
+   "G8CH10 analog input channel 2 of group 4"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G4CH3 (PDD, FixRef)",
+   "AN43",
+   "G8CH11 analog input channel 3 of group 4"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G4CH4",
+   "AN28",
+   "G3CH4/SENT13A analog input channel 4 of group 4"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G4CH5",
+   "AN29",
+   "G3CH5/SENT14A analog input channel 5 of group 4"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G4CH6",
+   "AN30",
+   "G3CH6 analog input channel 6 of group 4"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G4CH7",
+   "AN31",
+   "G3CH7 analog input channel 7 of group 4"
+  ],
+  "pdf_page": 860,
+  "um_page": 5
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 5 (Primary)",
+   "",
+   ""
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G5CH0 (AltRef)",
+   "AN48",
+   "- analog input channel 0 of group 5"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G5CH1 (MD)",
+   "AN49",
+   "- analog input channel 1 of group 5"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G5CH2 (MD)",
+   "AN50",
+   "EDS9PA analog input channel 2 of group 5"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G5CH3 (PDD)",
+   "AN51",
+   "EDS9NA analog input channel 3 of group 5"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G5CH4",
+   "AN52",
+   "EDS6PA analog input channel 4 of group 5"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G5CH5",
+   "AN53",
+   "EDS6NA analog input channel 5 of group 5"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G5CH6",
+   "AN54",
+   "EDS6PB analog input channel 6 of group 5"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G5CH7",
+   "AN55",
+   "EDS6NB analog input channel 7 of group 5"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 6 (Primary)",
+   "",
+   ""
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G6CH0 (AltRef)",
+   "AN56",
+   "- analog input channel 0 of group 6"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G6CH1 (MD)",
+   "AN57",
+   "- analog input channel 1 of group 6"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G6CH2 (MD)",
+   "AN58",
+   "- analog input channel 2 of group 6"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G6CH3 (PDD)",
+   "AN59",
+   "- analog input channel 3 of group 6"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G6CH4",
+   "AN60",
+   "EDS7PA analog input channel 4 of group 6"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G6CH5",
+   "AN61",
+   "EDS7NA analog input channel 5 of group 6"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G6CH6",
+   "AN62",
+   "EDS7PB analog input channel 6 of group 6"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G6CH7",
+   "AN63",
+   "EDS7NB analog input channel 7 of group 6"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 7 (Primary)",
+   "",
+   ""
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G7CH0 (AltRef)",
+   "AN64",
+   "- analog input channel 0 of group 7"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G7CH1 (MD)",
+   "AN65",
+   "- analog input channel 1 of group 7"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G7CH2 (MD)",
+   "AN66",
+   "- analog input channel 2 of group 7"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G7CH3 (PDD)",
+   "AN67",
+   "SENT15A analog input channel 3 of group 7"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G7CH4",
+   "AN68",
+   "EDS8PA/SENT16A analog input channel 4 of group 7"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G7CH5",
+   "AN69",
+   "EDS8NA/SENT17A analog input channel 5 of group 7"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G7CH6",
+   "AN70",
+   "EDS9PB/SENT18A analog input channel 6 of group 7"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G7CH7",
+   "AN71",
+   "EDS9NB/SENT19A analog input channel 7 of group 7"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 8 (Secondary)",
+   "",
+   ""
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH0 (AltRef)",
+   "AN32",
+   "G11CH12/SENT4A analog input channel 0 of group 8"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH1 (MD)",
+   "AN33",
+   "G11CH13/SENT5A analog input channel 1 of group 8"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH2 (MD)",
+   "AN34",
+   "G11CH14 analog input channel 2 of group 8"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH3 (PDD)",
+   "AN35",
+   "G11CH15 analog input channel 3 of group 8"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH4",
+   "AN36",
+   "EDS1PA/SENT6A analog input channel 4 of group 8"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH5",
+   "AN37",
+   "EDS1NA/SENT7A analog input channel 5 of group 8"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH6",
+   "AN38",
+   "EDS1PB/SENT8A analog input channel 6 of group 8"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH7",
+   "AN39",
+   "EDS1NB/SENT9A analog input channel 7 of group 8"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH8",
+   "AN40",
+   "G4CH0 (AltRef) analog input channel 8 of group 8"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH9",
+   "AN41",
+   "G4CH1 (MD) analog input channel 9 of group 8"
+  ],
+  "pdf_page": 861,
+  "um_page": 6
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH10",
+   "AN42",
+   "G4CH2 (MD) analog input channel 10 of group 8"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH11",
+   "AN43",
+   "G4CH3 (PDD) analog input channel 11 of group 8"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH12",
+   "AN44",
+   "EDS1PC analog input channel 12 of group 8"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH13",
+   "AN45",
+   "EDS1NC analog input channel 13 of group 8"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH14",
+   "AN46",
+   "EDS1PD analog input channel 14 of group 8"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8CH15",
+   "AN47",
+   "EDS1ND analog input channel 15 of group 8"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 9 (Secondary)",
+   "",
+   ""
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH0 (AltRef)",
+   "P00.12",
+   "FC2CH0 analog input channel 0 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH1 (MD)",
+   "P00.11",
+   "FC3CH0 analog input channel 1 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH2 (MD)",
+   "P00.10",
+   "EDS4PB analog input channel 2 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH3",
+   "P00.9",
+   "EDS4NB analog input channel 3 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH4",
+   "P00.8",
+   "EDS4PA analog input channel 4 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH5",
+   "P00.7",
+   "EDS4NA analog input channel 5 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH6",
+   "P00.6",
+   "- analog input channel 6 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH7",
+   "P00.5",
+   "- analog input channel 7 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH8",
+   "P00.4",
+   "EDS5PB analog input channel 8 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH9",
+   "P00.3",
+   "EDS5NB analog input channel 9 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH10",
+   "P00.2",
+   "EDS5PA analog input channel 10 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH11",
+   "P00.1",
+   "EDS5NA analog input channel 11 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH12",
+   "P01.5",
+   "- analog input channel 12 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH13",
+   "P01.4",
+   "- analog input channel 13 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH14",
+   "P01.3",
+   "- analog input channel 14 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9CH15",
+   "P02.11",
+   "- analog input channel 15 of group 9"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 10 (Secondary)",
+   "",
+   ""
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH0 (AltRef)",
+   "P33.7",
+   "- analog input channel 0 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH1",
+   "P33.6",
+   "- analog input channel 1 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH2",
+   "P33.5",
+   "- analog input channel 2 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH3",
+   "P33.4",
+   "- analog input channel 3 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH4",
+   "P33.3",
+   "FC4CH0 analog input channel 4 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH5",
+   "P33.2",
+   "FC5CH0 analog input channel 5 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH6",
+   "P33.1",
+   "FC6CH0 analog input channel 6 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH7",
+   "P33.0",
+   "FC7CH0 analog input channel 7 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH8",
+   "P34.4",
+   "- analog input channel 8 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH9",
+   "P34.3",
+   "- analog input channel 9 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH10",
+   "P34.2",
+   "- analog input channel 10 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH11",
+   "P34.1",
+   "- analog input channel 11 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH12",
+   "-",
+   "- analog input channel 12 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH13",
+   "-",
+   "- analog input channel 13 of group 10"
+  ],
+  "pdf_page": 862,
+  "um_page": 7
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH14",
+   "-",
+   "- analog input channel 14 of group 10"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10CH15",
+   "VEDSADC",
+   "- Selected supervision signal from the"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "EDSADC"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Group 11 (Secondary)",
+   "",
+   ""
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH0 (AltRef)",
+   "AN4",
+   "G0CH4 analog input channel 0 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH1",
+   "AN5",
+   "G0CH5 analog input channel 1 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH2",
+   "AN6",
+   "G0CH6 analog input channel 2 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH3",
+   "AN7",
+   "G0CH7 analog input channel 3 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH4",
+   "AN8",
+   "G1CH0 (AltRef) analog input channel 4 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH5",
+   "AN9",
+   "G1CH1 (MD) analog input channel 5 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH6",
+   "AN10",
+   "G1CH2 (MD) analog input channel 6 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH7",
+   "AN11",
+   "G1CH3 (PDD) analog input channel 7 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH8",
+   "AN18",
+   "G2CH2(MD)/SENT11A analog input channel 8 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH9",
+   "AN19",
+   "G2CH3(PDD)/SENT12A analog input channel 9 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH10",
+   "AN26",
+   "G3CH2 (MD)/SENT2A analog input channel 10 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH11",
+   "AN27",
+   "G3CH3 (PDD)/SENT3A analog input channel 11 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH12",
+   "AN32",
+   "G8CH0/SENT4A analog input channel 12 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH13",
+   "AN33",
+   "G8CH1/SENT5A analog input channel 13 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH14",
+   "AN34",
+   "G8CH2 (MD) analog input channel 14 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11CH15",
+   "AN35",
+   "G8CH3 (PDD) analog input channel 15 of group 11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Analog Inputs for Fast Compare Channels",
+   "",
+   ""
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC0CH0",
+   "AN16",
+   "G2CH0 analog input channel of FC channel 0"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC1CH0",
+   "AN17",
+   "G2CH1/SENT10A analog input channel of FC channel 1"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC2CH0",
+   "P00.12",
+   "G9CH0 (AltRef) analog input channel of FC channel 2"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC3CH0",
+   "P00.11",
+   "G9CH1 (MD) analog input channel of FC channel 3"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Common Input Signals (x = 0-7, 8-11, z = 0-3)",
+   "",
+   ""
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxCH28,",
+   "VANACOMM",
+   "- common reference signal, available to all"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzCH28",
+   "",
+   "converters,"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "used for production testing,"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "can be fed to the converters through pin"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "AN11"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxCH29,",
+   "VMTS",
+   "- module test signal, comparator supply"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzCH29",
+   "",
+   "voltage VDDK"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxCH30,",
+   "VAGND",
+   "- negative reference voltage"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": true,
+  "cells": [
+   "FCzCH30",
+   "",
+   ""
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxCH31,",
+   "VAREF",
+   "- positive reference voltage"
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ },
+ {
+  "sec": true,
+  "cells": [
+   "FCzCH31",
+   "",
+   ""
+  ],
+  "pdf_page": 863,
+  "um_page": 8
+ }
+]

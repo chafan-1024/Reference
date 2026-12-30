@@ -1,0 +1,166 @@
+#ifndef IFXFLASH_REG_H
+#define IFXFLASH_REG_H 1
+
+#include "IfxFlash_regdef.h"
+
+
+
+
+
+#define MODULE_FLASH0 (*(Ifx_FLASH*)0xF8001000u)
+
+
+
+
+
+
+
+#define FLASH0_ACCEN0 (*(volatile Ifx_FLASH_ACCEN0*)0xF80023FCu)
+
+
+#define FLASH0_ACCEN1 (*(volatile Ifx_FLASH_ACCEN1*)0xF80023F8u)
+
+
+#define FLASH0_CBAB0_CFG (*(volatile Ifx_FLASH_CBAB_CFG*)0xF80020B4u)
+
+
+
+
+#define FLASH0_CBABCFG0 (FLASH0_CBAB0_CFG)
+
+
+#define FLASH0_CBAB0_STAT (*(volatile Ifx_FLASH_CBAB_STAT*)0xF80020B8u)
+
+
+
+
+#define FLASH0_CBABSTAT0 (FLASH0_CBAB0_STAT)
+
+
+#define FLASH0_CBAB0_TOP (*(volatile Ifx_FLASH_CBAB_TOP*)0xF80020BCu)
+
+
+
+
+#define FLASH0_CBABTOP0 (FLASH0_CBAB0_TOP)
+
+
+#define FLASH0_COMM0 (*(volatile Ifx_FLASH_COMM0*)0xF8001000u)
+
+
+#define FLASH0_COMM1 (*(volatile Ifx_FLASH_COMM1*)0xF8001004u)
+
+
+#define FLASH0_COMM2 (*(volatile Ifx_FLASH_COMM2*)0xF8001008u)
+
+
+#define FLASH0_ECCRD (*(volatile Ifx_FLASH_ECCRD*)0xF80020A4u)
+
+
+#define FLASH0_ECCRP0 (*(volatile Ifx_FLASH_ECCRP*)0xF8002094u)
+
+
+#define FLASH0_ECCW (*(volatile Ifx_FLASH_ECCW*)0xF8002090u)
+
+
+#define FLASH0_FCON (*(volatile Ifx_FLASH_FCON*)0xF8002014u)
+
+
+#define FLASH0_FPRO (*(volatile Ifx_FLASH_FPRO*)0xF800201Cu)
+
+
+#define FLASH0_FSR (*(volatile Ifx_FLASH_FSR*)0xF8002010u)
+
+
+#define FLASH0_ID (*(volatile Ifx_FLASH_ID*)0xF8002008u)
+
+
+#define FLASH0_MARD (*(volatile Ifx_FLASH_MARD*)0xF80020ACu)
+
+
+#define FLASH0_MARP (*(volatile Ifx_FLASH_MARP*)0xF80020A8u)
+
+
+#define FLASH0_PROCOND (*(volatile Ifx_FLASH_PROCOND*)0xF8002030u)
+
+
+#define FLASH0_PROCONDBG (*(volatile Ifx_FLASH_PROCONDBG*)0xF8002058u)
+
+
+#define FLASH0_PROCONHSM (*(volatile Ifx_FLASH_PROCONHSM*)0xF800205Cu)
+
+
+#define FLASH0_PROCONHSMCOTP (*(volatile Ifx_FLASH_PROCONHSMCOTP*)0xF8002034u)
+
+
+#define FLASH0_PROCONOTP0 (*(volatile Ifx_FLASH_PROCONOTP*)0xF8002038u)
+
+
+#define FLASH0_PROCONP0 (*(volatile Ifx_FLASH_PROCONP*)0xF8002020u)
+
+
+#define FLASH0_PROCONWOP0 (*(volatile Ifx_FLASH_PROCONWOP*)0xF8002048u)
+
+
+#define FLASH0_RDBCFG0_CFG0 (*(volatile Ifx_FLASH_RDB_CFG0*)0xF8002060u)
+
+
+
+
+#define FLASH0_RDBCFG00 (FLASH0_RDBCFG0_CFG0)
+
+
+#define FLASH0_RDBCFG0_CFG1 (*(volatile Ifx_FLASH_RDB_CFG1*)0xF8002064u)
+
+
+
+
+#define FLASH0_RDBCFG01 (FLASH0_RDBCFG0_CFG1)
+
+
+#define FLASH0_RDBCFG0_CFG2 (*(volatile Ifx_FLASH_RDB_CFG2*)0xF8002068u)
+
+
+
+
+#define FLASH0_RDBCFG02 (FLASH0_RDBCFG0_CFG2)
+
+
+#define FLASH0_RRAD (*(volatile Ifx_FLASH_RRAD*)0xF800214Cu)
+
+
+#define FLASH0_RRCT (*(volatile Ifx_FLASH_RRCT*)0xF8002140u)
+
+
+#define FLASH0_RRD0 (*(volatile Ifx_FLASH_RRD0*)0xF8002144u)
+
+
+#define FLASH0_RRD1 (*(volatile Ifx_FLASH_RRD1*)0xF8002148u)
+
+
+#define FLASH0_UBAB0_CFG (*(volatile Ifx_FLASH_UBAB_CFG*)0xF80020E4u)
+
+
+
+
+#define FLASH0_UBABCFG0 (FLASH0_UBAB0_CFG)
+
+
+#define FLASH0_UBAB0_STAT (*(volatile Ifx_FLASH_UBAB_STAT*)0xF80020E8u)
+
+
+
+
+#define FLASH0_UBABSTAT0 (FLASH0_UBAB0_STAT)
+
+
+#define FLASH0_UBAB0_TOP (*(volatile Ifx_FLASH_UBAB_TOP*)0xF80020ECu)
+
+
+
+
+#define FLASH0_UBABTOP0 (FLASH0_UBAB0_TOP)
+
+
+
+#endif

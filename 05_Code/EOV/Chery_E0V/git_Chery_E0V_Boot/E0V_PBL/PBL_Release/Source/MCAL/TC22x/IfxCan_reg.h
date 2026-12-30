@@ -1,0 +1,16904 @@
+#ifndef IFXCAN_REG_H
+#define IFXCAN_REG_H 1
+
+#include "IfxCan_regdef.h"
+
+
+
+
+
+#define MODULE_CAN (*(Ifx_CAN*)0xF0018000u)
+
+
+
+
+
+
+
+#define CAN_ACCEN0 (*(volatile Ifx_CAN_ACCEN0*)0xF00180FCu)
+
+
+#define CAN_ACCEN1 (*(volatile Ifx_CAN_ACCEN1*)0xF00180F8u)
+
+
+#define CAN_CLC (*(volatile Ifx_CAN_CLC*)0xF0018000u)
+
+
+#define CAN_FDR (*(volatile Ifx_CAN_FDR*)0xF001800Cu)
+
+
+#define CAN_ID (*(volatile Ifx_CAN_ID*)0xF0018008u)
+
+
+#define CAN_KRST0 (*(volatile Ifx_CAN_KRST0*)0xF00180F4u)
+
+
+#define CAN_KRST1 (*(volatile Ifx_CAN_KRST1*)0xF00180F0u)
+
+
+#define CAN_KRSTCLR (*(volatile Ifx_CAN_KRSTCLR*)0xF00180ECu)
+
+
+#define CAN_LIST0 (*(volatile Ifx_CAN_LIST*)0xF0018100u)
+
+
+#define CAN_LIST1 (*(volatile Ifx_CAN_LIST*)0xF0018104u)
+
+
+#define CAN_LIST10 (*(volatile Ifx_CAN_LIST*)0xF0018128u)
+
+
+#define CAN_LIST11 (*(volatile Ifx_CAN_LIST*)0xF001812Cu)
+
+
+#define CAN_LIST12 (*(volatile Ifx_CAN_LIST*)0xF0018130u)
+
+
+#define CAN_LIST13 (*(volatile Ifx_CAN_LIST*)0xF0018134u)
+
+
+#define CAN_LIST14 (*(volatile Ifx_CAN_LIST*)0xF0018138u)
+
+
+#define CAN_LIST15 (*(volatile Ifx_CAN_LIST*)0xF001813Cu)
+
+
+#define CAN_LIST2 (*(volatile Ifx_CAN_LIST*)0xF0018108u)
+
+
+#define CAN_LIST3 (*(volatile Ifx_CAN_LIST*)0xF001810Cu)
+
+
+#define CAN_LIST4 (*(volatile Ifx_CAN_LIST*)0xF0018110u)
+
+
+#define CAN_LIST5 (*(volatile Ifx_CAN_LIST*)0xF0018114u)
+
+
+#define CAN_LIST6 (*(volatile Ifx_CAN_LIST*)0xF0018118u)
+
+
+#define CAN_LIST7 (*(volatile Ifx_CAN_LIST*)0xF001811Cu)
+
+
+#define CAN_LIST8 (*(volatile Ifx_CAN_LIST*)0xF0018120u)
+
+
+#define CAN_LIST9 (*(volatile Ifx_CAN_LIST*)0xF0018124u)
+
+
+#define CAN_MCR (*(volatile Ifx_CAN_MCR*)0xF00181C8u)
+
+
+#define CAN_MECR (*(volatile Ifx_CAN_MECR*)0xF00181D0u)
+
+
+#define CAN_MESTAT (*(volatile Ifx_CAN_MESTAT*)0xF00181D4u)
+
+
+#define CAN_MITR (*(volatile Ifx_CAN_MITR*)0xF00181CCu)
+
+
+#define CAN_MO0_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001900Cu)
+
+
+
+
+#define CAN_MOAMR0 (CAN_MO0_AMR)
+
+
+#define CAN_MO0_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019018u)
+
+
+
+
+#define CAN_MOAR0 (CAN_MO0_AR)
+
+
+#define CAN_MO0_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001901Cu)
+
+
+
+
+#define CAN_MOCTR0 (CAN_MO0_CTR)
+
+
+#define CAN_MO0_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019014u)
+
+
+
+
+#define CAN_MODATAH0 (CAN_MO0_DATAH)
+
+
+#define CAN_MO0_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019010u)
+
+
+
+
+#define CAN_MODATAL0 (CAN_MO0_DATAL)
+
+
+#define CAN_MO0_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019000u)
+
+
+
+
+#define CAN_EMO0DATA0 (CAN_MO0_EDATA0)
+
+
+#define CAN_MO0_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019004u)
+
+
+
+
+#define CAN_EMO0DATA1 (CAN_MO0_EDATA1)
+
+
+#define CAN_MO0_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019008u)
+
+
+
+
+#define CAN_EMO0DATA2 (CAN_MO0_EDATA2)
+
+
+#define CAN_MO0_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001900Cu)
+
+
+
+
+#define CAN_EMO0DATA3 (CAN_MO0_EDATA3)
+
+
+#define CAN_MO0_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019010u)
+
+
+
+
+#define CAN_EMO0DATA4 (CAN_MO0_EDATA4)
+
+
+#define CAN_MO0_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019014u)
+
+
+
+
+#define CAN_EMO0DATA5 (CAN_MO0_EDATA5)
+
+
+#define CAN_MO0_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019018u)
+
+
+
+
+#define CAN_EMO0DATA6 (CAN_MO0_EDATA6)
+
+
+#define CAN_MO0_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019000u)
+
+
+
+
+#define CAN_MOFCR0 (CAN_MO0_FCR)
+
+
+#define CAN_MO0_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019004u)
+
+
+
+
+#define CAN_MOFGPR0 (CAN_MO0_FGPR)
+
+
+#define CAN_MO0_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019008u)
+
+
+
+
+#define CAN_MOIPR0 (CAN_MO0_IPR)
+
+
+#define CAN_MO0_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001901Cu)
+
+
+
+
+#define CAN_MOSTAT0 (CAN_MO0_STAT)
+
+
+#define CAN_MO100_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019C8Cu)
+
+
+
+
+#define CAN_MOAMR100 (CAN_MO100_AMR)
+
+
+#define CAN_MO100_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019C98u)
+
+
+
+
+#define CAN_MOAR100 (CAN_MO100_AR)
+
+
+#define CAN_MO100_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019C9Cu)
+
+
+
+
+#define CAN_MOCTR100 (CAN_MO100_CTR)
+
+
+#define CAN_MO100_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019C94u)
+
+
+
+
+#define CAN_MODATAH100 (CAN_MO100_DATAH)
+
+
+#define CAN_MO100_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019C90u)
+
+
+
+
+#define CAN_MODATAL100 (CAN_MO100_DATAL)
+
+
+#define CAN_MO100_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019C80u)
+
+
+
+
+#define CAN_EMO100DATA0 (CAN_MO100_EDATA0)
+
+
+#define CAN_MO100_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019C84u)
+
+
+
+
+#define CAN_EMO100DATA1 (CAN_MO100_EDATA1)
+
+
+#define CAN_MO100_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019C88u)
+
+
+
+
+#define CAN_EMO100DATA2 (CAN_MO100_EDATA2)
+
+
+#define CAN_MO100_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019C8Cu)
+
+
+
+
+#define CAN_EMO100DATA3 (CAN_MO100_EDATA3)
+
+
+#define CAN_MO100_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019C90u)
+
+
+
+
+#define CAN_EMO100DATA4 (CAN_MO100_EDATA4)
+
+
+#define CAN_MO100_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019C94u)
+
+
+
+
+#define CAN_EMO100DATA5 (CAN_MO100_EDATA5)
+
+
+#define CAN_MO100_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019C98u)
+
+
+
+
+#define CAN_EMO100DATA6 (CAN_MO100_EDATA6)
+
+
+#define CAN_MO100_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019C80u)
+
+
+
+
+#define CAN_MOFCR100 (CAN_MO100_FCR)
+
+
+#define CAN_MO100_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019C84u)
+
+
+
+
+#define CAN_MOFGPR100 (CAN_MO100_FGPR)
+
+
+#define CAN_MO100_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019C88u)
+
+
+
+
+#define CAN_MOIPR100 (CAN_MO100_IPR)
+
+
+#define CAN_MO100_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019C9Cu)
+
+
+
+
+#define CAN_MOSTAT100 (CAN_MO100_STAT)
+
+
+#define CAN_MO101_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019CACu)
+
+
+
+
+#define CAN_MOAMR101 (CAN_MO101_AMR)
+
+
+#define CAN_MO101_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019CB8u)
+
+
+
+
+#define CAN_MOAR101 (CAN_MO101_AR)
+
+
+#define CAN_MO101_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019CBCu)
+
+
+
+
+#define CAN_MOCTR101 (CAN_MO101_CTR)
+
+
+#define CAN_MO101_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019CB4u)
+
+
+
+
+#define CAN_MODATAH101 (CAN_MO101_DATAH)
+
+
+#define CAN_MO101_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019CB0u)
+
+
+
+
+#define CAN_MODATAL101 (CAN_MO101_DATAL)
+
+
+#define CAN_MO101_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019CA0u)
+
+
+
+
+#define CAN_EMO101DATA0 (CAN_MO101_EDATA0)
+
+
+#define CAN_MO101_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019CA4u)
+
+
+
+
+#define CAN_EMO101DATA1 (CAN_MO101_EDATA1)
+
+
+#define CAN_MO101_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019CA8u)
+
+
+
+
+#define CAN_EMO101DATA2 (CAN_MO101_EDATA2)
+
+
+#define CAN_MO101_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019CACu)
+
+
+
+
+#define CAN_EMO101DATA3 (CAN_MO101_EDATA3)
+
+
+#define CAN_MO101_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019CB0u)
+
+
+
+
+#define CAN_EMO101DATA4 (CAN_MO101_EDATA4)
+
+
+#define CAN_MO101_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019CB4u)
+
+
+
+
+#define CAN_EMO101DATA5 (CAN_MO101_EDATA5)
+
+
+#define CAN_MO101_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019CB8u)
+
+
+
+
+#define CAN_EMO101DATA6 (CAN_MO101_EDATA6)
+
+
+#define CAN_MO101_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019CA0u)
+
+
+
+
+#define CAN_MOFCR101 (CAN_MO101_FCR)
+
+
+#define CAN_MO101_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019CA4u)
+
+
+
+
+#define CAN_MOFGPR101 (CAN_MO101_FGPR)
+
+
+#define CAN_MO101_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019CA8u)
+
+
+
+
+#define CAN_MOIPR101 (CAN_MO101_IPR)
+
+
+#define CAN_MO101_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019CBCu)
+
+
+
+
+#define CAN_MOSTAT101 (CAN_MO101_STAT)
+
+
+#define CAN_MO102_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019CCCu)
+
+
+
+
+#define CAN_MOAMR102 (CAN_MO102_AMR)
+
+
+#define CAN_MO102_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019CD8u)
+
+
+
+
+#define CAN_MOAR102 (CAN_MO102_AR)
+
+
+#define CAN_MO102_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019CDCu)
+
+
+
+
+#define CAN_MOCTR102 (CAN_MO102_CTR)
+
+
+#define CAN_MO102_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019CD4u)
+
+
+
+
+#define CAN_MODATAH102 (CAN_MO102_DATAH)
+
+
+#define CAN_MO102_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019CD0u)
+
+
+
+
+#define CAN_MODATAL102 (CAN_MO102_DATAL)
+
+
+#define CAN_MO102_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019CC0u)
+
+
+
+
+#define CAN_EMO102DATA0 (CAN_MO102_EDATA0)
+
+
+#define CAN_MO102_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019CC4u)
+
+
+
+
+#define CAN_EMO102DATA1 (CAN_MO102_EDATA1)
+
+
+#define CAN_MO102_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019CC8u)
+
+
+
+
+#define CAN_EMO102DATA2 (CAN_MO102_EDATA2)
+
+
+#define CAN_MO102_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019CCCu)
+
+
+
+
+#define CAN_EMO102DATA3 (CAN_MO102_EDATA3)
+
+
+#define CAN_MO102_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019CD0u)
+
+
+
+
+#define CAN_EMO102DATA4 (CAN_MO102_EDATA4)
+
+
+#define CAN_MO102_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019CD4u)
+
+
+
+
+#define CAN_EMO102DATA5 (CAN_MO102_EDATA5)
+
+
+#define CAN_MO102_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019CD8u)
+
+
+
+
+#define CAN_EMO102DATA6 (CAN_MO102_EDATA6)
+
+
+#define CAN_MO102_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019CC0u)
+
+
+
+
+#define CAN_MOFCR102 (CAN_MO102_FCR)
+
+
+#define CAN_MO102_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019CC4u)
+
+
+
+
+#define CAN_MOFGPR102 (CAN_MO102_FGPR)
+
+
+#define CAN_MO102_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019CC8u)
+
+
+
+
+#define CAN_MOIPR102 (CAN_MO102_IPR)
+
+
+#define CAN_MO102_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019CDCu)
+
+
+
+
+#define CAN_MOSTAT102 (CAN_MO102_STAT)
+
+
+#define CAN_MO103_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019CECu)
+
+
+
+
+#define CAN_MOAMR103 (CAN_MO103_AMR)
+
+
+#define CAN_MO103_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019CF8u)
+
+
+
+
+#define CAN_MOAR103 (CAN_MO103_AR)
+
+
+#define CAN_MO103_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019CFCu)
+
+
+
+
+#define CAN_MOCTR103 (CAN_MO103_CTR)
+
+
+#define CAN_MO103_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019CF4u)
+
+
+
+
+#define CAN_MODATAH103 (CAN_MO103_DATAH)
+
+
+#define CAN_MO103_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019CF0u)
+
+
+
+
+#define CAN_MODATAL103 (CAN_MO103_DATAL)
+
+
+#define CAN_MO103_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019CE0u)
+
+
+
+
+#define CAN_EMO103DATA0 (CAN_MO103_EDATA0)
+
+
+#define CAN_MO103_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019CE4u)
+
+
+
+
+#define CAN_EMO103DATA1 (CAN_MO103_EDATA1)
+
+
+#define CAN_MO103_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019CE8u)
+
+
+
+
+#define CAN_EMO103DATA2 (CAN_MO103_EDATA2)
+
+
+#define CAN_MO103_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019CECu)
+
+
+
+
+#define CAN_EMO103DATA3 (CAN_MO103_EDATA3)
+
+
+#define CAN_MO103_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019CF0u)
+
+
+
+
+#define CAN_EMO103DATA4 (CAN_MO103_EDATA4)
+
+
+#define CAN_MO103_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019CF4u)
+
+
+
+
+#define CAN_EMO103DATA5 (CAN_MO103_EDATA5)
+
+
+#define CAN_MO103_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019CF8u)
+
+
+
+
+#define CAN_EMO103DATA6 (CAN_MO103_EDATA6)
+
+
+#define CAN_MO103_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019CE0u)
+
+
+
+
+#define CAN_MOFCR103 (CAN_MO103_FCR)
+
+
+#define CAN_MO103_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019CE4u)
+
+
+
+
+#define CAN_MOFGPR103 (CAN_MO103_FGPR)
+
+
+#define CAN_MO103_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019CE8u)
+
+
+
+
+#define CAN_MOIPR103 (CAN_MO103_IPR)
+
+
+#define CAN_MO103_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019CFCu)
+
+
+
+
+#define CAN_MOSTAT103 (CAN_MO103_STAT)
+
+
+#define CAN_MO104_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019D0Cu)
+
+
+
+
+#define CAN_MOAMR104 (CAN_MO104_AMR)
+
+
+#define CAN_MO104_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019D18u)
+
+
+
+
+#define CAN_MOAR104 (CAN_MO104_AR)
+
+
+#define CAN_MO104_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019D1Cu)
+
+
+
+
+#define CAN_MOCTR104 (CAN_MO104_CTR)
+
+
+#define CAN_MO104_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019D14u)
+
+
+
+
+#define CAN_MODATAH104 (CAN_MO104_DATAH)
+
+
+#define CAN_MO104_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019D10u)
+
+
+
+
+#define CAN_MODATAL104 (CAN_MO104_DATAL)
+
+
+#define CAN_MO104_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019D00u)
+
+
+
+
+#define CAN_EMO104DATA0 (CAN_MO104_EDATA0)
+
+
+#define CAN_MO104_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019D04u)
+
+
+
+
+#define CAN_EMO104DATA1 (CAN_MO104_EDATA1)
+
+
+#define CAN_MO104_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019D08u)
+
+
+
+
+#define CAN_EMO104DATA2 (CAN_MO104_EDATA2)
+
+
+#define CAN_MO104_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019D0Cu)
+
+
+
+
+#define CAN_EMO104DATA3 (CAN_MO104_EDATA3)
+
+
+#define CAN_MO104_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019D10u)
+
+
+
+
+#define CAN_EMO104DATA4 (CAN_MO104_EDATA4)
+
+
+#define CAN_MO104_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019D14u)
+
+
+
+
+#define CAN_EMO104DATA5 (CAN_MO104_EDATA5)
+
+
+#define CAN_MO104_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019D18u)
+
+
+
+
+#define CAN_EMO104DATA6 (CAN_MO104_EDATA6)
+
+
+#define CAN_MO104_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019D00u)
+
+
+
+
+#define CAN_MOFCR104 (CAN_MO104_FCR)
+
+
+#define CAN_MO104_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019D04u)
+
+
+
+
+#define CAN_MOFGPR104 (CAN_MO104_FGPR)
+
+
+#define CAN_MO104_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019D08u)
+
+
+
+
+#define CAN_MOIPR104 (CAN_MO104_IPR)
+
+
+#define CAN_MO104_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019D1Cu)
+
+
+
+
+#define CAN_MOSTAT104 (CAN_MO104_STAT)
+
+
+#define CAN_MO105_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019D2Cu)
+
+
+
+
+#define CAN_MOAMR105 (CAN_MO105_AMR)
+
+
+#define CAN_MO105_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019D38u)
+
+
+
+
+#define CAN_MOAR105 (CAN_MO105_AR)
+
+
+#define CAN_MO105_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019D3Cu)
+
+
+
+
+#define CAN_MOCTR105 (CAN_MO105_CTR)
+
+
+#define CAN_MO105_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019D34u)
+
+
+
+
+#define CAN_MODATAH105 (CAN_MO105_DATAH)
+
+
+#define CAN_MO105_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019D30u)
+
+
+
+
+#define CAN_MODATAL105 (CAN_MO105_DATAL)
+
+
+#define CAN_MO105_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019D20u)
+
+
+
+
+#define CAN_EMO105DATA0 (CAN_MO105_EDATA0)
+
+
+#define CAN_MO105_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019D24u)
+
+
+
+
+#define CAN_EMO105DATA1 (CAN_MO105_EDATA1)
+
+
+#define CAN_MO105_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019D28u)
+
+
+
+
+#define CAN_EMO105DATA2 (CAN_MO105_EDATA2)
+
+
+#define CAN_MO105_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019D2Cu)
+
+
+
+
+#define CAN_EMO105DATA3 (CAN_MO105_EDATA3)
+
+
+#define CAN_MO105_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019D30u)
+
+
+
+
+#define CAN_EMO105DATA4 (CAN_MO105_EDATA4)
+
+
+#define CAN_MO105_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019D34u)
+
+
+
+
+#define CAN_EMO105DATA5 (CAN_MO105_EDATA5)
+
+
+#define CAN_MO105_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019D38u)
+
+
+
+
+#define CAN_EMO105DATA6 (CAN_MO105_EDATA6)
+
+
+#define CAN_MO105_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019D20u)
+
+
+
+
+#define CAN_MOFCR105 (CAN_MO105_FCR)
+
+
+#define CAN_MO105_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019D24u)
+
+
+
+
+#define CAN_MOFGPR105 (CAN_MO105_FGPR)
+
+
+#define CAN_MO105_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019D28u)
+
+
+
+
+#define CAN_MOIPR105 (CAN_MO105_IPR)
+
+
+#define CAN_MO105_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019D3Cu)
+
+
+
+
+#define CAN_MOSTAT105 (CAN_MO105_STAT)
+
+
+#define CAN_MO106_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019D4Cu)
+
+
+
+
+#define CAN_MOAMR106 (CAN_MO106_AMR)
+
+
+#define CAN_MO106_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019D58u)
+
+
+
+
+#define CAN_MOAR106 (CAN_MO106_AR)
+
+
+#define CAN_MO106_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019D5Cu)
+
+
+
+
+#define CAN_MOCTR106 (CAN_MO106_CTR)
+
+
+#define CAN_MO106_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019D54u)
+
+
+
+
+#define CAN_MODATAH106 (CAN_MO106_DATAH)
+
+
+#define CAN_MO106_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019D50u)
+
+
+
+
+#define CAN_MODATAL106 (CAN_MO106_DATAL)
+
+
+#define CAN_MO106_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019D40u)
+
+
+
+
+#define CAN_EMO106DATA0 (CAN_MO106_EDATA0)
+
+
+#define CAN_MO106_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019D44u)
+
+
+
+
+#define CAN_EMO106DATA1 (CAN_MO106_EDATA1)
+
+
+#define CAN_MO106_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019D48u)
+
+
+
+
+#define CAN_EMO106DATA2 (CAN_MO106_EDATA2)
+
+
+#define CAN_MO106_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019D4Cu)
+
+
+
+
+#define CAN_EMO106DATA3 (CAN_MO106_EDATA3)
+
+
+#define CAN_MO106_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019D50u)
+
+
+
+
+#define CAN_EMO106DATA4 (CAN_MO106_EDATA4)
+
+
+#define CAN_MO106_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019D54u)
+
+
+
+
+#define CAN_EMO106DATA5 (CAN_MO106_EDATA5)
+
+
+#define CAN_MO106_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019D58u)
+
+
+
+
+#define CAN_EMO106DATA6 (CAN_MO106_EDATA6)
+
+
+#define CAN_MO106_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019D40u)
+
+
+
+
+#define CAN_MOFCR106 (CAN_MO106_FCR)
+
+
+#define CAN_MO106_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019D44u)
+
+
+
+
+#define CAN_MOFGPR106 (CAN_MO106_FGPR)
+
+
+#define CAN_MO106_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019D48u)
+
+
+
+
+#define CAN_MOIPR106 (CAN_MO106_IPR)
+
+
+#define CAN_MO106_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019D5Cu)
+
+
+
+
+#define CAN_MOSTAT106 (CAN_MO106_STAT)
+
+
+#define CAN_MO107_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019D6Cu)
+
+
+
+
+#define CAN_MOAMR107 (CAN_MO107_AMR)
+
+
+#define CAN_MO107_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019D78u)
+
+
+
+
+#define CAN_MOAR107 (CAN_MO107_AR)
+
+
+#define CAN_MO107_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019D7Cu)
+
+
+
+
+#define CAN_MOCTR107 (CAN_MO107_CTR)
+
+
+#define CAN_MO107_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019D74u)
+
+
+
+
+#define CAN_MODATAH107 (CAN_MO107_DATAH)
+
+
+#define CAN_MO107_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019D70u)
+
+
+
+
+#define CAN_MODATAL107 (CAN_MO107_DATAL)
+
+
+#define CAN_MO107_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019D60u)
+
+
+
+
+#define CAN_EMO107DATA0 (CAN_MO107_EDATA0)
+
+
+#define CAN_MO107_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019D64u)
+
+
+
+
+#define CAN_EMO107DATA1 (CAN_MO107_EDATA1)
+
+
+#define CAN_MO107_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019D68u)
+
+
+
+
+#define CAN_EMO107DATA2 (CAN_MO107_EDATA2)
+
+
+#define CAN_MO107_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019D6Cu)
+
+
+
+
+#define CAN_EMO107DATA3 (CAN_MO107_EDATA3)
+
+
+#define CAN_MO107_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019D70u)
+
+
+
+
+#define CAN_EMO107DATA4 (CAN_MO107_EDATA4)
+
+
+#define CAN_MO107_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019D74u)
+
+
+
+
+#define CAN_EMO107DATA5 (CAN_MO107_EDATA5)
+
+
+#define CAN_MO107_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019D78u)
+
+
+
+
+#define CAN_EMO107DATA6 (CAN_MO107_EDATA6)
+
+
+#define CAN_MO107_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019D60u)
+
+
+
+
+#define CAN_MOFCR107 (CAN_MO107_FCR)
+
+
+#define CAN_MO107_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019D64u)
+
+
+
+
+#define CAN_MOFGPR107 (CAN_MO107_FGPR)
+
+
+#define CAN_MO107_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019D68u)
+
+
+
+
+#define CAN_MOIPR107 (CAN_MO107_IPR)
+
+
+#define CAN_MO107_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019D7Cu)
+
+
+
+
+#define CAN_MOSTAT107 (CAN_MO107_STAT)
+
+
+#define CAN_MO108_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019D8Cu)
+
+
+
+
+#define CAN_MOAMR108 (CAN_MO108_AMR)
+
+
+#define CAN_MO108_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019D98u)
+
+
+
+
+#define CAN_MOAR108 (CAN_MO108_AR)
+
+
+#define CAN_MO108_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019D9Cu)
+
+
+
+
+#define CAN_MOCTR108 (CAN_MO108_CTR)
+
+
+#define CAN_MO108_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019D94u)
+
+
+
+
+#define CAN_MODATAH108 (CAN_MO108_DATAH)
+
+
+#define CAN_MO108_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019D90u)
+
+
+
+
+#define CAN_MODATAL108 (CAN_MO108_DATAL)
+
+
+#define CAN_MO108_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019D80u)
+
+
+
+
+#define CAN_EMO108DATA0 (CAN_MO108_EDATA0)
+
+
+#define CAN_MO108_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019D84u)
+
+
+
+
+#define CAN_EMO108DATA1 (CAN_MO108_EDATA1)
+
+
+#define CAN_MO108_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019D88u)
+
+
+
+
+#define CAN_EMO108DATA2 (CAN_MO108_EDATA2)
+
+
+#define CAN_MO108_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019D8Cu)
+
+
+
+
+#define CAN_EMO108DATA3 (CAN_MO108_EDATA3)
+
+
+#define CAN_MO108_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019D90u)
+
+
+
+
+#define CAN_EMO108DATA4 (CAN_MO108_EDATA4)
+
+
+#define CAN_MO108_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019D94u)
+
+
+
+
+#define CAN_EMO108DATA5 (CAN_MO108_EDATA5)
+
+
+#define CAN_MO108_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019D98u)
+
+
+
+
+#define CAN_EMO108DATA6 (CAN_MO108_EDATA6)
+
+
+#define CAN_MO108_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019D80u)
+
+
+
+
+#define CAN_MOFCR108 (CAN_MO108_FCR)
+
+
+#define CAN_MO108_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019D84u)
+
+
+
+
+#define CAN_MOFGPR108 (CAN_MO108_FGPR)
+
+
+#define CAN_MO108_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019D88u)
+
+
+
+
+#define CAN_MOIPR108 (CAN_MO108_IPR)
+
+
+#define CAN_MO108_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019D9Cu)
+
+
+
+
+#define CAN_MOSTAT108 (CAN_MO108_STAT)
+
+
+#define CAN_MO109_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019DACu)
+
+
+
+
+#define CAN_MOAMR109 (CAN_MO109_AMR)
+
+
+#define CAN_MO109_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019DB8u)
+
+
+
+
+#define CAN_MOAR109 (CAN_MO109_AR)
+
+
+#define CAN_MO109_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019DBCu)
+
+
+
+
+#define CAN_MOCTR109 (CAN_MO109_CTR)
+
+
+#define CAN_MO109_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019DB4u)
+
+
+
+
+#define CAN_MODATAH109 (CAN_MO109_DATAH)
+
+
+#define CAN_MO109_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019DB0u)
+
+
+
+
+#define CAN_MODATAL109 (CAN_MO109_DATAL)
+
+
+#define CAN_MO109_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019DA0u)
+
+
+
+
+#define CAN_EMO109DATA0 (CAN_MO109_EDATA0)
+
+
+#define CAN_MO109_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019DA4u)
+
+
+
+
+#define CAN_EMO109DATA1 (CAN_MO109_EDATA1)
+
+
+#define CAN_MO109_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019DA8u)
+
+
+
+
+#define CAN_EMO109DATA2 (CAN_MO109_EDATA2)
+
+
+#define CAN_MO109_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019DACu)
+
+
+
+
+#define CAN_EMO109DATA3 (CAN_MO109_EDATA3)
+
+
+#define CAN_MO109_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019DB0u)
+
+
+
+
+#define CAN_EMO109DATA4 (CAN_MO109_EDATA4)
+
+
+#define CAN_MO109_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019DB4u)
+
+
+
+
+#define CAN_EMO109DATA5 (CAN_MO109_EDATA5)
+
+
+#define CAN_MO109_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019DB8u)
+
+
+
+
+#define CAN_EMO109DATA6 (CAN_MO109_EDATA6)
+
+
+#define CAN_MO109_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019DA0u)
+
+
+
+
+#define CAN_MOFCR109 (CAN_MO109_FCR)
+
+
+#define CAN_MO109_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019DA4u)
+
+
+
+
+#define CAN_MOFGPR109 (CAN_MO109_FGPR)
+
+
+#define CAN_MO109_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019DA8u)
+
+
+
+
+#define CAN_MOIPR109 (CAN_MO109_IPR)
+
+
+#define CAN_MO109_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019DBCu)
+
+
+
+
+#define CAN_MOSTAT109 (CAN_MO109_STAT)
+
+
+#define CAN_MO10_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001914Cu)
+
+
+
+
+#define CAN_MOAMR10 (CAN_MO10_AMR)
+
+
+#define CAN_MO10_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019158u)
+
+
+
+
+#define CAN_MOAR10 (CAN_MO10_AR)
+
+
+#define CAN_MO10_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001915Cu)
+
+
+
+
+#define CAN_MOCTR10 (CAN_MO10_CTR)
+
+
+#define CAN_MO10_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019154u)
+
+
+
+
+#define CAN_MODATAH10 (CAN_MO10_DATAH)
+
+
+#define CAN_MO10_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019150u)
+
+
+
+
+#define CAN_MODATAL10 (CAN_MO10_DATAL)
+
+
+#define CAN_MO10_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019140u)
+
+
+
+
+#define CAN_EMO10DATA0 (CAN_MO10_EDATA0)
+
+
+#define CAN_MO10_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019144u)
+
+
+
+
+#define CAN_EMO10DATA1 (CAN_MO10_EDATA1)
+
+
+#define CAN_MO10_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019148u)
+
+
+
+
+#define CAN_EMO10DATA2 (CAN_MO10_EDATA2)
+
+
+#define CAN_MO10_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001914Cu)
+
+
+
+
+#define CAN_EMO10DATA3 (CAN_MO10_EDATA3)
+
+
+#define CAN_MO10_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019150u)
+
+
+
+
+#define CAN_EMO10DATA4 (CAN_MO10_EDATA4)
+
+
+#define CAN_MO10_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019154u)
+
+
+
+
+#define CAN_EMO10DATA5 (CAN_MO10_EDATA5)
+
+
+#define CAN_MO10_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019158u)
+
+
+
+
+#define CAN_EMO10DATA6 (CAN_MO10_EDATA6)
+
+
+#define CAN_MO10_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019140u)
+
+
+
+
+#define CAN_MOFCR10 (CAN_MO10_FCR)
+
+
+#define CAN_MO10_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019144u)
+
+
+
+
+#define CAN_MOFGPR10 (CAN_MO10_FGPR)
+
+
+#define CAN_MO10_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019148u)
+
+
+
+
+#define CAN_MOIPR10 (CAN_MO10_IPR)
+
+
+#define CAN_MO10_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001915Cu)
+
+
+
+
+#define CAN_MOSTAT10 (CAN_MO10_STAT)
+
+
+#define CAN_MO110_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019DCCu)
+
+
+
+
+#define CAN_MOAMR110 (CAN_MO110_AMR)
+
+
+#define CAN_MO110_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019DD8u)
+
+
+
+
+#define CAN_MOAR110 (CAN_MO110_AR)
+
+
+#define CAN_MO110_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019DDCu)
+
+
+
+
+#define CAN_MOCTR110 (CAN_MO110_CTR)
+
+
+#define CAN_MO110_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019DD4u)
+
+
+
+
+#define CAN_MODATAH110 (CAN_MO110_DATAH)
+
+
+#define CAN_MO110_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019DD0u)
+
+
+
+
+#define CAN_MODATAL110 (CAN_MO110_DATAL)
+
+
+#define CAN_MO110_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019DC0u)
+
+
+
+
+#define CAN_EMO110DATA0 (CAN_MO110_EDATA0)
+
+
+#define CAN_MO110_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019DC4u)
+
+
+
+
+#define CAN_EMO110DATA1 (CAN_MO110_EDATA1)
+
+
+#define CAN_MO110_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019DC8u)
+
+
+
+
+#define CAN_EMO110DATA2 (CAN_MO110_EDATA2)
+
+
+#define CAN_MO110_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019DCCu)
+
+
+
+
+#define CAN_EMO110DATA3 (CAN_MO110_EDATA3)
+
+
+#define CAN_MO110_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019DD0u)
+
+
+
+
+#define CAN_EMO110DATA4 (CAN_MO110_EDATA4)
+
+
+#define CAN_MO110_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019DD4u)
+
+
+
+
+#define CAN_EMO110DATA5 (CAN_MO110_EDATA5)
+
+
+#define CAN_MO110_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019DD8u)
+
+
+
+
+#define CAN_EMO110DATA6 (CAN_MO110_EDATA6)
+
+
+#define CAN_MO110_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019DC0u)
+
+
+
+
+#define CAN_MOFCR110 (CAN_MO110_FCR)
+
+
+#define CAN_MO110_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019DC4u)
+
+
+
+
+#define CAN_MOFGPR110 (CAN_MO110_FGPR)
+
+
+#define CAN_MO110_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019DC8u)
+
+
+
+
+#define CAN_MOIPR110 (CAN_MO110_IPR)
+
+
+#define CAN_MO110_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019DDCu)
+
+
+
+
+#define CAN_MOSTAT110 (CAN_MO110_STAT)
+
+
+#define CAN_MO111_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019DECu)
+
+
+
+
+#define CAN_MOAMR111 (CAN_MO111_AMR)
+
+
+#define CAN_MO111_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019DF8u)
+
+
+
+
+#define CAN_MOAR111 (CAN_MO111_AR)
+
+
+#define CAN_MO111_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019DFCu)
+
+
+
+
+#define CAN_MOCTR111 (CAN_MO111_CTR)
+
+
+#define CAN_MO111_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019DF4u)
+
+
+
+
+#define CAN_MODATAH111 (CAN_MO111_DATAH)
+
+
+#define CAN_MO111_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019DF0u)
+
+
+
+
+#define CAN_MODATAL111 (CAN_MO111_DATAL)
+
+
+#define CAN_MO111_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019DE0u)
+
+
+
+
+#define CAN_EMO111DATA0 (CAN_MO111_EDATA0)
+
+
+#define CAN_MO111_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019DE4u)
+
+
+
+
+#define CAN_EMO111DATA1 (CAN_MO111_EDATA1)
+
+
+#define CAN_MO111_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019DE8u)
+
+
+
+
+#define CAN_EMO111DATA2 (CAN_MO111_EDATA2)
+
+
+#define CAN_MO111_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019DECu)
+
+
+
+
+#define CAN_EMO111DATA3 (CAN_MO111_EDATA3)
+
+
+#define CAN_MO111_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019DF0u)
+
+
+
+
+#define CAN_EMO111DATA4 (CAN_MO111_EDATA4)
+
+
+#define CAN_MO111_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019DF4u)
+
+
+
+
+#define CAN_EMO111DATA5 (CAN_MO111_EDATA5)
+
+
+#define CAN_MO111_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019DF8u)
+
+
+
+
+#define CAN_EMO111DATA6 (CAN_MO111_EDATA6)
+
+
+#define CAN_MO111_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019DE0u)
+
+
+
+
+#define CAN_MOFCR111 (CAN_MO111_FCR)
+
+
+#define CAN_MO111_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019DE4u)
+
+
+
+
+#define CAN_MOFGPR111 (CAN_MO111_FGPR)
+
+
+#define CAN_MO111_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019DE8u)
+
+
+
+
+#define CAN_MOIPR111 (CAN_MO111_IPR)
+
+
+#define CAN_MO111_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019DFCu)
+
+
+
+
+#define CAN_MOSTAT111 (CAN_MO111_STAT)
+
+
+#define CAN_MO112_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019E0Cu)
+
+
+
+
+#define CAN_MOAMR112 (CAN_MO112_AMR)
+
+
+#define CAN_MO112_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019E18u)
+
+
+
+
+#define CAN_MOAR112 (CAN_MO112_AR)
+
+
+#define CAN_MO112_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019E1Cu)
+
+
+
+
+#define CAN_MOCTR112 (CAN_MO112_CTR)
+
+
+#define CAN_MO112_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019E14u)
+
+
+
+
+#define CAN_MODATAH112 (CAN_MO112_DATAH)
+
+
+#define CAN_MO112_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019E10u)
+
+
+
+
+#define CAN_MODATAL112 (CAN_MO112_DATAL)
+
+
+#define CAN_MO112_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019E00u)
+
+
+
+
+#define CAN_EMO112DATA0 (CAN_MO112_EDATA0)
+
+
+#define CAN_MO112_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019E04u)
+
+
+
+
+#define CAN_EMO112DATA1 (CAN_MO112_EDATA1)
+
+
+#define CAN_MO112_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019E08u)
+
+
+
+
+#define CAN_EMO112DATA2 (CAN_MO112_EDATA2)
+
+
+#define CAN_MO112_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019E0Cu)
+
+
+
+
+#define CAN_EMO112DATA3 (CAN_MO112_EDATA3)
+
+
+#define CAN_MO112_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019E10u)
+
+
+
+
+#define CAN_EMO112DATA4 (CAN_MO112_EDATA4)
+
+
+#define CAN_MO112_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019E14u)
+
+
+
+
+#define CAN_EMO112DATA5 (CAN_MO112_EDATA5)
+
+
+#define CAN_MO112_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019E18u)
+
+
+
+
+#define CAN_EMO112DATA6 (CAN_MO112_EDATA6)
+
+
+#define CAN_MO112_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019E00u)
+
+
+
+
+#define CAN_MOFCR112 (CAN_MO112_FCR)
+
+
+#define CAN_MO112_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019E04u)
+
+
+
+
+#define CAN_MOFGPR112 (CAN_MO112_FGPR)
+
+
+#define CAN_MO112_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019E08u)
+
+
+
+
+#define CAN_MOIPR112 (CAN_MO112_IPR)
+
+
+#define CAN_MO112_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019E1Cu)
+
+
+
+
+#define CAN_MOSTAT112 (CAN_MO112_STAT)
+
+
+#define CAN_MO113_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019E2Cu)
+
+
+
+
+#define CAN_MOAMR113 (CAN_MO113_AMR)
+
+
+#define CAN_MO113_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019E38u)
+
+
+
+
+#define CAN_MOAR113 (CAN_MO113_AR)
+
+
+#define CAN_MO113_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019E3Cu)
+
+
+
+
+#define CAN_MOCTR113 (CAN_MO113_CTR)
+
+
+#define CAN_MO113_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019E34u)
+
+
+
+
+#define CAN_MODATAH113 (CAN_MO113_DATAH)
+
+
+#define CAN_MO113_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019E30u)
+
+
+
+
+#define CAN_MODATAL113 (CAN_MO113_DATAL)
+
+
+#define CAN_MO113_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019E20u)
+
+
+
+
+#define CAN_EMO113DATA0 (CAN_MO113_EDATA0)
+
+
+#define CAN_MO113_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019E24u)
+
+
+
+
+#define CAN_EMO113DATA1 (CAN_MO113_EDATA1)
+
+
+#define CAN_MO113_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019E28u)
+
+
+
+
+#define CAN_EMO113DATA2 (CAN_MO113_EDATA2)
+
+
+#define CAN_MO113_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019E2Cu)
+
+
+
+
+#define CAN_EMO113DATA3 (CAN_MO113_EDATA3)
+
+
+#define CAN_MO113_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019E30u)
+
+
+
+
+#define CAN_EMO113DATA4 (CAN_MO113_EDATA4)
+
+
+#define CAN_MO113_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019E34u)
+
+
+
+
+#define CAN_EMO113DATA5 (CAN_MO113_EDATA5)
+
+
+#define CAN_MO113_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019E38u)
+
+
+
+
+#define CAN_EMO113DATA6 (CAN_MO113_EDATA6)
+
+
+#define CAN_MO113_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019E20u)
+
+
+
+
+#define CAN_MOFCR113 (CAN_MO113_FCR)
+
+
+#define CAN_MO113_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019E24u)
+
+
+
+
+#define CAN_MOFGPR113 (CAN_MO113_FGPR)
+
+
+#define CAN_MO113_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019E28u)
+
+
+
+
+#define CAN_MOIPR113 (CAN_MO113_IPR)
+
+
+#define CAN_MO113_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019E3Cu)
+
+
+
+
+#define CAN_MOSTAT113 (CAN_MO113_STAT)
+
+
+#define CAN_MO114_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019E4Cu)
+
+
+
+
+#define CAN_MOAMR114 (CAN_MO114_AMR)
+
+
+#define CAN_MO114_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019E58u)
+
+
+
+
+#define CAN_MOAR114 (CAN_MO114_AR)
+
+
+#define CAN_MO114_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019E5Cu)
+
+
+
+
+#define CAN_MOCTR114 (CAN_MO114_CTR)
+
+
+#define CAN_MO114_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019E54u)
+
+
+
+
+#define CAN_MODATAH114 (CAN_MO114_DATAH)
+
+
+#define CAN_MO114_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019E50u)
+
+
+
+
+#define CAN_MODATAL114 (CAN_MO114_DATAL)
+
+
+#define CAN_MO114_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019E40u)
+
+
+
+
+#define CAN_EMO114DATA0 (CAN_MO114_EDATA0)
+
+
+#define CAN_MO114_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019E44u)
+
+
+
+
+#define CAN_EMO114DATA1 (CAN_MO114_EDATA1)
+
+
+#define CAN_MO114_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019E48u)
+
+
+
+
+#define CAN_EMO114DATA2 (CAN_MO114_EDATA2)
+
+
+#define CAN_MO114_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019E4Cu)
+
+
+
+
+#define CAN_EMO114DATA3 (CAN_MO114_EDATA3)
+
+
+#define CAN_MO114_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019E50u)
+
+
+
+
+#define CAN_EMO114DATA4 (CAN_MO114_EDATA4)
+
+
+#define CAN_MO114_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019E54u)
+
+
+
+
+#define CAN_EMO114DATA5 (CAN_MO114_EDATA5)
+
+
+#define CAN_MO114_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019E58u)
+
+
+
+
+#define CAN_EMO114DATA6 (CAN_MO114_EDATA6)
+
+
+#define CAN_MO114_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019E40u)
+
+
+
+
+#define CAN_MOFCR114 (CAN_MO114_FCR)
+
+
+#define CAN_MO114_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019E44u)
+
+
+
+
+#define CAN_MOFGPR114 (CAN_MO114_FGPR)
+
+
+#define CAN_MO114_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019E48u)
+
+
+
+
+#define CAN_MOIPR114 (CAN_MO114_IPR)
+
+
+#define CAN_MO114_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019E5Cu)
+
+
+
+
+#define CAN_MOSTAT114 (CAN_MO114_STAT)
+
+
+#define CAN_MO115_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019E6Cu)
+
+
+
+
+#define CAN_MOAMR115 (CAN_MO115_AMR)
+
+
+#define CAN_MO115_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019E78u)
+
+
+
+
+#define CAN_MOAR115 (CAN_MO115_AR)
+
+
+#define CAN_MO115_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019E7Cu)
+
+
+
+
+#define CAN_MOCTR115 (CAN_MO115_CTR)
+
+
+#define CAN_MO115_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019E74u)
+
+
+
+
+#define CAN_MODATAH115 (CAN_MO115_DATAH)
+
+
+#define CAN_MO115_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019E70u)
+
+
+
+
+#define CAN_MODATAL115 (CAN_MO115_DATAL)
+
+
+#define CAN_MO115_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019E60u)
+
+
+
+
+#define CAN_EMO115DATA0 (CAN_MO115_EDATA0)
+
+
+#define CAN_MO115_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019E64u)
+
+
+
+
+#define CAN_EMO115DATA1 (CAN_MO115_EDATA1)
+
+
+#define CAN_MO115_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019E68u)
+
+
+
+
+#define CAN_EMO115DATA2 (CAN_MO115_EDATA2)
+
+
+#define CAN_MO115_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019E6Cu)
+
+
+
+
+#define CAN_EMO115DATA3 (CAN_MO115_EDATA3)
+
+
+#define CAN_MO115_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019E70u)
+
+
+
+
+#define CAN_EMO115DATA4 (CAN_MO115_EDATA4)
+
+
+#define CAN_MO115_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019E74u)
+
+
+
+
+#define CAN_EMO115DATA5 (CAN_MO115_EDATA5)
+
+
+#define CAN_MO115_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019E78u)
+
+
+
+
+#define CAN_EMO115DATA6 (CAN_MO115_EDATA6)
+
+
+#define CAN_MO115_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019E60u)
+
+
+
+
+#define CAN_MOFCR115 (CAN_MO115_FCR)
+
+
+#define CAN_MO115_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019E64u)
+
+
+
+
+#define CAN_MOFGPR115 (CAN_MO115_FGPR)
+
+
+#define CAN_MO115_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019E68u)
+
+
+
+
+#define CAN_MOIPR115 (CAN_MO115_IPR)
+
+
+#define CAN_MO115_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019E7Cu)
+
+
+
+
+#define CAN_MOSTAT115 (CAN_MO115_STAT)
+
+
+#define CAN_MO116_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019E8Cu)
+
+
+
+
+#define CAN_MOAMR116 (CAN_MO116_AMR)
+
+
+#define CAN_MO116_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019E98u)
+
+
+
+
+#define CAN_MOAR116 (CAN_MO116_AR)
+
+
+#define CAN_MO116_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019E9Cu)
+
+
+
+
+#define CAN_MOCTR116 (CAN_MO116_CTR)
+
+
+#define CAN_MO116_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019E94u)
+
+
+
+
+#define CAN_MODATAH116 (CAN_MO116_DATAH)
+
+
+#define CAN_MO116_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019E90u)
+
+
+
+
+#define CAN_MODATAL116 (CAN_MO116_DATAL)
+
+
+#define CAN_MO116_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019E80u)
+
+
+
+
+#define CAN_EMO116DATA0 (CAN_MO116_EDATA0)
+
+
+#define CAN_MO116_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019E84u)
+
+
+
+
+#define CAN_EMO116DATA1 (CAN_MO116_EDATA1)
+
+
+#define CAN_MO116_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019E88u)
+
+
+
+
+#define CAN_EMO116DATA2 (CAN_MO116_EDATA2)
+
+
+#define CAN_MO116_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019E8Cu)
+
+
+
+
+#define CAN_EMO116DATA3 (CAN_MO116_EDATA3)
+
+
+#define CAN_MO116_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019E90u)
+
+
+
+
+#define CAN_EMO116DATA4 (CAN_MO116_EDATA4)
+
+
+#define CAN_MO116_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019E94u)
+
+
+
+
+#define CAN_EMO116DATA5 (CAN_MO116_EDATA5)
+
+
+#define CAN_MO116_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019E98u)
+
+
+
+
+#define CAN_EMO116DATA6 (CAN_MO116_EDATA6)
+
+
+#define CAN_MO116_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019E80u)
+
+
+
+
+#define CAN_MOFCR116 (CAN_MO116_FCR)
+
+
+#define CAN_MO116_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019E84u)
+
+
+
+
+#define CAN_MOFGPR116 (CAN_MO116_FGPR)
+
+
+#define CAN_MO116_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019E88u)
+
+
+
+
+#define CAN_MOIPR116 (CAN_MO116_IPR)
+
+
+#define CAN_MO116_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019E9Cu)
+
+
+
+
+#define CAN_MOSTAT116 (CAN_MO116_STAT)
+
+
+#define CAN_MO117_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019EACu)
+
+
+
+
+#define CAN_MOAMR117 (CAN_MO117_AMR)
+
+
+#define CAN_MO117_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019EB8u)
+
+
+
+
+#define CAN_MOAR117 (CAN_MO117_AR)
+
+
+#define CAN_MO117_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019EBCu)
+
+
+
+
+#define CAN_MOCTR117 (CAN_MO117_CTR)
+
+
+#define CAN_MO117_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019EB4u)
+
+
+
+
+#define CAN_MODATAH117 (CAN_MO117_DATAH)
+
+
+#define CAN_MO117_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019EB0u)
+
+
+
+
+#define CAN_MODATAL117 (CAN_MO117_DATAL)
+
+
+#define CAN_MO117_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019EA0u)
+
+
+
+
+#define CAN_EMO117DATA0 (CAN_MO117_EDATA0)
+
+
+#define CAN_MO117_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019EA4u)
+
+
+
+
+#define CAN_EMO117DATA1 (CAN_MO117_EDATA1)
+
+
+#define CAN_MO117_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019EA8u)
+
+
+
+
+#define CAN_EMO117DATA2 (CAN_MO117_EDATA2)
+
+
+#define CAN_MO117_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019EACu)
+
+
+
+
+#define CAN_EMO117DATA3 (CAN_MO117_EDATA3)
+
+
+#define CAN_MO117_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019EB0u)
+
+
+
+
+#define CAN_EMO117DATA4 (CAN_MO117_EDATA4)
+
+
+#define CAN_MO117_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019EB4u)
+
+
+
+
+#define CAN_EMO117DATA5 (CAN_MO117_EDATA5)
+
+
+#define CAN_MO117_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019EB8u)
+
+
+
+
+#define CAN_EMO117DATA6 (CAN_MO117_EDATA6)
+
+
+#define CAN_MO117_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019EA0u)
+
+
+
+
+#define CAN_MOFCR117 (CAN_MO117_FCR)
+
+
+#define CAN_MO117_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019EA4u)
+
+
+
+
+#define CAN_MOFGPR117 (CAN_MO117_FGPR)
+
+
+#define CAN_MO117_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019EA8u)
+
+
+
+
+#define CAN_MOIPR117 (CAN_MO117_IPR)
+
+
+#define CAN_MO117_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019EBCu)
+
+
+
+
+#define CAN_MOSTAT117 (CAN_MO117_STAT)
+
+
+#define CAN_MO118_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019ECCu)
+
+
+
+
+#define CAN_MOAMR118 (CAN_MO118_AMR)
+
+
+#define CAN_MO118_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019ED8u)
+
+
+
+
+#define CAN_MOAR118 (CAN_MO118_AR)
+
+
+#define CAN_MO118_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019EDCu)
+
+
+
+
+#define CAN_MOCTR118 (CAN_MO118_CTR)
+
+
+#define CAN_MO118_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019ED4u)
+
+
+
+
+#define CAN_MODATAH118 (CAN_MO118_DATAH)
+
+
+#define CAN_MO118_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019ED0u)
+
+
+
+
+#define CAN_MODATAL118 (CAN_MO118_DATAL)
+
+
+#define CAN_MO118_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019EC0u)
+
+
+
+
+#define CAN_EMO118DATA0 (CAN_MO118_EDATA0)
+
+
+#define CAN_MO118_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019EC4u)
+
+
+
+
+#define CAN_EMO118DATA1 (CAN_MO118_EDATA1)
+
+
+#define CAN_MO118_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019EC8u)
+
+
+
+
+#define CAN_EMO118DATA2 (CAN_MO118_EDATA2)
+
+
+#define CAN_MO118_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019ECCu)
+
+
+
+
+#define CAN_EMO118DATA3 (CAN_MO118_EDATA3)
+
+
+#define CAN_MO118_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019ED0u)
+
+
+
+
+#define CAN_EMO118DATA4 (CAN_MO118_EDATA4)
+
+
+#define CAN_MO118_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019ED4u)
+
+
+
+
+#define CAN_EMO118DATA5 (CAN_MO118_EDATA5)
+
+
+#define CAN_MO118_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019ED8u)
+
+
+
+
+#define CAN_EMO118DATA6 (CAN_MO118_EDATA6)
+
+
+#define CAN_MO118_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019EC0u)
+
+
+
+
+#define CAN_MOFCR118 (CAN_MO118_FCR)
+
+
+#define CAN_MO118_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019EC4u)
+
+
+
+
+#define CAN_MOFGPR118 (CAN_MO118_FGPR)
+
+
+#define CAN_MO118_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019EC8u)
+
+
+
+
+#define CAN_MOIPR118 (CAN_MO118_IPR)
+
+
+#define CAN_MO118_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019EDCu)
+
+
+
+
+#define CAN_MOSTAT118 (CAN_MO118_STAT)
+
+
+#define CAN_MO119_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019EECu)
+
+
+
+
+#define CAN_MOAMR119 (CAN_MO119_AMR)
+
+
+#define CAN_MO119_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019EF8u)
+
+
+
+
+#define CAN_MOAR119 (CAN_MO119_AR)
+
+
+#define CAN_MO119_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019EFCu)
+
+
+
+
+#define CAN_MOCTR119 (CAN_MO119_CTR)
+
+
+#define CAN_MO119_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019EF4u)
+
+
+
+
+#define CAN_MODATAH119 (CAN_MO119_DATAH)
+
+
+#define CAN_MO119_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019EF0u)
+
+
+
+
+#define CAN_MODATAL119 (CAN_MO119_DATAL)
+
+
+#define CAN_MO119_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019EE0u)
+
+
+
+
+#define CAN_EMO119DATA0 (CAN_MO119_EDATA0)
+
+
+#define CAN_MO119_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019EE4u)
+
+
+
+
+#define CAN_EMO119DATA1 (CAN_MO119_EDATA1)
+
+
+#define CAN_MO119_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019EE8u)
+
+
+
+
+#define CAN_EMO119DATA2 (CAN_MO119_EDATA2)
+
+
+#define CAN_MO119_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019EECu)
+
+
+
+
+#define CAN_EMO119DATA3 (CAN_MO119_EDATA3)
+
+
+#define CAN_MO119_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019EF0u)
+
+
+
+
+#define CAN_EMO119DATA4 (CAN_MO119_EDATA4)
+
+
+#define CAN_MO119_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019EF4u)
+
+
+
+
+#define CAN_EMO119DATA5 (CAN_MO119_EDATA5)
+
+
+#define CAN_MO119_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019EF8u)
+
+
+
+
+#define CAN_EMO119DATA6 (CAN_MO119_EDATA6)
+
+
+#define CAN_MO119_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019EE0u)
+
+
+
+
+#define CAN_MOFCR119 (CAN_MO119_FCR)
+
+
+#define CAN_MO119_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019EE4u)
+
+
+
+
+#define CAN_MOFGPR119 (CAN_MO119_FGPR)
+
+
+#define CAN_MO119_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019EE8u)
+
+
+
+
+#define CAN_MOIPR119 (CAN_MO119_IPR)
+
+
+#define CAN_MO119_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019EFCu)
+
+
+
+
+#define CAN_MOSTAT119 (CAN_MO119_STAT)
+
+
+#define CAN_MO11_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001916Cu)
+
+
+
+
+#define CAN_MOAMR11 (CAN_MO11_AMR)
+
+
+#define CAN_MO11_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019178u)
+
+
+
+
+#define CAN_MOAR11 (CAN_MO11_AR)
+
+
+#define CAN_MO11_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001917Cu)
+
+
+
+
+#define CAN_MOCTR11 (CAN_MO11_CTR)
+
+
+#define CAN_MO11_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019174u)
+
+
+
+
+#define CAN_MODATAH11 (CAN_MO11_DATAH)
+
+
+#define CAN_MO11_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019170u)
+
+
+
+
+#define CAN_MODATAL11 (CAN_MO11_DATAL)
+
+
+#define CAN_MO11_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019160u)
+
+
+
+
+#define CAN_EMO11DATA0 (CAN_MO11_EDATA0)
+
+
+#define CAN_MO11_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019164u)
+
+
+
+
+#define CAN_EMO11DATA1 (CAN_MO11_EDATA1)
+
+
+#define CAN_MO11_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019168u)
+
+
+
+
+#define CAN_EMO11DATA2 (CAN_MO11_EDATA2)
+
+
+#define CAN_MO11_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001916Cu)
+
+
+
+
+#define CAN_EMO11DATA3 (CAN_MO11_EDATA3)
+
+
+#define CAN_MO11_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019170u)
+
+
+
+
+#define CAN_EMO11DATA4 (CAN_MO11_EDATA4)
+
+
+#define CAN_MO11_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019174u)
+
+
+
+
+#define CAN_EMO11DATA5 (CAN_MO11_EDATA5)
+
+
+#define CAN_MO11_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019178u)
+
+
+
+
+#define CAN_EMO11DATA6 (CAN_MO11_EDATA6)
+
+
+#define CAN_MO11_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019160u)
+
+
+
+
+#define CAN_MOFCR11 (CAN_MO11_FCR)
+
+
+#define CAN_MO11_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019164u)
+
+
+
+
+#define CAN_MOFGPR11 (CAN_MO11_FGPR)
+
+
+#define CAN_MO11_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019168u)
+
+
+
+
+#define CAN_MOIPR11 (CAN_MO11_IPR)
+
+
+#define CAN_MO11_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001917Cu)
+
+
+
+
+#define CAN_MOSTAT11 (CAN_MO11_STAT)
+
+
+#define CAN_MO120_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019F0Cu)
+
+
+
+
+#define CAN_MOAMR120 (CAN_MO120_AMR)
+
+
+#define CAN_MO120_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019F18u)
+
+
+
+
+#define CAN_MOAR120 (CAN_MO120_AR)
+
+
+#define CAN_MO120_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019F1Cu)
+
+
+
+
+#define CAN_MOCTR120 (CAN_MO120_CTR)
+
+
+#define CAN_MO120_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019F14u)
+
+
+
+
+#define CAN_MODATAH120 (CAN_MO120_DATAH)
+
+
+#define CAN_MO120_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019F10u)
+
+
+
+
+#define CAN_MODATAL120 (CAN_MO120_DATAL)
+
+
+#define CAN_MO120_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019F00u)
+
+
+
+
+#define CAN_EMO120DATA0 (CAN_MO120_EDATA0)
+
+
+#define CAN_MO120_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019F04u)
+
+
+
+
+#define CAN_EMO120DATA1 (CAN_MO120_EDATA1)
+
+
+#define CAN_MO120_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019F08u)
+
+
+
+
+#define CAN_EMO120DATA2 (CAN_MO120_EDATA2)
+
+
+#define CAN_MO120_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019F0Cu)
+
+
+
+
+#define CAN_EMO120DATA3 (CAN_MO120_EDATA3)
+
+
+#define CAN_MO120_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019F10u)
+
+
+
+
+#define CAN_EMO120DATA4 (CAN_MO120_EDATA4)
+
+
+#define CAN_MO120_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019F14u)
+
+
+
+
+#define CAN_EMO120DATA5 (CAN_MO120_EDATA5)
+
+
+#define CAN_MO120_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019F18u)
+
+
+
+
+#define CAN_EMO120DATA6 (CAN_MO120_EDATA6)
+
+
+#define CAN_MO120_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019F00u)
+
+
+
+
+#define CAN_MOFCR120 (CAN_MO120_FCR)
+
+
+#define CAN_MO120_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019F04u)
+
+
+
+
+#define CAN_MOFGPR120 (CAN_MO120_FGPR)
+
+
+#define CAN_MO120_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019F08u)
+
+
+
+
+#define CAN_MOIPR120 (CAN_MO120_IPR)
+
+
+#define CAN_MO120_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019F1Cu)
+
+
+
+
+#define CAN_MOSTAT120 (CAN_MO120_STAT)
+
+
+#define CAN_MO121_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019F2Cu)
+
+
+
+
+#define CAN_MOAMR121 (CAN_MO121_AMR)
+
+
+#define CAN_MO121_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019F38u)
+
+
+
+
+#define CAN_MOAR121 (CAN_MO121_AR)
+
+
+#define CAN_MO121_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019F3Cu)
+
+
+
+
+#define CAN_MOCTR121 (CAN_MO121_CTR)
+
+
+#define CAN_MO121_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019F34u)
+
+
+
+
+#define CAN_MODATAH121 (CAN_MO121_DATAH)
+
+
+#define CAN_MO121_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019F30u)
+
+
+
+
+#define CAN_MODATAL121 (CAN_MO121_DATAL)
+
+
+#define CAN_MO121_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019F20u)
+
+
+
+
+#define CAN_EMO121DATA0 (CAN_MO121_EDATA0)
+
+
+#define CAN_MO121_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019F24u)
+
+
+
+
+#define CAN_EMO121DATA1 (CAN_MO121_EDATA1)
+
+
+#define CAN_MO121_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019F28u)
+
+
+
+
+#define CAN_EMO121DATA2 (CAN_MO121_EDATA2)
+
+
+#define CAN_MO121_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019F2Cu)
+
+
+
+
+#define CAN_EMO121DATA3 (CAN_MO121_EDATA3)
+
+
+#define CAN_MO121_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019F30u)
+
+
+
+
+#define CAN_EMO121DATA4 (CAN_MO121_EDATA4)
+
+
+#define CAN_MO121_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019F34u)
+
+
+
+
+#define CAN_EMO121DATA5 (CAN_MO121_EDATA5)
+
+
+#define CAN_MO121_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019F38u)
+
+
+
+
+#define CAN_EMO121DATA6 (CAN_MO121_EDATA6)
+
+
+#define CAN_MO121_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019F20u)
+
+
+
+
+#define CAN_MOFCR121 (CAN_MO121_FCR)
+
+
+#define CAN_MO121_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019F24u)
+
+
+
+
+#define CAN_MOFGPR121 (CAN_MO121_FGPR)
+
+
+#define CAN_MO121_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019F28u)
+
+
+
+
+#define CAN_MOIPR121 (CAN_MO121_IPR)
+
+
+#define CAN_MO121_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019F3Cu)
+
+
+
+
+#define CAN_MOSTAT121 (CAN_MO121_STAT)
+
+
+#define CAN_MO122_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019F4Cu)
+
+
+
+
+#define CAN_MOAMR122 (CAN_MO122_AMR)
+
+
+#define CAN_MO122_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019F58u)
+
+
+
+
+#define CAN_MOAR122 (CAN_MO122_AR)
+
+
+#define CAN_MO122_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019F5Cu)
+
+
+
+
+#define CAN_MOCTR122 (CAN_MO122_CTR)
+
+
+#define CAN_MO122_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019F54u)
+
+
+
+
+#define CAN_MODATAH122 (CAN_MO122_DATAH)
+
+
+#define CAN_MO122_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019F50u)
+
+
+
+
+#define CAN_MODATAL122 (CAN_MO122_DATAL)
+
+
+#define CAN_MO122_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019F40u)
+
+
+
+
+#define CAN_EMO122DATA0 (CAN_MO122_EDATA0)
+
+
+#define CAN_MO122_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019F44u)
+
+
+
+
+#define CAN_EMO122DATA1 (CAN_MO122_EDATA1)
+
+
+#define CAN_MO122_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019F48u)
+
+
+
+
+#define CAN_EMO122DATA2 (CAN_MO122_EDATA2)
+
+
+#define CAN_MO122_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019F4Cu)
+
+
+
+
+#define CAN_EMO122DATA3 (CAN_MO122_EDATA3)
+
+
+#define CAN_MO122_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019F50u)
+
+
+
+
+#define CAN_EMO122DATA4 (CAN_MO122_EDATA4)
+
+
+#define CAN_MO122_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019F54u)
+
+
+
+
+#define CAN_EMO122DATA5 (CAN_MO122_EDATA5)
+
+
+#define CAN_MO122_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019F58u)
+
+
+
+
+#define CAN_EMO122DATA6 (CAN_MO122_EDATA6)
+
+
+#define CAN_MO122_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019F40u)
+
+
+
+
+#define CAN_MOFCR122 (CAN_MO122_FCR)
+
+
+#define CAN_MO122_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019F44u)
+
+
+
+
+#define CAN_MOFGPR122 (CAN_MO122_FGPR)
+
+
+#define CAN_MO122_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019F48u)
+
+
+
+
+#define CAN_MOIPR122 (CAN_MO122_IPR)
+
+
+#define CAN_MO122_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019F5Cu)
+
+
+
+
+#define CAN_MOSTAT122 (CAN_MO122_STAT)
+
+
+#define CAN_MO123_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019F6Cu)
+
+
+
+
+#define CAN_MOAMR123 (CAN_MO123_AMR)
+
+
+#define CAN_MO123_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019F78u)
+
+
+
+
+#define CAN_MOAR123 (CAN_MO123_AR)
+
+
+#define CAN_MO123_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019F7Cu)
+
+
+
+
+#define CAN_MOCTR123 (CAN_MO123_CTR)
+
+
+#define CAN_MO123_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019F74u)
+
+
+
+
+#define CAN_MODATAH123 (CAN_MO123_DATAH)
+
+
+#define CAN_MO123_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019F70u)
+
+
+
+
+#define CAN_MODATAL123 (CAN_MO123_DATAL)
+
+
+#define CAN_MO123_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019F60u)
+
+
+
+
+#define CAN_EMO123DATA0 (CAN_MO123_EDATA0)
+
+
+#define CAN_MO123_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019F64u)
+
+
+
+
+#define CAN_EMO123DATA1 (CAN_MO123_EDATA1)
+
+
+#define CAN_MO123_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019F68u)
+
+
+
+
+#define CAN_EMO123DATA2 (CAN_MO123_EDATA2)
+
+
+#define CAN_MO123_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019F6Cu)
+
+
+
+
+#define CAN_EMO123DATA3 (CAN_MO123_EDATA3)
+
+
+#define CAN_MO123_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019F70u)
+
+
+
+
+#define CAN_EMO123DATA4 (CAN_MO123_EDATA4)
+
+
+#define CAN_MO123_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019F74u)
+
+
+
+
+#define CAN_EMO123DATA5 (CAN_MO123_EDATA5)
+
+
+#define CAN_MO123_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019F78u)
+
+
+
+
+#define CAN_EMO123DATA6 (CAN_MO123_EDATA6)
+
+
+#define CAN_MO123_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019F60u)
+
+
+
+
+#define CAN_MOFCR123 (CAN_MO123_FCR)
+
+
+#define CAN_MO123_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019F64u)
+
+
+
+
+#define CAN_MOFGPR123 (CAN_MO123_FGPR)
+
+
+#define CAN_MO123_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019F68u)
+
+
+
+
+#define CAN_MOIPR123 (CAN_MO123_IPR)
+
+
+#define CAN_MO123_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019F7Cu)
+
+
+
+
+#define CAN_MOSTAT123 (CAN_MO123_STAT)
+
+
+#define CAN_MO124_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019F8Cu)
+
+
+
+
+#define CAN_MOAMR124 (CAN_MO124_AMR)
+
+
+#define CAN_MO124_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019F98u)
+
+
+
+
+#define CAN_MOAR124 (CAN_MO124_AR)
+
+
+#define CAN_MO124_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019F9Cu)
+
+
+
+
+#define CAN_MOCTR124 (CAN_MO124_CTR)
+
+
+#define CAN_MO124_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019F94u)
+
+
+
+
+#define CAN_MODATAH124 (CAN_MO124_DATAH)
+
+
+#define CAN_MO124_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019F90u)
+
+
+
+
+#define CAN_MODATAL124 (CAN_MO124_DATAL)
+
+
+#define CAN_MO124_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019F80u)
+
+
+
+
+#define CAN_EMO124DATA0 (CAN_MO124_EDATA0)
+
+
+#define CAN_MO124_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019F84u)
+
+
+
+
+#define CAN_EMO124DATA1 (CAN_MO124_EDATA1)
+
+
+#define CAN_MO124_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019F88u)
+
+
+
+
+#define CAN_EMO124DATA2 (CAN_MO124_EDATA2)
+
+
+#define CAN_MO124_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019F8Cu)
+
+
+
+
+#define CAN_EMO124DATA3 (CAN_MO124_EDATA3)
+
+
+#define CAN_MO124_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019F90u)
+
+
+
+
+#define CAN_EMO124DATA4 (CAN_MO124_EDATA4)
+
+
+#define CAN_MO124_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019F94u)
+
+
+
+
+#define CAN_EMO124DATA5 (CAN_MO124_EDATA5)
+
+
+#define CAN_MO124_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019F98u)
+
+
+
+
+#define CAN_EMO124DATA6 (CAN_MO124_EDATA6)
+
+
+#define CAN_MO124_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019F80u)
+
+
+
+
+#define CAN_MOFCR124 (CAN_MO124_FCR)
+
+
+#define CAN_MO124_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019F84u)
+
+
+
+
+#define CAN_MOFGPR124 (CAN_MO124_FGPR)
+
+
+#define CAN_MO124_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019F88u)
+
+
+
+
+#define CAN_MOIPR124 (CAN_MO124_IPR)
+
+
+#define CAN_MO124_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019F9Cu)
+
+
+
+
+#define CAN_MOSTAT124 (CAN_MO124_STAT)
+
+
+#define CAN_MO125_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019FACu)
+
+
+
+
+#define CAN_MOAMR125 (CAN_MO125_AMR)
+
+
+#define CAN_MO125_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019FB8u)
+
+
+
+
+#define CAN_MOAR125 (CAN_MO125_AR)
+
+
+#define CAN_MO125_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019FBCu)
+
+
+
+
+#define CAN_MOCTR125 (CAN_MO125_CTR)
+
+
+#define CAN_MO125_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019FB4u)
+
+
+
+
+#define CAN_MODATAH125 (CAN_MO125_DATAH)
+
+
+#define CAN_MO125_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019FB0u)
+
+
+
+
+#define CAN_MODATAL125 (CAN_MO125_DATAL)
+
+
+#define CAN_MO125_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019FA0u)
+
+
+
+
+#define CAN_EMO125DATA0 (CAN_MO125_EDATA0)
+
+
+#define CAN_MO125_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019FA4u)
+
+
+
+
+#define CAN_EMO125DATA1 (CAN_MO125_EDATA1)
+
+
+#define CAN_MO125_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019FA8u)
+
+
+
+
+#define CAN_EMO125DATA2 (CAN_MO125_EDATA2)
+
+
+#define CAN_MO125_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019FACu)
+
+
+
+
+#define CAN_EMO125DATA3 (CAN_MO125_EDATA3)
+
+
+#define CAN_MO125_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019FB0u)
+
+
+
+
+#define CAN_EMO125DATA4 (CAN_MO125_EDATA4)
+
+
+#define CAN_MO125_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019FB4u)
+
+
+
+
+#define CAN_EMO125DATA5 (CAN_MO125_EDATA5)
+
+
+#define CAN_MO125_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019FB8u)
+
+
+
+
+#define CAN_EMO125DATA6 (CAN_MO125_EDATA6)
+
+
+#define CAN_MO125_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019FA0u)
+
+
+
+
+#define CAN_MOFCR125 (CAN_MO125_FCR)
+
+
+#define CAN_MO125_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019FA4u)
+
+
+
+
+#define CAN_MOFGPR125 (CAN_MO125_FGPR)
+
+
+#define CAN_MO125_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019FA8u)
+
+
+
+
+#define CAN_MOIPR125 (CAN_MO125_IPR)
+
+
+#define CAN_MO125_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019FBCu)
+
+
+
+
+#define CAN_MOSTAT125 (CAN_MO125_STAT)
+
+
+#define CAN_MO126_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019FCCu)
+
+
+
+
+#define CAN_MOAMR126 (CAN_MO126_AMR)
+
+
+#define CAN_MO126_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019FD8u)
+
+
+
+
+#define CAN_MOAR126 (CAN_MO126_AR)
+
+
+#define CAN_MO126_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019FDCu)
+
+
+
+
+#define CAN_MOCTR126 (CAN_MO126_CTR)
+
+
+#define CAN_MO126_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019FD4u)
+
+
+
+
+#define CAN_MODATAH126 (CAN_MO126_DATAH)
+
+
+#define CAN_MO126_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019FD0u)
+
+
+
+
+#define CAN_MODATAL126 (CAN_MO126_DATAL)
+
+
+#define CAN_MO126_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019FC0u)
+
+
+
+
+#define CAN_EMO126DATA0 (CAN_MO126_EDATA0)
+
+
+#define CAN_MO126_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019FC4u)
+
+
+
+
+#define CAN_EMO126DATA1 (CAN_MO126_EDATA1)
+
+
+#define CAN_MO126_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019FC8u)
+
+
+
+
+#define CAN_EMO126DATA2 (CAN_MO126_EDATA2)
+
+
+#define CAN_MO126_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019FCCu)
+
+
+
+
+#define CAN_EMO126DATA3 (CAN_MO126_EDATA3)
+
+
+#define CAN_MO126_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019FD0u)
+
+
+
+
+#define CAN_EMO126DATA4 (CAN_MO126_EDATA4)
+
+
+#define CAN_MO126_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019FD4u)
+
+
+
+
+#define CAN_EMO126DATA5 (CAN_MO126_EDATA5)
+
+
+#define CAN_MO126_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019FD8u)
+
+
+
+
+#define CAN_EMO126DATA6 (CAN_MO126_EDATA6)
+
+
+#define CAN_MO126_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019FC0u)
+
+
+
+
+#define CAN_MOFCR126 (CAN_MO126_FCR)
+
+
+#define CAN_MO126_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019FC4u)
+
+
+
+
+#define CAN_MOFGPR126 (CAN_MO126_FGPR)
+
+
+#define CAN_MO126_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019FC8u)
+
+
+
+
+#define CAN_MOIPR126 (CAN_MO126_IPR)
+
+
+#define CAN_MO126_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019FDCu)
+
+
+
+
+#define CAN_MOSTAT126 (CAN_MO126_STAT)
+
+
+#define CAN_MO127_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019FECu)
+
+
+
+
+#define CAN_MOAMR127 (CAN_MO127_AMR)
+
+
+#define CAN_MO127_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019FF8u)
+
+
+
+
+#define CAN_MOAR127 (CAN_MO127_AR)
+
+
+#define CAN_MO127_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019FFCu)
+
+
+
+
+#define CAN_MOCTR127 (CAN_MO127_CTR)
+
+
+#define CAN_MO127_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019FF4u)
+
+
+
+
+#define CAN_MODATAH127 (CAN_MO127_DATAH)
+
+
+#define CAN_MO127_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019FF0u)
+
+
+
+
+#define CAN_MODATAL127 (CAN_MO127_DATAL)
+
+
+#define CAN_MO127_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019FE0u)
+
+
+
+
+#define CAN_EMO127DATA0 (CAN_MO127_EDATA0)
+
+
+#define CAN_MO127_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019FE4u)
+
+
+
+
+#define CAN_EMO127DATA1 (CAN_MO127_EDATA1)
+
+
+#define CAN_MO127_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019FE8u)
+
+
+
+
+#define CAN_EMO127DATA2 (CAN_MO127_EDATA2)
+
+
+#define CAN_MO127_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019FECu)
+
+
+
+
+#define CAN_EMO127DATA3 (CAN_MO127_EDATA3)
+
+
+#define CAN_MO127_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019FF0u)
+
+
+
+
+#define CAN_EMO127DATA4 (CAN_MO127_EDATA4)
+
+
+#define CAN_MO127_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019FF4u)
+
+
+
+
+#define CAN_EMO127DATA5 (CAN_MO127_EDATA5)
+
+
+#define CAN_MO127_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019FF8u)
+
+
+
+
+#define CAN_EMO127DATA6 (CAN_MO127_EDATA6)
+
+
+#define CAN_MO127_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019FE0u)
+
+
+
+
+#define CAN_MOFCR127 (CAN_MO127_FCR)
+
+
+#define CAN_MO127_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019FE4u)
+
+
+
+
+#define CAN_MOFGPR127 (CAN_MO127_FGPR)
+
+
+#define CAN_MO127_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019FE8u)
+
+
+
+
+#define CAN_MOIPR127 (CAN_MO127_IPR)
+
+
+#define CAN_MO127_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019FFCu)
+
+
+
+
+#define CAN_MOSTAT127 (CAN_MO127_STAT)
+
+
+#define CAN_MO12_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001918Cu)
+
+
+
+
+#define CAN_MOAMR12 (CAN_MO12_AMR)
+
+
+#define CAN_MO12_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019198u)
+
+
+
+
+#define CAN_MOAR12 (CAN_MO12_AR)
+
+
+#define CAN_MO12_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001919Cu)
+
+
+
+
+#define CAN_MOCTR12 (CAN_MO12_CTR)
+
+
+#define CAN_MO12_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019194u)
+
+
+
+
+#define CAN_MODATAH12 (CAN_MO12_DATAH)
+
+
+#define CAN_MO12_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019190u)
+
+
+
+
+#define CAN_MODATAL12 (CAN_MO12_DATAL)
+
+
+#define CAN_MO12_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019180u)
+
+
+
+
+#define CAN_EMO12DATA0 (CAN_MO12_EDATA0)
+
+
+#define CAN_MO12_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019184u)
+
+
+
+
+#define CAN_EMO12DATA1 (CAN_MO12_EDATA1)
+
+
+#define CAN_MO12_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019188u)
+
+
+
+
+#define CAN_EMO12DATA2 (CAN_MO12_EDATA2)
+
+
+#define CAN_MO12_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001918Cu)
+
+
+
+
+#define CAN_EMO12DATA3 (CAN_MO12_EDATA3)
+
+
+#define CAN_MO12_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019190u)
+
+
+
+
+#define CAN_EMO12DATA4 (CAN_MO12_EDATA4)
+
+
+#define CAN_MO12_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019194u)
+
+
+
+
+#define CAN_EMO12DATA5 (CAN_MO12_EDATA5)
+
+
+#define CAN_MO12_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019198u)
+
+
+
+
+#define CAN_EMO12DATA6 (CAN_MO12_EDATA6)
+
+
+#define CAN_MO12_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019180u)
+
+
+
+
+#define CAN_MOFCR12 (CAN_MO12_FCR)
+
+
+#define CAN_MO12_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019184u)
+
+
+
+
+#define CAN_MOFGPR12 (CAN_MO12_FGPR)
+
+
+#define CAN_MO12_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019188u)
+
+
+
+
+#define CAN_MOIPR12 (CAN_MO12_IPR)
+
+
+#define CAN_MO12_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001919Cu)
+
+
+
+
+#define CAN_MOSTAT12 (CAN_MO12_STAT)
+
+
+#define CAN_MO13_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00191ACu)
+
+
+
+
+#define CAN_MOAMR13 (CAN_MO13_AMR)
+
+
+#define CAN_MO13_AR (*(volatile Ifx_CAN_MO_AR*)0xF00191B8u)
+
+
+
+
+#define CAN_MOAR13 (CAN_MO13_AR)
+
+
+#define CAN_MO13_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00191BCu)
+
+
+
+
+#define CAN_MOCTR13 (CAN_MO13_CTR)
+
+
+#define CAN_MO13_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00191B4u)
+
+
+
+
+#define CAN_MODATAH13 (CAN_MO13_DATAH)
+
+
+#define CAN_MO13_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00191B0u)
+
+
+
+
+#define CAN_MODATAL13 (CAN_MO13_DATAL)
+
+
+#define CAN_MO13_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00191A0u)
+
+
+
+
+#define CAN_EMO13DATA0 (CAN_MO13_EDATA0)
+
+
+#define CAN_MO13_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00191A4u)
+
+
+
+
+#define CAN_EMO13DATA1 (CAN_MO13_EDATA1)
+
+
+#define CAN_MO13_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00191A8u)
+
+
+
+
+#define CAN_EMO13DATA2 (CAN_MO13_EDATA2)
+
+
+#define CAN_MO13_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00191ACu)
+
+
+
+
+#define CAN_EMO13DATA3 (CAN_MO13_EDATA3)
+
+
+#define CAN_MO13_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00191B0u)
+
+
+
+
+#define CAN_EMO13DATA4 (CAN_MO13_EDATA4)
+
+
+#define CAN_MO13_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00191B4u)
+
+
+
+
+#define CAN_EMO13DATA5 (CAN_MO13_EDATA5)
+
+
+#define CAN_MO13_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00191B8u)
+
+
+
+
+#define CAN_EMO13DATA6 (CAN_MO13_EDATA6)
+
+
+#define CAN_MO13_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00191A0u)
+
+
+
+
+#define CAN_MOFCR13 (CAN_MO13_FCR)
+
+
+#define CAN_MO13_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00191A4u)
+
+
+
+
+#define CAN_MOFGPR13 (CAN_MO13_FGPR)
+
+
+#define CAN_MO13_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00191A8u)
+
+
+
+
+#define CAN_MOIPR13 (CAN_MO13_IPR)
+
+
+#define CAN_MO13_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00191BCu)
+
+
+
+
+#define CAN_MOSTAT13 (CAN_MO13_STAT)
+
+
+#define CAN_MO14_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00191CCu)
+
+
+
+
+#define CAN_MOAMR14 (CAN_MO14_AMR)
+
+
+#define CAN_MO14_AR (*(volatile Ifx_CAN_MO_AR*)0xF00191D8u)
+
+
+
+
+#define CAN_MOAR14 (CAN_MO14_AR)
+
+
+#define CAN_MO14_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00191DCu)
+
+
+
+
+#define CAN_MOCTR14 (CAN_MO14_CTR)
+
+
+#define CAN_MO14_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00191D4u)
+
+
+
+
+#define CAN_MODATAH14 (CAN_MO14_DATAH)
+
+
+#define CAN_MO14_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00191D0u)
+
+
+
+
+#define CAN_MODATAL14 (CAN_MO14_DATAL)
+
+
+#define CAN_MO14_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00191C0u)
+
+
+
+
+#define CAN_EMO14DATA0 (CAN_MO14_EDATA0)
+
+
+#define CAN_MO14_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00191C4u)
+
+
+
+
+#define CAN_EMO14DATA1 (CAN_MO14_EDATA1)
+
+
+#define CAN_MO14_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00191C8u)
+
+
+
+
+#define CAN_EMO14DATA2 (CAN_MO14_EDATA2)
+
+
+#define CAN_MO14_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00191CCu)
+
+
+
+
+#define CAN_EMO14DATA3 (CAN_MO14_EDATA3)
+
+
+#define CAN_MO14_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00191D0u)
+
+
+
+
+#define CAN_EMO14DATA4 (CAN_MO14_EDATA4)
+
+
+#define CAN_MO14_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00191D4u)
+
+
+
+
+#define CAN_EMO14DATA5 (CAN_MO14_EDATA5)
+
+
+#define CAN_MO14_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00191D8u)
+
+
+
+
+#define CAN_EMO14DATA6 (CAN_MO14_EDATA6)
+
+
+#define CAN_MO14_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00191C0u)
+
+
+
+
+#define CAN_MOFCR14 (CAN_MO14_FCR)
+
+
+#define CAN_MO14_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00191C4u)
+
+
+
+
+#define CAN_MOFGPR14 (CAN_MO14_FGPR)
+
+
+#define CAN_MO14_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00191C8u)
+
+
+
+
+#define CAN_MOIPR14 (CAN_MO14_IPR)
+
+
+#define CAN_MO14_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00191DCu)
+
+
+
+
+#define CAN_MOSTAT14 (CAN_MO14_STAT)
+
+
+#define CAN_MO15_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00191ECu)
+
+
+
+
+#define CAN_MOAMR15 (CAN_MO15_AMR)
+
+
+#define CAN_MO15_AR (*(volatile Ifx_CAN_MO_AR*)0xF00191F8u)
+
+
+
+
+#define CAN_MOAR15 (CAN_MO15_AR)
+
+
+#define CAN_MO15_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00191FCu)
+
+
+
+
+#define CAN_MOCTR15 (CAN_MO15_CTR)
+
+
+#define CAN_MO15_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00191F4u)
+
+
+
+
+#define CAN_MODATAH15 (CAN_MO15_DATAH)
+
+
+#define CAN_MO15_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00191F0u)
+
+
+
+
+#define CAN_MODATAL15 (CAN_MO15_DATAL)
+
+
+#define CAN_MO15_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00191E0u)
+
+
+
+
+#define CAN_EMO15DATA0 (CAN_MO15_EDATA0)
+
+
+#define CAN_MO15_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00191E4u)
+
+
+
+
+#define CAN_EMO15DATA1 (CAN_MO15_EDATA1)
+
+
+#define CAN_MO15_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00191E8u)
+
+
+
+
+#define CAN_EMO15DATA2 (CAN_MO15_EDATA2)
+
+
+#define CAN_MO15_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00191ECu)
+
+
+
+
+#define CAN_EMO15DATA3 (CAN_MO15_EDATA3)
+
+
+#define CAN_MO15_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00191F0u)
+
+
+
+
+#define CAN_EMO15DATA4 (CAN_MO15_EDATA4)
+
+
+#define CAN_MO15_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00191F4u)
+
+
+
+
+#define CAN_EMO15DATA5 (CAN_MO15_EDATA5)
+
+
+#define CAN_MO15_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00191F8u)
+
+
+
+
+#define CAN_EMO15DATA6 (CAN_MO15_EDATA6)
+
+
+#define CAN_MO15_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00191E0u)
+
+
+
+
+#define CAN_MOFCR15 (CAN_MO15_FCR)
+
+
+#define CAN_MO15_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00191E4u)
+
+
+
+
+#define CAN_MOFGPR15 (CAN_MO15_FGPR)
+
+
+#define CAN_MO15_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00191E8u)
+
+
+
+
+#define CAN_MOIPR15 (CAN_MO15_IPR)
+
+
+#define CAN_MO15_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00191FCu)
+
+
+
+
+#define CAN_MOSTAT15 (CAN_MO15_STAT)
+
+
+#define CAN_MO16_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001920Cu)
+
+
+
+
+#define CAN_MOAMR16 (CAN_MO16_AMR)
+
+
+#define CAN_MO16_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019218u)
+
+
+
+
+#define CAN_MOAR16 (CAN_MO16_AR)
+
+
+#define CAN_MO16_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001921Cu)
+
+
+
+
+#define CAN_MOCTR16 (CAN_MO16_CTR)
+
+
+#define CAN_MO16_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019214u)
+
+
+
+
+#define CAN_MODATAH16 (CAN_MO16_DATAH)
+
+
+#define CAN_MO16_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019210u)
+
+
+
+
+#define CAN_MODATAL16 (CAN_MO16_DATAL)
+
+
+#define CAN_MO16_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019200u)
+
+
+
+
+#define CAN_EMO16DATA0 (CAN_MO16_EDATA0)
+
+
+#define CAN_MO16_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019204u)
+
+
+
+
+#define CAN_EMO16DATA1 (CAN_MO16_EDATA1)
+
+
+#define CAN_MO16_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019208u)
+
+
+
+
+#define CAN_EMO16DATA2 (CAN_MO16_EDATA2)
+
+
+#define CAN_MO16_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001920Cu)
+
+
+
+
+#define CAN_EMO16DATA3 (CAN_MO16_EDATA3)
+
+
+#define CAN_MO16_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019210u)
+
+
+
+
+#define CAN_EMO16DATA4 (CAN_MO16_EDATA4)
+
+
+#define CAN_MO16_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019214u)
+
+
+
+
+#define CAN_EMO16DATA5 (CAN_MO16_EDATA5)
+
+
+#define CAN_MO16_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019218u)
+
+
+
+
+#define CAN_EMO16DATA6 (CAN_MO16_EDATA6)
+
+
+#define CAN_MO16_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019200u)
+
+
+
+
+#define CAN_MOFCR16 (CAN_MO16_FCR)
+
+
+#define CAN_MO16_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019204u)
+
+
+
+
+#define CAN_MOFGPR16 (CAN_MO16_FGPR)
+
+
+#define CAN_MO16_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019208u)
+
+
+
+
+#define CAN_MOIPR16 (CAN_MO16_IPR)
+
+
+#define CAN_MO16_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001921Cu)
+
+
+
+
+#define CAN_MOSTAT16 (CAN_MO16_STAT)
+
+
+#define CAN_MO17_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001922Cu)
+
+
+
+
+#define CAN_MOAMR17 (CAN_MO17_AMR)
+
+
+#define CAN_MO17_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019238u)
+
+
+
+
+#define CAN_MOAR17 (CAN_MO17_AR)
+
+
+#define CAN_MO17_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001923Cu)
+
+
+
+
+#define CAN_MOCTR17 (CAN_MO17_CTR)
+
+
+#define CAN_MO17_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019234u)
+
+
+
+
+#define CAN_MODATAH17 (CAN_MO17_DATAH)
+
+
+#define CAN_MO17_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019230u)
+
+
+
+
+#define CAN_MODATAL17 (CAN_MO17_DATAL)
+
+
+#define CAN_MO17_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019220u)
+
+
+
+
+#define CAN_EMO17DATA0 (CAN_MO17_EDATA0)
+
+
+#define CAN_MO17_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019224u)
+
+
+
+
+#define CAN_EMO17DATA1 (CAN_MO17_EDATA1)
+
+
+#define CAN_MO17_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019228u)
+
+
+
+
+#define CAN_EMO17DATA2 (CAN_MO17_EDATA2)
+
+
+#define CAN_MO17_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001922Cu)
+
+
+
+
+#define CAN_EMO17DATA3 (CAN_MO17_EDATA3)
+
+
+#define CAN_MO17_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019230u)
+
+
+
+
+#define CAN_EMO17DATA4 (CAN_MO17_EDATA4)
+
+
+#define CAN_MO17_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019234u)
+
+
+
+
+#define CAN_EMO17DATA5 (CAN_MO17_EDATA5)
+
+
+#define CAN_MO17_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019238u)
+
+
+
+
+#define CAN_EMO17DATA6 (CAN_MO17_EDATA6)
+
+
+#define CAN_MO17_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019220u)
+
+
+
+
+#define CAN_MOFCR17 (CAN_MO17_FCR)
+
+
+#define CAN_MO17_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019224u)
+
+
+
+
+#define CAN_MOFGPR17 (CAN_MO17_FGPR)
+
+
+#define CAN_MO17_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019228u)
+
+
+
+
+#define CAN_MOIPR17 (CAN_MO17_IPR)
+
+
+#define CAN_MO17_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001923Cu)
+
+
+
+
+#define CAN_MOSTAT17 (CAN_MO17_STAT)
+
+
+#define CAN_MO18_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001924Cu)
+
+
+
+
+#define CAN_MOAMR18 (CAN_MO18_AMR)
+
+
+#define CAN_MO18_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019258u)
+
+
+
+
+#define CAN_MOAR18 (CAN_MO18_AR)
+
+
+#define CAN_MO18_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001925Cu)
+
+
+
+
+#define CAN_MOCTR18 (CAN_MO18_CTR)
+
+
+#define CAN_MO18_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019254u)
+
+
+
+
+#define CAN_MODATAH18 (CAN_MO18_DATAH)
+
+
+#define CAN_MO18_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019250u)
+
+
+
+
+#define CAN_MODATAL18 (CAN_MO18_DATAL)
+
+
+#define CAN_MO18_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019240u)
+
+
+
+
+#define CAN_EMO18DATA0 (CAN_MO18_EDATA0)
+
+
+#define CAN_MO18_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019244u)
+
+
+
+
+#define CAN_EMO18DATA1 (CAN_MO18_EDATA1)
+
+
+#define CAN_MO18_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019248u)
+
+
+
+
+#define CAN_EMO18DATA2 (CAN_MO18_EDATA2)
+
+
+#define CAN_MO18_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001924Cu)
+
+
+
+
+#define CAN_EMO18DATA3 (CAN_MO18_EDATA3)
+
+
+#define CAN_MO18_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019250u)
+
+
+
+
+#define CAN_EMO18DATA4 (CAN_MO18_EDATA4)
+
+
+#define CAN_MO18_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019254u)
+
+
+
+
+#define CAN_EMO18DATA5 (CAN_MO18_EDATA5)
+
+
+#define CAN_MO18_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019258u)
+
+
+
+
+#define CAN_EMO18DATA6 (CAN_MO18_EDATA6)
+
+
+#define CAN_MO18_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019240u)
+
+
+
+
+#define CAN_MOFCR18 (CAN_MO18_FCR)
+
+
+#define CAN_MO18_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019244u)
+
+
+
+
+#define CAN_MOFGPR18 (CAN_MO18_FGPR)
+
+
+#define CAN_MO18_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019248u)
+
+
+
+
+#define CAN_MOIPR18 (CAN_MO18_IPR)
+
+
+#define CAN_MO18_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001925Cu)
+
+
+
+
+#define CAN_MOSTAT18 (CAN_MO18_STAT)
+
+
+#define CAN_MO19_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001926Cu)
+
+
+
+
+#define CAN_MOAMR19 (CAN_MO19_AMR)
+
+
+#define CAN_MO19_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019278u)
+
+
+
+
+#define CAN_MOAR19 (CAN_MO19_AR)
+
+
+#define CAN_MO19_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001927Cu)
+
+
+
+
+#define CAN_MOCTR19 (CAN_MO19_CTR)
+
+
+#define CAN_MO19_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019274u)
+
+
+
+
+#define CAN_MODATAH19 (CAN_MO19_DATAH)
+
+
+#define CAN_MO19_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019270u)
+
+
+
+
+#define CAN_MODATAL19 (CAN_MO19_DATAL)
+
+
+#define CAN_MO19_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019260u)
+
+
+
+
+#define CAN_EMO19DATA0 (CAN_MO19_EDATA0)
+
+
+#define CAN_MO19_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019264u)
+
+
+
+
+#define CAN_EMO19DATA1 (CAN_MO19_EDATA1)
+
+
+#define CAN_MO19_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019268u)
+
+
+
+
+#define CAN_EMO19DATA2 (CAN_MO19_EDATA2)
+
+
+#define CAN_MO19_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001926Cu)
+
+
+
+
+#define CAN_EMO19DATA3 (CAN_MO19_EDATA3)
+
+
+#define CAN_MO19_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019270u)
+
+
+
+
+#define CAN_EMO19DATA4 (CAN_MO19_EDATA4)
+
+
+#define CAN_MO19_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019274u)
+
+
+
+
+#define CAN_EMO19DATA5 (CAN_MO19_EDATA5)
+
+
+#define CAN_MO19_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019278u)
+
+
+
+
+#define CAN_EMO19DATA6 (CAN_MO19_EDATA6)
+
+
+#define CAN_MO19_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019260u)
+
+
+
+
+#define CAN_MOFCR19 (CAN_MO19_FCR)
+
+
+#define CAN_MO19_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019264u)
+
+
+
+
+#define CAN_MOFGPR19 (CAN_MO19_FGPR)
+
+
+#define CAN_MO19_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019268u)
+
+
+
+
+#define CAN_MOIPR19 (CAN_MO19_IPR)
+
+
+#define CAN_MO19_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001927Cu)
+
+
+
+
+#define CAN_MOSTAT19 (CAN_MO19_STAT)
+
+
+#define CAN_MO1_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001902Cu)
+
+
+
+
+#define CAN_MOAMR1 (CAN_MO1_AMR)
+
+
+#define CAN_MO1_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019038u)
+
+
+
+
+#define CAN_MOAR1 (CAN_MO1_AR)
+
+
+#define CAN_MO1_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001903Cu)
+
+
+
+
+#define CAN_MOCTR1 (CAN_MO1_CTR)
+
+
+#define CAN_MO1_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019034u)
+
+
+
+
+#define CAN_MODATAH1 (CAN_MO1_DATAH)
+
+
+#define CAN_MO1_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019030u)
+
+
+
+
+#define CAN_MODATAL1 (CAN_MO1_DATAL)
+
+
+#define CAN_MO1_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019020u)
+
+
+
+
+#define CAN_EMO1DATA0 (CAN_MO1_EDATA0)
+
+
+#define CAN_MO1_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019024u)
+
+
+
+
+#define CAN_EMO1DATA1 (CAN_MO1_EDATA1)
+
+
+#define CAN_MO1_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019028u)
+
+
+
+
+#define CAN_EMO1DATA2 (CAN_MO1_EDATA2)
+
+
+#define CAN_MO1_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001902Cu)
+
+
+
+
+#define CAN_EMO1DATA3 (CAN_MO1_EDATA3)
+
+
+#define CAN_MO1_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019030u)
+
+
+
+
+#define CAN_EMO1DATA4 (CAN_MO1_EDATA4)
+
+
+#define CAN_MO1_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019034u)
+
+
+
+
+#define CAN_EMO1DATA5 (CAN_MO1_EDATA5)
+
+
+#define CAN_MO1_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019038u)
+
+
+
+
+#define CAN_EMO1DATA6 (CAN_MO1_EDATA6)
+
+
+#define CAN_MO1_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019020u)
+
+
+
+
+#define CAN_MOFCR1 (CAN_MO1_FCR)
+
+
+#define CAN_MO1_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019024u)
+
+
+
+
+#define CAN_MOFGPR1 (CAN_MO1_FGPR)
+
+
+#define CAN_MO1_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019028u)
+
+
+
+
+#define CAN_MOIPR1 (CAN_MO1_IPR)
+
+
+#define CAN_MO1_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001903Cu)
+
+
+
+
+#define CAN_MOSTAT1 (CAN_MO1_STAT)
+
+
+#define CAN_MO20_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001928Cu)
+
+
+
+
+#define CAN_MOAMR20 (CAN_MO20_AMR)
+
+
+#define CAN_MO20_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019298u)
+
+
+
+
+#define CAN_MOAR20 (CAN_MO20_AR)
+
+
+#define CAN_MO20_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001929Cu)
+
+
+
+
+#define CAN_MOCTR20 (CAN_MO20_CTR)
+
+
+#define CAN_MO20_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019294u)
+
+
+
+
+#define CAN_MODATAH20 (CAN_MO20_DATAH)
+
+
+#define CAN_MO20_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019290u)
+
+
+
+
+#define CAN_MODATAL20 (CAN_MO20_DATAL)
+
+
+#define CAN_MO20_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019280u)
+
+
+
+
+#define CAN_EMO20DATA0 (CAN_MO20_EDATA0)
+
+
+#define CAN_MO20_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019284u)
+
+
+
+
+#define CAN_EMO20DATA1 (CAN_MO20_EDATA1)
+
+
+#define CAN_MO20_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019288u)
+
+
+
+
+#define CAN_EMO20DATA2 (CAN_MO20_EDATA2)
+
+
+#define CAN_MO20_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001928Cu)
+
+
+
+
+#define CAN_EMO20DATA3 (CAN_MO20_EDATA3)
+
+
+#define CAN_MO20_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019290u)
+
+
+
+
+#define CAN_EMO20DATA4 (CAN_MO20_EDATA4)
+
+
+#define CAN_MO20_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019294u)
+
+
+
+
+#define CAN_EMO20DATA5 (CAN_MO20_EDATA5)
+
+
+#define CAN_MO20_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019298u)
+
+
+
+
+#define CAN_EMO20DATA6 (CAN_MO20_EDATA6)
+
+
+#define CAN_MO20_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019280u)
+
+
+
+
+#define CAN_MOFCR20 (CAN_MO20_FCR)
+
+
+#define CAN_MO20_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019284u)
+
+
+
+
+#define CAN_MOFGPR20 (CAN_MO20_FGPR)
+
+
+#define CAN_MO20_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019288u)
+
+
+
+
+#define CAN_MOIPR20 (CAN_MO20_IPR)
+
+
+#define CAN_MO20_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001929Cu)
+
+
+
+
+#define CAN_MOSTAT20 (CAN_MO20_STAT)
+
+
+#define CAN_MO21_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00192ACu)
+
+
+
+
+#define CAN_MOAMR21 (CAN_MO21_AMR)
+
+
+#define CAN_MO21_AR (*(volatile Ifx_CAN_MO_AR*)0xF00192B8u)
+
+
+
+
+#define CAN_MOAR21 (CAN_MO21_AR)
+
+
+#define CAN_MO21_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00192BCu)
+
+
+
+
+#define CAN_MOCTR21 (CAN_MO21_CTR)
+
+
+#define CAN_MO21_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00192B4u)
+
+
+
+
+#define CAN_MODATAH21 (CAN_MO21_DATAH)
+
+
+#define CAN_MO21_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00192B0u)
+
+
+
+
+#define CAN_MODATAL21 (CAN_MO21_DATAL)
+
+
+#define CAN_MO21_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00192A0u)
+
+
+
+
+#define CAN_EMO21DATA0 (CAN_MO21_EDATA0)
+
+
+#define CAN_MO21_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00192A4u)
+
+
+
+
+#define CAN_EMO21DATA1 (CAN_MO21_EDATA1)
+
+
+#define CAN_MO21_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00192A8u)
+
+
+
+
+#define CAN_EMO21DATA2 (CAN_MO21_EDATA2)
+
+
+#define CAN_MO21_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00192ACu)
+
+
+
+
+#define CAN_EMO21DATA3 (CAN_MO21_EDATA3)
+
+
+#define CAN_MO21_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00192B0u)
+
+
+
+
+#define CAN_EMO21DATA4 (CAN_MO21_EDATA4)
+
+
+#define CAN_MO21_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00192B4u)
+
+
+
+
+#define CAN_EMO21DATA5 (CAN_MO21_EDATA5)
+
+
+#define CAN_MO21_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00192B8u)
+
+
+
+
+#define CAN_EMO21DATA6 (CAN_MO21_EDATA6)
+
+
+#define CAN_MO21_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00192A0u)
+
+
+
+
+#define CAN_MOFCR21 (CAN_MO21_FCR)
+
+
+#define CAN_MO21_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00192A4u)
+
+
+
+
+#define CAN_MOFGPR21 (CAN_MO21_FGPR)
+
+
+#define CAN_MO21_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00192A8u)
+
+
+
+
+#define CAN_MOIPR21 (CAN_MO21_IPR)
+
+
+#define CAN_MO21_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00192BCu)
+
+
+
+
+#define CAN_MOSTAT21 (CAN_MO21_STAT)
+
+
+#define CAN_MO22_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00192CCu)
+
+
+
+
+#define CAN_MOAMR22 (CAN_MO22_AMR)
+
+
+#define CAN_MO22_AR (*(volatile Ifx_CAN_MO_AR*)0xF00192D8u)
+
+
+
+
+#define CAN_MOAR22 (CAN_MO22_AR)
+
+
+#define CAN_MO22_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00192DCu)
+
+
+
+
+#define CAN_MOCTR22 (CAN_MO22_CTR)
+
+
+#define CAN_MO22_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00192D4u)
+
+
+
+
+#define CAN_MODATAH22 (CAN_MO22_DATAH)
+
+
+#define CAN_MO22_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00192D0u)
+
+
+
+
+#define CAN_MODATAL22 (CAN_MO22_DATAL)
+
+
+#define CAN_MO22_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00192C0u)
+
+
+
+
+#define CAN_EMO22DATA0 (CAN_MO22_EDATA0)
+
+
+#define CAN_MO22_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00192C4u)
+
+
+
+
+#define CAN_EMO22DATA1 (CAN_MO22_EDATA1)
+
+
+#define CAN_MO22_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00192C8u)
+
+
+
+
+#define CAN_EMO22DATA2 (CAN_MO22_EDATA2)
+
+
+#define CAN_MO22_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00192CCu)
+
+
+
+
+#define CAN_EMO22DATA3 (CAN_MO22_EDATA3)
+
+
+#define CAN_MO22_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00192D0u)
+
+
+
+
+#define CAN_EMO22DATA4 (CAN_MO22_EDATA4)
+
+
+#define CAN_MO22_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00192D4u)
+
+
+
+
+#define CAN_EMO22DATA5 (CAN_MO22_EDATA5)
+
+
+#define CAN_MO22_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00192D8u)
+
+
+
+
+#define CAN_EMO22DATA6 (CAN_MO22_EDATA6)
+
+
+#define CAN_MO22_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00192C0u)
+
+
+
+
+#define CAN_MOFCR22 (CAN_MO22_FCR)
+
+
+#define CAN_MO22_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00192C4u)
+
+
+
+
+#define CAN_MOFGPR22 (CAN_MO22_FGPR)
+
+
+#define CAN_MO22_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00192C8u)
+
+
+
+
+#define CAN_MOIPR22 (CAN_MO22_IPR)
+
+
+#define CAN_MO22_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00192DCu)
+
+
+
+
+#define CAN_MOSTAT22 (CAN_MO22_STAT)
+
+
+#define CAN_MO23_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00192ECu)
+
+
+
+
+#define CAN_MOAMR23 (CAN_MO23_AMR)
+
+
+#define CAN_MO23_AR (*(volatile Ifx_CAN_MO_AR*)0xF00192F8u)
+
+
+
+
+#define CAN_MOAR23 (CAN_MO23_AR)
+
+
+#define CAN_MO23_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00192FCu)
+
+
+
+
+#define CAN_MOCTR23 (CAN_MO23_CTR)
+
+
+#define CAN_MO23_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00192F4u)
+
+
+
+
+#define CAN_MODATAH23 (CAN_MO23_DATAH)
+
+
+#define CAN_MO23_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00192F0u)
+
+
+
+
+#define CAN_MODATAL23 (CAN_MO23_DATAL)
+
+
+#define CAN_MO23_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00192E0u)
+
+
+
+
+#define CAN_EMO23DATA0 (CAN_MO23_EDATA0)
+
+
+#define CAN_MO23_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00192E4u)
+
+
+
+
+#define CAN_EMO23DATA1 (CAN_MO23_EDATA1)
+
+
+#define CAN_MO23_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00192E8u)
+
+
+
+
+#define CAN_EMO23DATA2 (CAN_MO23_EDATA2)
+
+
+#define CAN_MO23_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00192ECu)
+
+
+
+
+#define CAN_EMO23DATA3 (CAN_MO23_EDATA3)
+
+
+#define CAN_MO23_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00192F0u)
+
+
+
+
+#define CAN_EMO23DATA4 (CAN_MO23_EDATA4)
+
+
+#define CAN_MO23_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00192F4u)
+
+
+
+
+#define CAN_EMO23DATA5 (CAN_MO23_EDATA5)
+
+
+#define CAN_MO23_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00192F8u)
+
+
+
+
+#define CAN_EMO23DATA6 (CAN_MO23_EDATA6)
+
+
+#define CAN_MO23_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00192E0u)
+
+
+
+
+#define CAN_MOFCR23 (CAN_MO23_FCR)
+
+
+#define CAN_MO23_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00192E4u)
+
+
+
+
+#define CAN_MOFGPR23 (CAN_MO23_FGPR)
+
+
+#define CAN_MO23_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00192E8u)
+
+
+
+
+#define CAN_MOIPR23 (CAN_MO23_IPR)
+
+
+#define CAN_MO23_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00192FCu)
+
+
+
+
+#define CAN_MOSTAT23 (CAN_MO23_STAT)
+
+
+#define CAN_MO24_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001930Cu)
+
+
+
+
+#define CAN_MOAMR24 (CAN_MO24_AMR)
+
+
+#define CAN_MO24_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019318u)
+
+
+
+
+#define CAN_MOAR24 (CAN_MO24_AR)
+
+
+#define CAN_MO24_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001931Cu)
+
+
+
+
+#define CAN_MOCTR24 (CAN_MO24_CTR)
+
+
+#define CAN_MO24_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019314u)
+
+
+
+
+#define CAN_MODATAH24 (CAN_MO24_DATAH)
+
+
+#define CAN_MO24_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019310u)
+
+
+
+
+#define CAN_MODATAL24 (CAN_MO24_DATAL)
+
+
+#define CAN_MO24_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019300u)
+
+
+
+
+#define CAN_EMO24DATA0 (CAN_MO24_EDATA0)
+
+
+#define CAN_MO24_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019304u)
+
+
+
+
+#define CAN_EMO24DATA1 (CAN_MO24_EDATA1)
+
+
+#define CAN_MO24_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019308u)
+
+
+
+
+#define CAN_EMO24DATA2 (CAN_MO24_EDATA2)
+
+
+#define CAN_MO24_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001930Cu)
+
+
+
+
+#define CAN_EMO24DATA3 (CAN_MO24_EDATA3)
+
+
+#define CAN_MO24_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019310u)
+
+
+
+
+#define CAN_EMO24DATA4 (CAN_MO24_EDATA4)
+
+
+#define CAN_MO24_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019314u)
+
+
+
+
+#define CAN_EMO24DATA5 (CAN_MO24_EDATA5)
+
+
+#define CAN_MO24_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019318u)
+
+
+
+
+#define CAN_EMO24DATA6 (CAN_MO24_EDATA6)
+
+
+#define CAN_MO24_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019300u)
+
+
+
+
+#define CAN_MOFCR24 (CAN_MO24_FCR)
+
+
+#define CAN_MO24_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019304u)
+
+
+
+
+#define CAN_MOFGPR24 (CAN_MO24_FGPR)
+
+
+#define CAN_MO24_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019308u)
+
+
+
+
+#define CAN_MOIPR24 (CAN_MO24_IPR)
+
+
+#define CAN_MO24_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001931Cu)
+
+
+
+
+#define CAN_MOSTAT24 (CAN_MO24_STAT)
+
+
+#define CAN_MO25_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001932Cu)
+
+
+
+
+#define CAN_MOAMR25 (CAN_MO25_AMR)
+
+
+#define CAN_MO25_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019338u)
+
+
+
+
+#define CAN_MOAR25 (CAN_MO25_AR)
+
+
+#define CAN_MO25_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001933Cu)
+
+
+
+
+#define CAN_MOCTR25 (CAN_MO25_CTR)
+
+
+#define CAN_MO25_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019334u)
+
+
+
+
+#define CAN_MODATAH25 (CAN_MO25_DATAH)
+
+
+#define CAN_MO25_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019330u)
+
+
+
+
+#define CAN_MODATAL25 (CAN_MO25_DATAL)
+
+
+#define CAN_MO25_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019320u)
+
+
+
+
+#define CAN_EMO25DATA0 (CAN_MO25_EDATA0)
+
+
+#define CAN_MO25_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019324u)
+
+
+
+
+#define CAN_EMO25DATA1 (CAN_MO25_EDATA1)
+
+
+#define CAN_MO25_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019328u)
+
+
+
+
+#define CAN_EMO25DATA2 (CAN_MO25_EDATA2)
+
+
+#define CAN_MO25_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001932Cu)
+
+
+
+
+#define CAN_EMO25DATA3 (CAN_MO25_EDATA3)
+
+
+#define CAN_MO25_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019330u)
+
+
+
+
+#define CAN_EMO25DATA4 (CAN_MO25_EDATA4)
+
+
+#define CAN_MO25_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019334u)
+
+
+
+
+#define CAN_EMO25DATA5 (CAN_MO25_EDATA5)
+
+
+#define CAN_MO25_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019338u)
+
+
+
+
+#define CAN_EMO25DATA6 (CAN_MO25_EDATA6)
+
+
+#define CAN_MO25_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019320u)
+
+
+
+
+#define CAN_MOFCR25 (CAN_MO25_FCR)
+
+
+#define CAN_MO25_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019324u)
+
+
+
+
+#define CAN_MOFGPR25 (CAN_MO25_FGPR)
+
+
+#define CAN_MO25_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019328u)
+
+
+
+
+#define CAN_MOIPR25 (CAN_MO25_IPR)
+
+
+#define CAN_MO25_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001933Cu)
+
+
+
+
+#define CAN_MOSTAT25 (CAN_MO25_STAT)
+
+
+#define CAN_MO26_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001934Cu)
+
+
+
+
+#define CAN_MOAMR26 (CAN_MO26_AMR)
+
+
+#define CAN_MO26_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019358u)
+
+
+
+
+#define CAN_MOAR26 (CAN_MO26_AR)
+
+
+#define CAN_MO26_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001935Cu)
+
+
+
+
+#define CAN_MOCTR26 (CAN_MO26_CTR)
+
+
+#define CAN_MO26_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019354u)
+
+
+
+
+#define CAN_MODATAH26 (CAN_MO26_DATAH)
+
+
+#define CAN_MO26_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019350u)
+
+
+
+
+#define CAN_MODATAL26 (CAN_MO26_DATAL)
+
+
+#define CAN_MO26_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019340u)
+
+
+
+
+#define CAN_EMO26DATA0 (CAN_MO26_EDATA0)
+
+
+#define CAN_MO26_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019344u)
+
+
+
+
+#define CAN_EMO26DATA1 (CAN_MO26_EDATA1)
+
+
+#define CAN_MO26_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019348u)
+
+
+
+
+#define CAN_EMO26DATA2 (CAN_MO26_EDATA2)
+
+
+#define CAN_MO26_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001934Cu)
+
+
+
+
+#define CAN_EMO26DATA3 (CAN_MO26_EDATA3)
+
+
+#define CAN_MO26_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019350u)
+
+
+
+
+#define CAN_EMO26DATA4 (CAN_MO26_EDATA4)
+
+
+#define CAN_MO26_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019354u)
+
+
+
+
+#define CAN_EMO26DATA5 (CAN_MO26_EDATA5)
+
+
+#define CAN_MO26_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019358u)
+
+
+
+
+#define CAN_EMO26DATA6 (CAN_MO26_EDATA6)
+
+
+#define CAN_MO26_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019340u)
+
+
+
+
+#define CAN_MOFCR26 (CAN_MO26_FCR)
+
+
+#define CAN_MO26_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019344u)
+
+
+
+
+#define CAN_MOFGPR26 (CAN_MO26_FGPR)
+
+
+#define CAN_MO26_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019348u)
+
+
+
+
+#define CAN_MOIPR26 (CAN_MO26_IPR)
+
+
+#define CAN_MO26_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001935Cu)
+
+
+
+
+#define CAN_MOSTAT26 (CAN_MO26_STAT)
+
+
+#define CAN_MO27_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001936Cu)
+
+
+
+
+#define CAN_MOAMR27 (CAN_MO27_AMR)
+
+
+#define CAN_MO27_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019378u)
+
+
+
+
+#define CAN_MOAR27 (CAN_MO27_AR)
+
+
+#define CAN_MO27_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001937Cu)
+
+
+
+
+#define CAN_MOCTR27 (CAN_MO27_CTR)
+
+
+#define CAN_MO27_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019374u)
+
+
+
+
+#define CAN_MODATAH27 (CAN_MO27_DATAH)
+
+
+#define CAN_MO27_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019370u)
+
+
+
+
+#define CAN_MODATAL27 (CAN_MO27_DATAL)
+
+
+#define CAN_MO27_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019360u)
+
+
+
+
+#define CAN_EMO27DATA0 (CAN_MO27_EDATA0)
+
+
+#define CAN_MO27_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019364u)
+
+
+
+
+#define CAN_EMO27DATA1 (CAN_MO27_EDATA1)
+
+
+#define CAN_MO27_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019368u)
+
+
+
+
+#define CAN_EMO27DATA2 (CAN_MO27_EDATA2)
+
+
+#define CAN_MO27_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001936Cu)
+
+
+
+
+#define CAN_EMO27DATA3 (CAN_MO27_EDATA3)
+
+
+#define CAN_MO27_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019370u)
+
+
+
+
+#define CAN_EMO27DATA4 (CAN_MO27_EDATA4)
+
+
+#define CAN_MO27_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019374u)
+
+
+
+
+#define CAN_EMO27DATA5 (CAN_MO27_EDATA5)
+
+
+#define CAN_MO27_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019378u)
+
+
+
+
+#define CAN_EMO27DATA6 (CAN_MO27_EDATA6)
+
+
+#define CAN_MO27_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019360u)
+
+
+
+
+#define CAN_MOFCR27 (CAN_MO27_FCR)
+
+
+#define CAN_MO27_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019364u)
+
+
+
+
+#define CAN_MOFGPR27 (CAN_MO27_FGPR)
+
+
+#define CAN_MO27_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019368u)
+
+
+
+
+#define CAN_MOIPR27 (CAN_MO27_IPR)
+
+
+#define CAN_MO27_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001937Cu)
+
+
+
+
+#define CAN_MOSTAT27 (CAN_MO27_STAT)
+
+
+#define CAN_MO28_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001938Cu)
+
+
+
+
+#define CAN_MOAMR28 (CAN_MO28_AMR)
+
+
+#define CAN_MO28_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019398u)
+
+
+
+
+#define CAN_MOAR28 (CAN_MO28_AR)
+
+
+#define CAN_MO28_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001939Cu)
+
+
+
+
+#define CAN_MOCTR28 (CAN_MO28_CTR)
+
+
+#define CAN_MO28_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019394u)
+
+
+
+
+#define CAN_MODATAH28 (CAN_MO28_DATAH)
+
+
+#define CAN_MO28_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019390u)
+
+
+
+
+#define CAN_MODATAL28 (CAN_MO28_DATAL)
+
+
+#define CAN_MO28_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019380u)
+
+
+
+
+#define CAN_EMO28DATA0 (CAN_MO28_EDATA0)
+
+
+#define CAN_MO28_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019384u)
+
+
+
+
+#define CAN_EMO28DATA1 (CAN_MO28_EDATA1)
+
+
+#define CAN_MO28_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019388u)
+
+
+
+
+#define CAN_EMO28DATA2 (CAN_MO28_EDATA2)
+
+
+#define CAN_MO28_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001938Cu)
+
+
+
+
+#define CAN_EMO28DATA3 (CAN_MO28_EDATA3)
+
+
+#define CAN_MO28_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019390u)
+
+
+
+
+#define CAN_EMO28DATA4 (CAN_MO28_EDATA4)
+
+
+#define CAN_MO28_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019394u)
+
+
+
+
+#define CAN_EMO28DATA5 (CAN_MO28_EDATA5)
+
+
+#define CAN_MO28_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019398u)
+
+
+
+
+#define CAN_EMO28DATA6 (CAN_MO28_EDATA6)
+
+
+#define CAN_MO28_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019380u)
+
+
+
+
+#define CAN_MOFCR28 (CAN_MO28_FCR)
+
+
+#define CAN_MO28_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019384u)
+
+
+
+
+#define CAN_MOFGPR28 (CAN_MO28_FGPR)
+
+
+#define CAN_MO28_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019388u)
+
+
+
+
+#define CAN_MOIPR28 (CAN_MO28_IPR)
+
+
+#define CAN_MO28_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001939Cu)
+
+
+
+
+#define CAN_MOSTAT28 (CAN_MO28_STAT)
+
+
+#define CAN_MO29_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00193ACu)
+
+
+
+
+#define CAN_MOAMR29 (CAN_MO29_AMR)
+
+
+#define CAN_MO29_AR (*(volatile Ifx_CAN_MO_AR*)0xF00193B8u)
+
+
+
+
+#define CAN_MOAR29 (CAN_MO29_AR)
+
+
+#define CAN_MO29_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00193BCu)
+
+
+
+
+#define CAN_MOCTR29 (CAN_MO29_CTR)
+
+
+#define CAN_MO29_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00193B4u)
+
+
+
+
+#define CAN_MODATAH29 (CAN_MO29_DATAH)
+
+
+#define CAN_MO29_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00193B0u)
+
+
+
+
+#define CAN_MODATAL29 (CAN_MO29_DATAL)
+
+
+#define CAN_MO29_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00193A0u)
+
+
+
+
+#define CAN_EMO29DATA0 (CAN_MO29_EDATA0)
+
+
+#define CAN_MO29_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00193A4u)
+
+
+
+
+#define CAN_EMO29DATA1 (CAN_MO29_EDATA1)
+
+
+#define CAN_MO29_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00193A8u)
+
+
+
+
+#define CAN_EMO29DATA2 (CAN_MO29_EDATA2)
+
+
+#define CAN_MO29_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00193ACu)
+
+
+
+
+#define CAN_EMO29DATA3 (CAN_MO29_EDATA3)
+
+
+#define CAN_MO29_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00193B0u)
+
+
+
+
+#define CAN_EMO29DATA4 (CAN_MO29_EDATA4)
+
+
+#define CAN_MO29_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00193B4u)
+
+
+
+
+#define CAN_EMO29DATA5 (CAN_MO29_EDATA5)
+
+
+#define CAN_MO29_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00193B8u)
+
+
+
+
+#define CAN_EMO29DATA6 (CAN_MO29_EDATA6)
+
+
+#define CAN_MO29_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00193A0u)
+
+
+
+
+#define CAN_MOFCR29 (CAN_MO29_FCR)
+
+
+#define CAN_MO29_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00193A4u)
+
+
+
+
+#define CAN_MOFGPR29 (CAN_MO29_FGPR)
+
+
+#define CAN_MO29_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00193A8u)
+
+
+
+
+#define CAN_MOIPR29 (CAN_MO29_IPR)
+
+
+#define CAN_MO29_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00193BCu)
+
+
+
+
+#define CAN_MOSTAT29 (CAN_MO29_STAT)
+
+
+#define CAN_MO2_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001904Cu)
+
+
+
+
+#define CAN_MOAMR2 (CAN_MO2_AMR)
+
+
+#define CAN_MO2_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019058u)
+
+
+
+
+#define CAN_MOAR2 (CAN_MO2_AR)
+
+
+#define CAN_MO2_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001905Cu)
+
+
+
+
+#define CAN_MOCTR2 (CAN_MO2_CTR)
+
+
+#define CAN_MO2_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019054u)
+
+
+
+
+#define CAN_MODATAH2 (CAN_MO2_DATAH)
+
+
+#define CAN_MO2_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019050u)
+
+
+
+
+#define CAN_MODATAL2 (CAN_MO2_DATAL)
+
+
+#define CAN_MO2_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019040u)
+
+
+
+
+#define CAN_EMO2DATA0 (CAN_MO2_EDATA0)
+
+
+#define CAN_MO2_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019044u)
+
+
+
+
+#define CAN_EMO2DATA1 (CAN_MO2_EDATA1)
+
+
+#define CAN_MO2_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019048u)
+
+
+
+
+#define CAN_EMO2DATA2 (CAN_MO2_EDATA2)
+
+
+#define CAN_MO2_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001904Cu)
+
+
+
+
+#define CAN_EMO2DATA3 (CAN_MO2_EDATA3)
+
+
+#define CAN_MO2_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019050u)
+
+
+
+
+#define CAN_EMO2DATA4 (CAN_MO2_EDATA4)
+
+
+#define CAN_MO2_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019054u)
+
+
+
+
+#define CAN_EMO2DATA5 (CAN_MO2_EDATA5)
+
+
+#define CAN_MO2_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019058u)
+
+
+
+
+#define CAN_EMO2DATA6 (CAN_MO2_EDATA6)
+
+
+#define CAN_MO2_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019040u)
+
+
+
+
+#define CAN_MOFCR2 (CAN_MO2_FCR)
+
+
+#define CAN_MO2_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019044u)
+
+
+
+
+#define CAN_MOFGPR2 (CAN_MO2_FGPR)
+
+
+#define CAN_MO2_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019048u)
+
+
+
+
+#define CAN_MOIPR2 (CAN_MO2_IPR)
+
+
+#define CAN_MO2_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001905Cu)
+
+
+
+
+#define CAN_MOSTAT2 (CAN_MO2_STAT)
+
+
+#define CAN_MO30_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00193CCu)
+
+
+
+
+#define CAN_MOAMR30 (CAN_MO30_AMR)
+
+
+#define CAN_MO30_AR (*(volatile Ifx_CAN_MO_AR*)0xF00193D8u)
+
+
+
+
+#define CAN_MOAR30 (CAN_MO30_AR)
+
+
+#define CAN_MO30_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00193DCu)
+
+
+
+
+#define CAN_MOCTR30 (CAN_MO30_CTR)
+
+
+#define CAN_MO30_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00193D4u)
+
+
+
+
+#define CAN_MODATAH30 (CAN_MO30_DATAH)
+
+
+#define CAN_MO30_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00193D0u)
+
+
+
+
+#define CAN_MODATAL30 (CAN_MO30_DATAL)
+
+
+#define CAN_MO30_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00193C0u)
+
+
+
+
+#define CAN_EMO30DATA0 (CAN_MO30_EDATA0)
+
+
+#define CAN_MO30_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00193C4u)
+
+
+
+
+#define CAN_EMO30DATA1 (CAN_MO30_EDATA1)
+
+
+#define CAN_MO30_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00193C8u)
+
+
+
+
+#define CAN_EMO30DATA2 (CAN_MO30_EDATA2)
+
+
+#define CAN_MO30_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00193CCu)
+
+
+
+
+#define CAN_EMO30DATA3 (CAN_MO30_EDATA3)
+
+
+#define CAN_MO30_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00193D0u)
+
+
+
+
+#define CAN_EMO30DATA4 (CAN_MO30_EDATA4)
+
+
+#define CAN_MO30_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00193D4u)
+
+
+
+
+#define CAN_EMO30DATA5 (CAN_MO30_EDATA5)
+
+
+#define CAN_MO30_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00193D8u)
+
+
+
+
+#define CAN_EMO30DATA6 (CAN_MO30_EDATA6)
+
+
+#define CAN_MO30_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00193C0u)
+
+
+
+
+#define CAN_MOFCR30 (CAN_MO30_FCR)
+
+
+#define CAN_MO30_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00193C4u)
+
+
+
+
+#define CAN_MOFGPR30 (CAN_MO30_FGPR)
+
+
+#define CAN_MO30_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00193C8u)
+
+
+
+
+#define CAN_MOIPR30 (CAN_MO30_IPR)
+
+
+#define CAN_MO30_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00193DCu)
+
+
+
+
+#define CAN_MOSTAT30 (CAN_MO30_STAT)
+
+
+#define CAN_MO31_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00193ECu)
+
+
+
+
+#define CAN_MOAMR31 (CAN_MO31_AMR)
+
+
+#define CAN_MO31_AR (*(volatile Ifx_CAN_MO_AR*)0xF00193F8u)
+
+
+
+
+#define CAN_MOAR31 (CAN_MO31_AR)
+
+
+#define CAN_MO31_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00193FCu)
+
+
+
+
+#define CAN_MOCTR31 (CAN_MO31_CTR)
+
+
+#define CAN_MO31_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00193F4u)
+
+
+
+
+#define CAN_MODATAH31 (CAN_MO31_DATAH)
+
+
+#define CAN_MO31_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00193F0u)
+
+
+
+
+#define CAN_MODATAL31 (CAN_MO31_DATAL)
+
+
+#define CAN_MO31_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00193E0u)
+
+
+
+
+#define CAN_EMO31DATA0 (CAN_MO31_EDATA0)
+
+
+#define CAN_MO31_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00193E4u)
+
+
+
+
+#define CAN_EMO31DATA1 (CAN_MO31_EDATA1)
+
+
+#define CAN_MO31_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00193E8u)
+
+
+
+
+#define CAN_EMO31DATA2 (CAN_MO31_EDATA2)
+
+
+#define CAN_MO31_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00193ECu)
+
+
+
+
+#define CAN_EMO31DATA3 (CAN_MO31_EDATA3)
+
+
+#define CAN_MO31_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00193F0u)
+
+
+
+
+#define CAN_EMO31DATA4 (CAN_MO31_EDATA4)
+
+
+#define CAN_MO31_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00193F4u)
+
+
+
+
+#define CAN_EMO31DATA5 (CAN_MO31_EDATA5)
+
+
+#define CAN_MO31_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00193F8u)
+
+
+
+
+#define CAN_EMO31DATA6 (CAN_MO31_EDATA6)
+
+
+#define CAN_MO31_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00193E0u)
+
+
+
+
+#define CAN_MOFCR31 (CAN_MO31_FCR)
+
+
+#define CAN_MO31_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00193E4u)
+
+
+
+
+#define CAN_MOFGPR31 (CAN_MO31_FGPR)
+
+
+#define CAN_MO31_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00193E8u)
+
+
+
+
+#define CAN_MOIPR31 (CAN_MO31_IPR)
+
+
+#define CAN_MO31_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00193FCu)
+
+
+
+
+#define CAN_MOSTAT31 (CAN_MO31_STAT)
+
+
+#define CAN_MO32_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001940Cu)
+
+
+
+
+#define CAN_MOAMR32 (CAN_MO32_AMR)
+
+
+#define CAN_MO32_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019418u)
+
+
+
+
+#define CAN_MOAR32 (CAN_MO32_AR)
+
+
+#define CAN_MO32_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001941Cu)
+
+
+
+
+#define CAN_MOCTR32 (CAN_MO32_CTR)
+
+
+#define CAN_MO32_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019414u)
+
+
+
+
+#define CAN_MODATAH32 (CAN_MO32_DATAH)
+
+
+#define CAN_MO32_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019410u)
+
+
+
+
+#define CAN_MODATAL32 (CAN_MO32_DATAL)
+
+
+#define CAN_MO32_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019400u)
+
+
+
+
+#define CAN_EMO32DATA0 (CAN_MO32_EDATA0)
+
+
+#define CAN_MO32_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019404u)
+
+
+
+
+#define CAN_EMO32DATA1 (CAN_MO32_EDATA1)
+
+
+#define CAN_MO32_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019408u)
+
+
+
+
+#define CAN_EMO32DATA2 (CAN_MO32_EDATA2)
+
+
+#define CAN_MO32_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001940Cu)
+
+
+
+
+#define CAN_EMO32DATA3 (CAN_MO32_EDATA3)
+
+
+#define CAN_MO32_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019410u)
+
+
+
+
+#define CAN_EMO32DATA4 (CAN_MO32_EDATA4)
+
+
+#define CAN_MO32_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019414u)
+
+
+
+
+#define CAN_EMO32DATA5 (CAN_MO32_EDATA5)
+
+
+#define CAN_MO32_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019418u)
+
+
+
+
+#define CAN_EMO32DATA6 (CAN_MO32_EDATA6)
+
+
+#define CAN_MO32_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019400u)
+
+
+
+
+#define CAN_MOFCR32 (CAN_MO32_FCR)
+
+
+#define CAN_MO32_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019404u)
+
+
+
+
+#define CAN_MOFGPR32 (CAN_MO32_FGPR)
+
+
+#define CAN_MO32_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019408u)
+
+
+
+
+#define CAN_MOIPR32 (CAN_MO32_IPR)
+
+
+#define CAN_MO32_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001941Cu)
+
+
+
+
+#define CAN_MOSTAT32 (CAN_MO32_STAT)
+
+
+#define CAN_MO33_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001942Cu)
+
+
+
+
+#define CAN_MOAMR33 (CAN_MO33_AMR)
+
+
+#define CAN_MO33_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019438u)
+
+
+
+
+#define CAN_MOAR33 (CAN_MO33_AR)
+
+
+#define CAN_MO33_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001943Cu)
+
+
+
+
+#define CAN_MOCTR33 (CAN_MO33_CTR)
+
+
+#define CAN_MO33_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019434u)
+
+
+
+
+#define CAN_MODATAH33 (CAN_MO33_DATAH)
+
+
+#define CAN_MO33_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019430u)
+
+
+
+
+#define CAN_MODATAL33 (CAN_MO33_DATAL)
+
+
+#define CAN_MO33_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019420u)
+
+
+
+
+#define CAN_EMO33DATA0 (CAN_MO33_EDATA0)
+
+
+#define CAN_MO33_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019424u)
+
+
+
+
+#define CAN_EMO33DATA1 (CAN_MO33_EDATA1)
+
+
+#define CAN_MO33_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019428u)
+
+
+
+
+#define CAN_EMO33DATA2 (CAN_MO33_EDATA2)
+
+
+#define CAN_MO33_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001942Cu)
+
+
+
+
+#define CAN_EMO33DATA3 (CAN_MO33_EDATA3)
+
+
+#define CAN_MO33_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019430u)
+
+
+
+
+#define CAN_EMO33DATA4 (CAN_MO33_EDATA4)
+
+
+#define CAN_MO33_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019434u)
+
+
+
+
+#define CAN_EMO33DATA5 (CAN_MO33_EDATA5)
+
+
+#define CAN_MO33_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019438u)
+
+
+
+
+#define CAN_EMO33DATA6 (CAN_MO33_EDATA6)
+
+
+#define CAN_MO33_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019420u)
+
+
+
+
+#define CAN_MOFCR33 (CAN_MO33_FCR)
+
+
+#define CAN_MO33_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019424u)
+
+
+
+
+#define CAN_MOFGPR33 (CAN_MO33_FGPR)
+
+
+#define CAN_MO33_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019428u)
+
+
+
+
+#define CAN_MOIPR33 (CAN_MO33_IPR)
+
+
+#define CAN_MO33_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001943Cu)
+
+
+
+
+#define CAN_MOSTAT33 (CAN_MO33_STAT)
+
+
+#define CAN_MO34_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001944Cu)
+
+
+
+
+#define CAN_MOAMR34 (CAN_MO34_AMR)
+
+
+#define CAN_MO34_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019458u)
+
+
+
+
+#define CAN_MOAR34 (CAN_MO34_AR)
+
+
+#define CAN_MO34_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001945Cu)
+
+
+
+
+#define CAN_MOCTR34 (CAN_MO34_CTR)
+
+
+#define CAN_MO34_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019454u)
+
+
+
+
+#define CAN_MODATAH34 (CAN_MO34_DATAH)
+
+
+#define CAN_MO34_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019450u)
+
+
+
+
+#define CAN_MODATAL34 (CAN_MO34_DATAL)
+
+
+#define CAN_MO34_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019440u)
+
+
+
+
+#define CAN_EMO34DATA0 (CAN_MO34_EDATA0)
+
+
+#define CAN_MO34_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019444u)
+
+
+
+
+#define CAN_EMO34DATA1 (CAN_MO34_EDATA1)
+
+
+#define CAN_MO34_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019448u)
+
+
+
+
+#define CAN_EMO34DATA2 (CAN_MO34_EDATA2)
+
+
+#define CAN_MO34_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001944Cu)
+
+
+
+
+#define CAN_EMO34DATA3 (CAN_MO34_EDATA3)
+
+
+#define CAN_MO34_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019450u)
+
+
+
+
+#define CAN_EMO34DATA4 (CAN_MO34_EDATA4)
+
+
+#define CAN_MO34_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019454u)
+
+
+
+
+#define CAN_EMO34DATA5 (CAN_MO34_EDATA5)
+
+
+#define CAN_MO34_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019458u)
+
+
+
+
+#define CAN_EMO34DATA6 (CAN_MO34_EDATA6)
+
+
+#define CAN_MO34_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019440u)
+
+
+
+
+#define CAN_MOFCR34 (CAN_MO34_FCR)
+
+
+#define CAN_MO34_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019444u)
+
+
+
+
+#define CAN_MOFGPR34 (CAN_MO34_FGPR)
+
+
+#define CAN_MO34_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019448u)
+
+
+
+
+#define CAN_MOIPR34 (CAN_MO34_IPR)
+
+
+#define CAN_MO34_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001945Cu)
+
+
+
+
+#define CAN_MOSTAT34 (CAN_MO34_STAT)
+
+
+#define CAN_MO35_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001946Cu)
+
+
+
+
+#define CAN_MOAMR35 (CAN_MO35_AMR)
+
+
+#define CAN_MO35_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019478u)
+
+
+
+
+#define CAN_MOAR35 (CAN_MO35_AR)
+
+
+#define CAN_MO35_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001947Cu)
+
+
+
+
+#define CAN_MOCTR35 (CAN_MO35_CTR)
+
+
+#define CAN_MO35_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019474u)
+
+
+
+
+#define CAN_MODATAH35 (CAN_MO35_DATAH)
+
+
+#define CAN_MO35_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019470u)
+
+
+
+
+#define CAN_MODATAL35 (CAN_MO35_DATAL)
+
+
+#define CAN_MO35_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019460u)
+
+
+
+
+#define CAN_EMO35DATA0 (CAN_MO35_EDATA0)
+
+
+#define CAN_MO35_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019464u)
+
+
+
+
+#define CAN_EMO35DATA1 (CAN_MO35_EDATA1)
+
+
+#define CAN_MO35_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019468u)
+
+
+
+
+#define CAN_EMO35DATA2 (CAN_MO35_EDATA2)
+
+
+#define CAN_MO35_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001946Cu)
+
+
+
+
+#define CAN_EMO35DATA3 (CAN_MO35_EDATA3)
+
+
+#define CAN_MO35_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019470u)
+
+
+
+
+#define CAN_EMO35DATA4 (CAN_MO35_EDATA4)
+
+
+#define CAN_MO35_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019474u)
+
+
+
+
+#define CAN_EMO35DATA5 (CAN_MO35_EDATA5)
+
+
+#define CAN_MO35_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019478u)
+
+
+
+
+#define CAN_EMO35DATA6 (CAN_MO35_EDATA6)
+
+
+#define CAN_MO35_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019460u)
+
+
+
+
+#define CAN_MOFCR35 (CAN_MO35_FCR)
+
+
+#define CAN_MO35_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019464u)
+
+
+
+
+#define CAN_MOFGPR35 (CAN_MO35_FGPR)
+
+
+#define CAN_MO35_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019468u)
+
+
+
+
+#define CAN_MOIPR35 (CAN_MO35_IPR)
+
+
+#define CAN_MO35_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001947Cu)
+
+
+
+
+#define CAN_MOSTAT35 (CAN_MO35_STAT)
+
+
+#define CAN_MO36_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001948Cu)
+
+
+
+
+#define CAN_MOAMR36 (CAN_MO36_AMR)
+
+
+#define CAN_MO36_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019498u)
+
+
+
+
+#define CAN_MOAR36 (CAN_MO36_AR)
+
+
+#define CAN_MO36_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001949Cu)
+
+
+
+
+#define CAN_MOCTR36 (CAN_MO36_CTR)
+
+
+#define CAN_MO36_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019494u)
+
+
+
+
+#define CAN_MODATAH36 (CAN_MO36_DATAH)
+
+
+#define CAN_MO36_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019490u)
+
+
+
+
+#define CAN_MODATAL36 (CAN_MO36_DATAL)
+
+
+#define CAN_MO36_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019480u)
+
+
+
+
+#define CAN_EMO36DATA0 (CAN_MO36_EDATA0)
+
+
+#define CAN_MO36_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019484u)
+
+
+
+
+#define CAN_EMO36DATA1 (CAN_MO36_EDATA1)
+
+
+#define CAN_MO36_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019488u)
+
+
+
+
+#define CAN_EMO36DATA2 (CAN_MO36_EDATA2)
+
+
+#define CAN_MO36_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001948Cu)
+
+
+
+
+#define CAN_EMO36DATA3 (CAN_MO36_EDATA3)
+
+
+#define CAN_MO36_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019490u)
+
+
+
+
+#define CAN_EMO36DATA4 (CAN_MO36_EDATA4)
+
+
+#define CAN_MO36_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019494u)
+
+
+
+
+#define CAN_EMO36DATA5 (CAN_MO36_EDATA5)
+
+
+#define CAN_MO36_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019498u)
+
+
+
+
+#define CAN_EMO36DATA6 (CAN_MO36_EDATA6)
+
+
+#define CAN_MO36_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019480u)
+
+
+
+
+#define CAN_MOFCR36 (CAN_MO36_FCR)
+
+
+#define CAN_MO36_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019484u)
+
+
+
+
+#define CAN_MOFGPR36 (CAN_MO36_FGPR)
+
+
+#define CAN_MO36_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019488u)
+
+
+
+
+#define CAN_MOIPR36 (CAN_MO36_IPR)
+
+
+#define CAN_MO36_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001949Cu)
+
+
+
+
+#define CAN_MOSTAT36 (CAN_MO36_STAT)
+
+
+#define CAN_MO37_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00194ACu)
+
+
+
+
+#define CAN_MOAMR37 (CAN_MO37_AMR)
+
+
+#define CAN_MO37_AR (*(volatile Ifx_CAN_MO_AR*)0xF00194B8u)
+
+
+
+
+#define CAN_MOAR37 (CAN_MO37_AR)
+
+
+#define CAN_MO37_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00194BCu)
+
+
+
+
+#define CAN_MOCTR37 (CAN_MO37_CTR)
+
+
+#define CAN_MO37_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00194B4u)
+
+
+
+
+#define CAN_MODATAH37 (CAN_MO37_DATAH)
+
+
+#define CAN_MO37_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00194B0u)
+
+
+
+
+#define CAN_MODATAL37 (CAN_MO37_DATAL)
+
+
+#define CAN_MO37_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00194A0u)
+
+
+
+
+#define CAN_EMO37DATA0 (CAN_MO37_EDATA0)
+
+
+#define CAN_MO37_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00194A4u)
+
+
+
+
+#define CAN_EMO37DATA1 (CAN_MO37_EDATA1)
+
+
+#define CAN_MO37_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00194A8u)
+
+
+
+
+#define CAN_EMO37DATA2 (CAN_MO37_EDATA2)
+
+
+#define CAN_MO37_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00194ACu)
+
+
+
+
+#define CAN_EMO37DATA3 (CAN_MO37_EDATA3)
+
+
+#define CAN_MO37_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00194B0u)
+
+
+
+
+#define CAN_EMO37DATA4 (CAN_MO37_EDATA4)
+
+
+#define CAN_MO37_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00194B4u)
+
+
+
+
+#define CAN_EMO37DATA5 (CAN_MO37_EDATA5)
+
+
+#define CAN_MO37_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00194B8u)
+
+
+
+
+#define CAN_EMO37DATA6 (CAN_MO37_EDATA6)
+
+
+#define CAN_MO37_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00194A0u)
+
+
+
+
+#define CAN_MOFCR37 (CAN_MO37_FCR)
+
+
+#define CAN_MO37_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00194A4u)
+
+
+
+
+#define CAN_MOFGPR37 (CAN_MO37_FGPR)
+
+
+#define CAN_MO37_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00194A8u)
+
+
+
+
+#define CAN_MOIPR37 (CAN_MO37_IPR)
+
+
+#define CAN_MO37_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00194BCu)
+
+
+
+
+#define CAN_MOSTAT37 (CAN_MO37_STAT)
+
+
+#define CAN_MO38_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00194CCu)
+
+
+
+
+#define CAN_MOAMR38 (CAN_MO38_AMR)
+
+
+#define CAN_MO38_AR (*(volatile Ifx_CAN_MO_AR*)0xF00194D8u)
+
+
+
+
+#define CAN_MOAR38 (CAN_MO38_AR)
+
+
+#define CAN_MO38_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00194DCu)
+
+
+
+
+#define CAN_MOCTR38 (CAN_MO38_CTR)
+
+
+#define CAN_MO38_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00194D4u)
+
+
+
+
+#define CAN_MODATAH38 (CAN_MO38_DATAH)
+
+
+#define CAN_MO38_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00194D0u)
+
+
+
+
+#define CAN_MODATAL38 (CAN_MO38_DATAL)
+
+
+#define CAN_MO38_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00194C0u)
+
+
+
+
+#define CAN_EMO38DATA0 (CAN_MO38_EDATA0)
+
+
+#define CAN_MO38_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00194C4u)
+
+
+
+
+#define CAN_EMO38DATA1 (CAN_MO38_EDATA1)
+
+
+#define CAN_MO38_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00194C8u)
+
+
+
+
+#define CAN_EMO38DATA2 (CAN_MO38_EDATA2)
+
+
+#define CAN_MO38_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00194CCu)
+
+
+
+
+#define CAN_EMO38DATA3 (CAN_MO38_EDATA3)
+
+
+#define CAN_MO38_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00194D0u)
+
+
+
+
+#define CAN_EMO38DATA4 (CAN_MO38_EDATA4)
+
+
+#define CAN_MO38_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00194D4u)
+
+
+
+
+#define CAN_EMO38DATA5 (CAN_MO38_EDATA5)
+
+
+#define CAN_MO38_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00194D8u)
+
+
+
+
+#define CAN_EMO38DATA6 (CAN_MO38_EDATA6)
+
+
+#define CAN_MO38_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00194C0u)
+
+
+
+
+#define CAN_MOFCR38 (CAN_MO38_FCR)
+
+
+#define CAN_MO38_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00194C4u)
+
+
+
+
+#define CAN_MOFGPR38 (CAN_MO38_FGPR)
+
+
+#define CAN_MO38_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00194C8u)
+
+
+
+
+#define CAN_MOIPR38 (CAN_MO38_IPR)
+
+
+#define CAN_MO38_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00194DCu)
+
+
+
+
+#define CAN_MOSTAT38 (CAN_MO38_STAT)
+
+
+#define CAN_MO39_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00194ECu)
+
+
+
+
+#define CAN_MOAMR39 (CAN_MO39_AMR)
+
+
+#define CAN_MO39_AR (*(volatile Ifx_CAN_MO_AR*)0xF00194F8u)
+
+
+
+
+#define CAN_MOAR39 (CAN_MO39_AR)
+
+
+#define CAN_MO39_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00194FCu)
+
+
+
+
+#define CAN_MOCTR39 (CAN_MO39_CTR)
+
+
+#define CAN_MO39_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00194F4u)
+
+
+
+
+#define CAN_MODATAH39 (CAN_MO39_DATAH)
+
+
+#define CAN_MO39_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00194F0u)
+
+
+
+
+#define CAN_MODATAL39 (CAN_MO39_DATAL)
+
+
+#define CAN_MO39_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00194E0u)
+
+
+
+
+#define CAN_EMO39DATA0 (CAN_MO39_EDATA0)
+
+
+#define CAN_MO39_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00194E4u)
+
+
+
+
+#define CAN_EMO39DATA1 (CAN_MO39_EDATA1)
+
+
+#define CAN_MO39_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00194E8u)
+
+
+
+
+#define CAN_EMO39DATA2 (CAN_MO39_EDATA2)
+
+
+#define CAN_MO39_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00194ECu)
+
+
+
+
+#define CAN_EMO39DATA3 (CAN_MO39_EDATA3)
+
+
+#define CAN_MO39_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00194F0u)
+
+
+
+
+#define CAN_EMO39DATA4 (CAN_MO39_EDATA4)
+
+
+#define CAN_MO39_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00194F4u)
+
+
+
+
+#define CAN_EMO39DATA5 (CAN_MO39_EDATA5)
+
+
+#define CAN_MO39_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00194F8u)
+
+
+
+
+#define CAN_EMO39DATA6 (CAN_MO39_EDATA6)
+
+
+#define CAN_MO39_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00194E0u)
+
+
+
+
+#define CAN_MOFCR39 (CAN_MO39_FCR)
+
+
+#define CAN_MO39_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00194E4u)
+
+
+
+
+#define CAN_MOFGPR39 (CAN_MO39_FGPR)
+
+
+#define CAN_MO39_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00194E8u)
+
+
+
+
+#define CAN_MOIPR39 (CAN_MO39_IPR)
+
+
+#define CAN_MO39_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00194FCu)
+
+
+
+
+#define CAN_MOSTAT39 (CAN_MO39_STAT)
+
+
+#define CAN_MO3_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001906Cu)
+
+
+
+
+#define CAN_MOAMR3 (CAN_MO3_AMR)
+
+
+#define CAN_MO3_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019078u)
+
+
+
+
+#define CAN_MOAR3 (CAN_MO3_AR)
+
+
+#define CAN_MO3_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001907Cu)
+
+
+
+
+#define CAN_MOCTR3 (CAN_MO3_CTR)
+
+
+#define CAN_MO3_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019074u)
+
+
+
+
+#define CAN_MODATAH3 (CAN_MO3_DATAH)
+
+
+#define CAN_MO3_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019070u)
+
+
+
+
+#define CAN_MODATAL3 (CAN_MO3_DATAL)
+
+
+#define CAN_MO3_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019060u)
+
+
+
+
+#define CAN_EMO3DATA0 (CAN_MO3_EDATA0)
+
+
+#define CAN_MO3_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019064u)
+
+
+
+
+#define CAN_EMO3DATA1 (CAN_MO3_EDATA1)
+
+
+#define CAN_MO3_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019068u)
+
+
+
+
+#define CAN_EMO3DATA2 (CAN_MO3_EDATA2)
+
+
+#define CAN_MO3_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001906Cu)
+
+
+
+
+#define CAN_EMO3DATA3 (CAN_MO3_EDATA3)
+
+
+#define CAN_MO3_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019070u)
+
+
+
+
+#define CAN_EMO3DATA4 (CAN_MO3_EDATA4)
+
+
+#define CAN_MO3_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019074u)
+
+
+
+
+#define CAN_EMO3DATA5 (CAN_MO3_EDATA5)
+
+
+#define CAN_MO3_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019078u)
+
+
+
+
+#define CAN_EMO3DATA6 (CAN_MO3_EDATA6)
+
+
+#define CAN_MO3_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019060u)
+
+
+
+
+#define CAN_MOFCR3 (CAN_MO3_FCR)
+
+
+#define CAN_MO3_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019064u)
+
+
+
+
+#define CAN_MOFGPR3 (CAN_MO3_FGPR)
+
+
+#define CAN_MO3_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019068u)
+
+
+
+
+#define CAN_MOIPR3 (CAN_MO3_IPR)
+
+
+#define CAN_MO3_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001907Cu)
+
+
+
+
+#define CAN_MOSTAT3 (CAN_MO3_STAT)
+
+
+#define CAN_MO40_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001950Cu)
+
+
+
+
+#define CAN_MOAMR40 (CAN_MO40_AMR)
+
+
+#define CAN_MO40_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019518u)
+
+
+
+
+#define CAN_MOAR40 (CAN_MO40_AR)
+
+
+#define CAN_MO40_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001951Cu)
+
+
+
+
+#define CAN_MOCTR40 (CAN_MO40_CTR)
+
+
+#define CAN_MO40_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019514u)
+
+
+
+
+#define CAN_MODATAH40 (CAN_MO40_DATAH)
+
+
+#define CAN_MO40_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019510u)
+
+
+
+
+#define CAN_MODATAL40 (CAN_MO40_DATAL)
+
+
+#define CAN_MO40_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019500u)
+
+
+
+
+#define CAN_EMO40DATA0 (CAN_MO40_EDATA0)
+
+
+#define CAN_MO40_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019504u)
+
+
+
+
+#define CAN_EMO40DATA1 (CAN_MO40_EDATA1)
+
+
+#define CAN_MO40_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019508u)
+
+
+
+
+#define CAN_EMO40DATA2 (CAN_MO40_EDATA2)
+
+
+#define CAN_MO40_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001950Cu)
+
+
+
+
+#define CAN_EMO40DATA3 (CAN_MO40_EDATA3)
+
+
+#define CAN_MO40_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019510u)
+
+
+
+
+#define CAN_EMO40DATA4 (CAN_MO40_EDATA4)
+
+
+#define CAN_MO40_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019514u)
+
+
+
+
+#define CAN_EMO40DATA5 (CAN_MO40_EDATA5)
+
+
+#define CAN_MO40_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019518u)
+
+
+
+
+#define CAN_EMO40DATA6 (CAN_MO40_EDATA6)
+
+
+#define CAN_MO40_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019500u)
+
+
+
+
+#define CAN_MOFCR40 (CAN_MO40_FCR)
+
+
+#define CAN_MO40_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019504u)
+
+
+
+
+#define CAN_MOFGPR40 (CAN_MO40_FGPR)
+
+
+#define CAN_MO40_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019508u)
+
+
+
+
+#define CAN_MOIPR40 (CAN_MO40_IPR)
+
+
+#define CAN_MO40_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001951Cu)
+
+
+
+
+#define CAN_MOSTAT40 (CAN_MO40_STAT)
+
+
+#define CAN_MO41_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001952Cu)
+
+
+
+
+#define CAN_MOAMR41 (CAN_MO41_AMR)
+
+
+#define CAN_MO41_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019538u)
+
+
+
+
+#define CAN_MOAR41 (CAN_MO41_AR)
+
+
+#define CAN_MO41_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001953Cu)
+
+
+
+
+#define CAN_MOCTR41 (CAN_MO41_CTR)
+
+
+#define CAN_MO41_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019534u)
+
+
+
+
+#define CAN_MODATAH41 (CAN_MO41_DATAH)
+
+
+#define CAN_MO41_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019530u)
+
+
+
+
+#define CAN_MODATAL41 (CAN_MO41_DATAL)
+
+
+#define CAN_MO41_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019520u)
+
+
+
+
+#define CAN_EMO41DATA0 (CAN_MO41_EDATA0)
+
+
+#define CAN_MO41_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019524u)
+
+
+
+
+#define CAN_EMO41DATA1 (CAN_MO41_EDATA1)
+
+
+#define CAN_MO41_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019528u)
+
+
+
+
+#define CAN_EMO41DATA2 (CAN_MO41_EDATA2)
+
+
+#define CAN_MO41_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001952Cu)
+
+
+
+
+#define CAN_EMO41DATA3 (CAN_MO41_EDATA3)
+
+
+#define CAN_MO41_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019530u)
+
+
+
+
+#define CAN_EMO41DATA4 (CAN_MO41_EDATA4)
+
+
+#define CAN_MO41_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019534u)
+
+
+
+
+#define CAN_EMO41DATA5 (CAN_MO41_EDATA5)
+
+
+#define CAN_MO41_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019538u)
+
+
+
+
+#define CAN_EMO41DATA6 (CAN_MO41_EDATA6)
+
+
+#define CAN_MO41_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019520u)
+
+
+
+
+#define CAN_MOFCR41 (CAN_MO41_FCR)
+
+
+#define CAN_MO41_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019524u)
+
+
+
+
+#define CAN_MOFGPR41 (CAN_MO41_FGPR)
+
+
+#define CAN_MO41_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019528u)
+
+
+
+
+#define CAN_MOIPR41 (CAN_MO41_IPR)
+
+
+#define CAN_MO41_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001953Cu)
+
+
+
+
+#define CAN_MOSTAT41 (CAN_MO41_STAT)
+
+
+#define CAN_MO42_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001954Cu)
+
+
+
+
+#define CAN_MOAMR42 (CAN_MO42_AMR)
+
+
+#define CAN_MO42_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019558u)
+
+
+
+
+#define CAN_MOAR42 (CAN_MO42_AR)
+
+
+#define CAN_MO42_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001955Cu)
+
+
+
+
+#define CAN_MOCTR42 (CAN_MO42_CTR)
+
+
+#define CAN_MO42_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019554u)
+
+
+
+
+#define CAN_MODATAH42 (CAN_MO42_DATAH)
+
+
+#define CAN_MO42_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019550u)
+
+
+
+
+#define CAN_MODATAL42 (CAN_MO42_DATAL)
+
+
+#define CAN_MO42_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019540u)
+
+
+
+
+#define CAN_EMO42DATA0 (CAN_MO42_EDATA0)
+
+
+#define CAN_MO42_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019544u)
+
+
+
+
+#define CAN_EMO42DATA1 (CAN_MO42_EDATA1)
+
+
+#define CAN_MO42_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019548u)
+
+
+
+
+#define CAN_EMO42DATA2 (CAN_MO42_EDATA2)
+
+
+#define CAN_MO42_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001954Cu)
+
+
+
+
+#define CAN_EMO42DATA3 (CAN_MO42_EDATA3)
+
+
+#define CAN_MO42_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019550u)
+
+
+
+
+#define CAN_EMO42DATA4 (CAN_MO42_EDATA4)
+
+
+#define CAN_MO42_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019554u)
+
+
+
+
+#define CAN_EMO42DATA5 (CAN_MO42_EDATA5)
+
+
+#define CAN_MO42_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019558u)
+
+
+
+
+#define CAN_EMO42DATA6 (CAN_MO42_EDATA6)
+
+
+#define CAN_MO42_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019540u)
+
+
+
+
+#define CAN_MOFCR42 (CAN_MO42_FCR)
+
+
+#define CAN_MO42_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019544u)
+
+
+
+
+#define CAN_MOFGPR42 (CAN_MO42_FGPR)
+
+
+#define CAN_MO42_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019548u)
+
+
+
+
+#define CAN_MOIPR42 (CAN_MO42_IPR)
+
+
+#define CAN_MO42_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001955Cu)
+
+
+
+
+#define CAN_MOSTAT42 (CAN_MO42_STAT)
+
+
+#define CAN_MO43_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001956Cu)
+
+
+
+
+#define CAN_MOAMR43 (CAN_MO43_AMR)
+
+
+#define CAN_MO43_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019578u)
+
+
+
+
+#define CAN_MOAR43 (CAN_MO43_AR)
+
+
+#define CAN_MO43_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001957Cu)
+
+
+
+
+#define CAN_MOCTR43 (CAN_MO43_CTR)
+
+
+#define CAN_MO43_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019574u)
+
+
+
+
+#define CAN_MODATAH43 (CAN_MO43_DATAH)
+
+
+#define CAN_MO43_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019570u)
+
+
+
+
+#define CAN_MODATAL43 (CAN_MO43_DATAL)
+
+
+#define CAN_MO43_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019560u)
+
+
+
+
+#define CAN_EMO43DATA0 (CAN_MO43_EDATA0)
+
+
+#define CAN_MO43_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019564u)
+
+
+
+
+#define CAN_EMO43DATA1 (CAN_MO43_EDATA1)
+
+
+#define CAN_MO43_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019568u)
+
+
+
+
+#define CAN_EMO43DATA2 (CAN_MO43_EDATA2)
+
+
+#define CAN_MO43_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001956Cu)
+
+
+
+
+#define CAN_EMO43DATA3 (CAN_MO43_EDATA3)
+
+
+#define CAN_MO43_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019570u)
+
+
+
+
+#define CAN_EMO43DATA4 (CAN_MO43_EDATA4)
+
+
+#define CAN_MO43_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019574u)
+
+
+
+
+#define CAN_EMO43DATA5 (CAN_MO43_EDATA5)
+
+
+#define CAN_MO43_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019578u)
+
+
+
+
+#define CAN_EMO43DATA6 (CAN_MO43_EDATA6)
+
+
+#define CAN_MO43_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019560u)
+
+
+
+
+#define CAN_MOFCR43 (CAN_MO43_FCR)
+
+
+#define CAN_MO43_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019564u)
+
+
+
+
+#define CAN_MOFGPR43 (CAN_MO43_FGPR)
+
+
+#define CAN_MO43_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019568u)
+
+
+
+
+#define CAN_MOIPR43 (CAN_MO43_IPR)
+
+
+#define CAN_MO43_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001957Cu)
+
+
+
+
+#define CAN_MOSTAT43 (CAN_MO43_STAT)
+
+
+#define CAN_MO44_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001958Cu)
+
+
+
+
+#define CAN_MOAMR44 (CAN_MO44_AMR)
+
+
+#define CAN_MO44_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019598u)
+
+
+
+
+#define CAN_MOAR44 (CAN_MO44_AR)
+
+
+#define CAN_MO44_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001959Cu)
+
+
+
+
+#define CAN_MOCTR44 (CAN_MO44_CTR)
+
+
+#define CAN_MO44_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019594u)
+
+
+
+
+#define CAN_MODATAH44 (CAN_MO44_DATAH)
+
+
+#define CAN_MO44_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019590u)
+
+
+
+
+#define CAN_MODATAL44 (CAN_MO44_DATAL)
+
+
+#define CAN_MO44_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019580u)
+
+
+
+
+#define CAN_EMO44DATA0 (CAN_MO44_EDATA0)
+
+
+#define CAN_MO44_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019584u)
+
+
+
+
+#define CAN_EMO44DATA1 (CAN_MO44_EDATA1)
+
+
+#define CAN_MO44_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019588u)
+
+
+
+
+#define CAN_EMO44DATA2 (CAN_MO44_EDATA2)
+
+
+#define CAN_MO44_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001958Cu)
+
+
+
+
+#define CAN_EMO44DATA3 (CAN_MO44_EDATA3)
+
+
+#define CAN_MO44_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019590u)
+
+
+
+
+#define CAN_EMO44DATA4 (CAN_MO44_EDATA4)
+
+
+#define CAN_MO44_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019594u)
+
+
+
+
+#define CAN_EMO44DATA5 (CAN_MO44_EDATA5)
+
+
+#define CAN_MO44_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019598u)
+
+
+
+
+#define CAN_EMO44DATA6 (CAN_MO44_EDATA6)
+
+
+#define CAN_MO44_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019580u)
+
+
+
+
+#define CAN_MOFCR44 (CAN_MO44_FCR)
+
+
+#define CAN_MO44_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019584u)
+
+
+
+
+#define CAN_MOFGPR44 (CAN_MO44_FGPR)
+
+
+#define CAN_MO44_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019588u)
+
+
+
+
+#define CAN_MOIPR44 (CAN_MO44_IPR)
+
+
+#define CAN_MO44_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001959Cu)
+
+
+
+
+#define CAN_MOSTAT44 (CAN_MO44_STAT)
+
+
+#define CAN_MO45_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00195ACu)
+
+
+
+
+#define CAN_MOAMR45 (CAN_MO45_AMR)
+
+
+#define CAN_MO45_AR (*(volatile Ifx_CAN_MO_AR*)0xF00195B8u)
+
+
+
+
+#define CAN_MOAR45 (CAN_MO45_AR)
+
+
+#define CAN_MO45_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00195BCu)
+
+
+
+
+#define CAN_MOCTR45 (CAN_MO45_CTR)
+
+
+#define CAN_MO45_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00195B4u)
+
+
+
+
+#define CAN_MODATAH45 (CAN_MO45_DATAH)
+
+
+#define CAN_MO45_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00195B0u)
+
+
+
+
+#define CAN_MODATAL45 (CAN_MO45_DATAL)
+
+
+#define CAN_MO45_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00195A0u)
+
+
+
+
+#define CAN_EMO45DATA0 (CAN_MO45_EDATA0)
+
+
+#define CAN_MO45_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00195A4u)
+
+
+
+
+#define CAN_EMO45DATA1 (CAN_MO45_EDATA1)
+
+
+#define CAN_MO45_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00195A8u)
+
+
+
+
+#define CAN_EMO45DATA2 (CAN_MO45_EDATA2)
+
+
+#define CAN_MO45_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00195ACu)
+
+
+
+
+#define CAN_EMO45DATA3 (CAN_MO45_EDATA3)
+
+
+#define CAN_MO45_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00195B0u)
+
+
+
+
+#define CAN_EMO45DATA4 (CAN_MO45_EDATA4)
+
+
+#define CAN_MO45_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00195B4u)
+
+
+
+
+#define CAN_EMO45DATA5 (CAN_MO45_EDATA5)
+
+
+#define CAN_MO45_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00195B8u)
+
+
+
+
+#define CAN_EMO45DATA6 (CAN_MO45_EDATA6)
+
+
+#define CAN_MO45_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00195A0u)
+
+
+
+
+#define CAN_MOFCR45 (CAN_MO45_FCR)
+
+
+#define CAN_MO45_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00195A4u)
+
+
+
+
+#define CAN_MOFGPR45 (CAN_MO45_FGPR)
+
+
+#define CAN_MO45_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00195A8u)
+
+
+
+
+#define CAN_MOIPR45 (CAN_MO45_IPR)
+
+
+#define CAN_MO45_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00195BCu)
+
+
+
+
+#define CAN_MOSTAT45 (CAN_MO45_STAT)
+
+
+#define CAN_MO46_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00195CCu)
+
+
+
+
+#define CAN_MOAMR46 (CAN_MO46_AMR)
+
+
+#define CAN_MO46_AR (*(volatile Ifx_CAN_MO_AR*)0xF00195D8u)
+
+
+
+
+#define CAN_MOAR46 (CAN_MO46_AR)
+
+
+#define CAN_MO46_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00195DCu)
+
+
+
+
+#define CAN_MOCTR46 (CAN_MO46_CTR)
+
+
+#define CAN_MO46_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00195D4u)
+
+
+
+
+#define CAN_MODATAH46 (CAN_MO46_DATAH)
+
+
+#define CAN_MO46_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00195D0u)
+
+
+
+
+#define CAN_MODATAL46 (CAN_MO46_DATAL)
+
+
+#define CAN_MO46_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00195C0u)
+
+
+
+
+#define CAN_EMO46DATA0 (CAN_MO46_EDATA0)
+
+
+#define CAN_MO46_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00195C4u)
+
+
+
+
+#define CAN_EMO46DATA1 (CAN_MO46_EDATA1)
+
+
+#define CAN_MO46_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00195C8u)
+
+
+
+
+#define CAN_EMO46DATA2 (CAN_MO46_EDATA2)
+
+
+#define CAN_MO46_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00195CCu)
+
+
+
+
+#define CAN_EMO46DATA3 (CAN_MO46_EDATA3)
+
+
+#define CAN_MO46_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00195D0u)
+
+
+
+
+#define CAN_EMO46DATA4 (CAN_MO46_EDATA4)
+
+
+#define CAN_MO46_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00195D4u)
+
+
+
+
+#define CAN_EMO46DATA5 (CAN_MO46_EDATA5)
+
+
+#define CAN_MO46_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00195D8u)
+
+
+
+
+#define CAN_EMO46DATA6 (CAN_MO46_EDATA6)
+
+
+#define CAN_MO46_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00195C0u)
+
+
+
+
+#define CAN_MOFCR46 (CAN_MO46_FCR)
+
+
+#define CAN_MO46_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00195C4u)
+
+
+
+
+#define CAN_MOFGPR46 (CAN_MO46_FGPR)
+
+
+#define CAN_MO46_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00195C8u)
+
+
+
+
+#define CAN_MOIPR46 (CAN_MO46_IPR)
+
+
+#define CAN_MO46_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00195DCu)
+
+
+
+
+#define CAN_MOSTAT46 (CAN_MO46_STAT)
+
+
+#define CAN_MO47_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00195ECu)
+
+
+
+
+#define CAN_MOAMR47 (CAN_MO47_AMR)
+
+
+#define CAN_MO47_AR (*(volatile Ifx_CAN_MO_AR*)0xF00195F8u)
+
+
+
+
+#define CAN_MOAR47 (CAN_MO47_AR)
+
+
+#define CAN_MO47_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00195FCu)
+
+
+
+
+#define CAN_MOCTR47 (CAN_MO47_CTR)
+
+
+#define CAN_MO47_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00195F4u)
+
+
+
+
+#define CAN_MODATAH47 (CAN_MO47_DATAH)
+
+
+#define CAN_MO47_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00195F0u)
+
+
+
+
+#define CAN_MODATAL47 (CAN_MO47_DATAL)
+
+
+#define CAN_MO47_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00195E0u)
+
+
+
+
+#define CAN_EMO47DATA0 (CAN_MO47_EDATA0)
+
+
+#define CAN_MO47_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00195E4u)
+
+
+
+
+#define CAN_EMO47DATA1 (CAN_MO47_EDATA1)
+
+
+#define CAN_MO47_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00195E8u)
+
+
+
+
+#define CAN_EMO47DATA2 (CAN_MO47_EDATA2)
+
+
+#define CAN_MO47_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00195ECu)
+
+
+
+
+#define CAN_EMO47DATA3 (CAN_MO47_EDATA3)
+
+
+#define CAN_MO47_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00195F0u)
+
+
+
+
+#define CAN_EMO47DATA4 (CAN_MO47_EDATA4)
+
+
+#define CAN_MO47_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00195F4u)
+
+
+
+
+#define CAN_EMO47DATA5 (CAN_MO47_EDATA5)
+
+
+#define CAN_MO47_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00195F8u)
+
+
+
+
+#define CAN_EMO47DATA6 (CAN_MO47_EDATA6)
+
+
+#define CAN_MO47_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00195E0u)
+
+
+
+
+#define CAN_MOFCR47 (CAN_MO47_FCR)
+
+
+#define CAN_MO47_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00195E4u)
+
+
+
+
+#define CAN_MOFGPR47 (CAN_MO47_FGPR)
+
+
+#define CAN_MO47_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00195E8u)
+
+
+
+
+#define CAN_MOIPR47 (CAN_MO47_IPR)
+
+
+#define CAN_MO47_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00195FCu)
+
+
+
+
+#define CAN_MOSTAT47 (CAN_MO47_STAT)
+
+
+#define CAN_MO48_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001960Cu)
+
+
+
+
+#define CAN_MOAMR48 (CAN_MO48_AMR)
+
+
+#define CAN_MO48_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019618u)
+
+
+
+
+#define CAN_MOAR48 (CAN_MO48_AR)
+
+
+#define CAN_MO48_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001961Cu)
+
+
+
+
+#define CAN_MOCTR48 (CAN_MO48_CTR)
+
+
+#define CAN_MO48_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019614u)
+
+
+
+
+#define CAN_MODATAH48 (CAN_MO48_DATAH)
+
+
+#define CAN_MO48_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019610u)
+
+
+
+
+#define CAN_MODATAL48 (CAN_MO48_DATAL)
+
+
+#define CAN_MO48_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019600u)
+
+
+
+
+#define CAN_EMO48DATA0 (CAN_MO48_EDATA0)
+
+
+#define CAN_MO48_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019604u)
+
+
+
+
+#define CAN_EMO48DATA1 (CAN_MO48_EDATA1)
+
+
+#define CAN_MO48_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019608u)
+
+
+
+
+#define CAN_EMO48DATA2 (CAN_MO48_EDATA2)
+
+
+#define CAN_MO48_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001960Cu)
+
+
+
+
+#define CAN_EMO48DATA3 (CAN_MO48_EDATA3)
+
+
+#define CAN_MO48_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019610u)
+
+
+
+
+#define CAN_EMO48DATA4 (CAN_MO48_EDATA4)
+
+
+#define CAN_MO48_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019614u)
+
+
+
+
+#define CAN_EMO48DATA5 (CAN_MO48_EDATA5)
+
+
+#define CAN_MO48_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019618u)
+
+
+
+
+#define CAN_EMO48DATA6 (CAN_MO48_EDATA6)
+
+
+#define CAN_MO48_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019600u)
+
+
+
+
+#define CAN_MOFCR48 (CAN_MO48_FCR)
+
+
+#define CAN_MO48_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019604u)
+
+
+
+
+#define CAN_MOFGPR48 (CAN_MO48_FGPR)
+
+
+#define CAN_MO48_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019608u)
+
+
+
+
+#define CAN_MOIPR48 (CAN_MO48_IPR)
+
+
+#define CAN_MO48_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001961Cu)
+
+
+
+
+#define CAN_MOSTAT48 (CAN_MO48_STAT)
+
+
+#define CAN_MO49_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001962Cu)
+
+
+
+
+#define CAN_MOAMR49 (CAN_MO49_AMR)
+
+
+#define CAN_MO49_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019638u)
+
+
+
+
+#define CAN_MOAR49 (CAN_MO49_AR)
+
+
+#define CAN_MO49_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001963Cu)
+
+
+
+
+#define CAN_MOCTR49 (CAN_MO49_CTR)
+
+
+#define CAN_MO49_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019634u)
+
+
+
+
+#define CAN_MODATAH49 (CAN_MO49_DATAH)
+
+
+#define CAN_MO49_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019630u)
+
+
+
+
+#define CAN_MODATAL49 (CAN_MO49_DATAL)
+
+
+#define CAN_MO49_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019620u)
+
+
+
+
+#define CAN_EMO49DATA0 (CAN_MO49_EDATA0)
+
+
+#define CAN_MO49_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019624u)
+
+
+
+
+#define CAN_EMO49DATA1 (CAN_MO49_EDATA1)
+
+
+#define CAN_MO49_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019628u)
+
+
+
+
+#define CAN_EMO49DATA2 (CAN_MO49_EDATA2)
+
+
+#define CAN_MO49_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001962Cu)
+
+
+
+
+#define CAN_EMO49DATA3 (CAN_MO49_EDATA3)
+
+
+#define CAN_MO49_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019630u)
+
+
+
+
+#define CAN_EMO49DATA4 (CAN_MO49_EDATA4)
+
+
+#define CAN_MO49_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019634u)
+
+
+
+
+#define CAN_EMO49DATA5 (CAN_MO49_EDATA5)
+
+
+#define CAN_MO49_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019638u)
+
+
+
+
+#define CAN_EMO49DATA6 (CAN_MO49_EDATA6)
+
+
+#define CAN_MO49_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019620u)
+
+
+
+
+#define CAN_MOFCR49 (CAN_MO49_FCR)
+
+
+#define CAN_MO49_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019624u)
+
+
+
+
+#define CAN_MOFGPR49 (CAN_MO49_FGPR)
+
+
+#define CAN_MO49_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019628u)
+
+
+
+
+#define CAN_MOIPR49 (CAN_MO49_IPR)
+
+
+#define CAN_MO49_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001963Cu)
+
+
+
+
+#define CAN_MOSTAT49 (CAN_MO49_STAT)
+
+
+#define CAN_MO4_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001908Cu)
+
+
+
+
+#define CAN_MOAMR4 (CAN_MO4_AMR)
+
+
+#define CAN_MO4_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019098u)
+
+
+
+
+#define CAN_MOAR4 (CAN_MO4_AR)
+
+
+#define CAN_MO4_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001909Cu)
+
+
+
+
+#define CAN_MOCTR4 (CAN_MO4_CTR)
+
+
+#define CAN_MO4_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019094u)
+
+
+
+
+#define CAN_MODATAH4 (CAN_MO4_DATAH)
+
+
+#define CAN_MO4_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019090u)
+
+
+
+
+#define CAN_MODATAL4 (CAN_MO4_DATAL)
+
+
+#define CAN_MO4_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019080u)
+
+
+
+
+#define CAN_EMO4DATA0 (CAN_MO4_EDATA0)
+
+
+#define CAN_MO4_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019084u)
+
+
+
+
+#define CAN_EMO4DATA1 (CAN_MO4_EDATA1)
+
+
+#define CAN_MO4_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019088u)
+
+
+
+
+#define CAN_EMO4DATA2 (CAN_MO4_EDATA2)
+
+
+#define CAN_MO4_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001908Cu)
+
+
+
+
+#define CAN_EMO4DATA3 (CAN_MO4_EDATA3)
+
+
+#define CAN_MO4_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019090u)
+
+
+
+
+#define CAN_EMO4DATA4 (CAN_MO4_EDATA4)
+
+
+#define CAN_MO4_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019094u)
+
+
+
+
+#define CAN_EMO4DATA5 (CAN_MO4_EDATA5)
+
+
+#define CAN_MO4_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019098u)
+
+
+
+
+#define CAN_EMO4DATA6 (CAN_MO4_EDATA6)
+
+
+#define CAN_MO4_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019080u)
+
+
+
+
+#define CAN_MOFCR4 (CAN_MO4_FCR)
+
+
+#define CAN_MO4_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019084u)
+
+
+
+
+#define CAN_MOFGPR4 (CAN_MO4_FGPR)
+
+
+#define CAN_MO4_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019088u)
+
+
+
+
+#define CAN_MOIPR4 (CAN_MO4_IPR)
+
+
+#define CAN_MO4_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001909Cu)
+
+
+
+
+#define CAN_MOSTAT4 (CAN_MO4_STAT)
+
+
+#define CAN_MO50_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001964Cu)
+
+
+
+
+#define CAN_MOAMR50 (CAN_MO50_AMR)
+
+
+#define CAN_MO50_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019658u)
+
+
+
+
+#define CAN_MOAR50 (CAN_MO50_AR)
+
+
+#define CAN_MO50_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001965Cu)
+
+
+
+
+#define CAN_MOCTR50 (CAN_MO50_CTR)
+
+
+#define CAN_MO50_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019654u)
+
+
+
+
+#define CAN_MODATAH50 (CAN_MO50_DATAH)
+
+
+#define CAN_MO50_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019650u)
+
+
+
+
+#define CAN_MODATAL50 (CAN_MO50_DATAL)
+
+
+#define CAN_MO50_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019640u)
+
+
+
+
+#define CAN_EMO50DATA0 (CAN_MO50_EDATA0)
+
+
+#define CAN_MO50_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019644u)
+
+
+
+
+#define CAN_EMO50DATA1 (CAN_MO50_EDATA1)
+
+
+#define CAN_MO50_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019648u)
+
+
+
+
+#define CAN_EMO50DATA2 (CAN_MO50_EDATA2)
+
+
+#define CAN_MO50_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001964Cu)
+
+
+
+
+#define CAN_EMO50DATA3 (CAN_MO50_EDATA3)
+
+
+#define CAN_MO50_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019650u)
+
+
+
+
+#define CAN_EMO50DATA4 (CAN_MO50_EDATA4)
+
+
+#define CAN_MO50_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019654u)
+
+
+
+
+#define CAN_EMO50DATA5 (CAN_MO50_EDATA5)
+
+
+#define CAN_MO50_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019658u)
+
+
+
+
+#define CAN_EMO50DATA6 (CAN_MO50_EDATA6)
+
+
+#define CAN_MO50_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019640u)
+
+
+
+
+#define CAN_MOFCR50 (CAN_MO50_FCR)
+
+
+#define CAN_MO50_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019644u)
+
+
+
+
+#define CAN_MOFGPR50 (CAN_MO50_FGPR)
+
+
+#define CAN_MO50_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019648u)
+
+
+
+
+#define CAN_MOIPR50 (CAN_MO50_IPR)
+
+
+#define CAN_MO50_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001965Cu)
+
+
+
+
+#define CAN_MOSTAT50 (CAN_MO50_STAT)
+
+
+#define CAN_MO51_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001966Cu)
+
+
+
+
+#define CAN_MOAMR51 (CAN_MO51_AMR)
+
+
+#define CAN_MO51_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019678u)
+
+
+
+
+#define CAN_MOAR51 (CAN_MO51_AR)
+
+
+#define CAN_MO51_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001967Cu)
+
+
+
+
+#define CAN_MOCTR51 (CAN_MO51_CTR)
+
+
+#define CAN_MO51_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019674u)
+
+
+
+
+#define CAN_MODATAH51 (CAN_MO51_DATAH)
+
+
+#define CAN_MO51_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019670u)
+
+
+
+
+#define CAN_MODATAL51 (CAN_MO51_DATAL)
+
+
+#define CAN_MO51_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019660u)
+
+
+
+
+#define CAN_EMO51DATA0 (CAN_MO51_EDATA0)
+
+
+#define CAN_MO51_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019664u)
+
+
+
+
+#define CAN_EMO51DATA1 (CAN_MO51_EDATA1)
+
+
+#define CAN_MO51_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019668u)
+
+
+
+
+#define CAN_EMO51DATA2 (CAN_MO51_EDATA2)
+
+
+#define CAN_MO51_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001966Cu)
+
+
+
+
+#define CAN_EMO51DATA3 (CAN_MO51_EDATA3)
+
+
+#define CAN_MO51_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019670u)
+
+
+
+
+#define CAN_EMO51DATA4 (CAN_MO51_EDATA4)
+
+
+#define CAN_MO51_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019674u)
+
+
+
+
+#define CAN_EMO51DATA5 (CAN_MO51_EDATA5)
+
+
+#define CAN_MO51_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019678u)
+
+
+
+
+#define CAN_EMO51DATA6 (CAN_MO51_EDATA6)
+
+
+#define CAN_MO51_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019660u)
+
+
+
+
+#define CAN_MOFCR51 (CAN_MO51_FCR)
+
+
+#define CAN_MO51_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019664u)
+
+
+
+
+#define CAN_MOFGPR51 (CAN_MO51_FGPR)
+
+
+#define CAN_MO51_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019668u)
+
+
+
+
+#define CAN_MOIPR51 (CAN_MO51_IPR)
+
+
+#define CAN_MO51_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001967Cu)
+
+
+
+
+#define CAN_MOSTAT51 (CAN_MO51_STAT)
+
+
+#define CAN_MO52_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001968Cu)
+
+
+
+
+#define CAN_MOAMR52 (CAN_MO52_AMR)
+
+
+#define CAN_MO52_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019698u)
+
+
+
+
+#define CAN_MOAR52 (CAN_MO52_AR)
+
+
+#define CAN_MO52_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001969Cu)
+
+
+
+
+#define CAN_MOCTR52 (CAN_MO52_CTR)
+
+
+#define CAN_MO52_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019694u)
+
+
+
+
+#define CAN_MODATAH52 (CAN_MO52_DATAH)
+
+
+#define CAN_MO52_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019690u)
+
+
+
+
+#define CAN_MODATAL52 (CAN_MO52_DATAL)
+
+
+#define CAN_MO52_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019680u)
+
+
+
+
+#define CAN_EMO52DATA0 (CAN_MO52_EDATA0)
+
+
+#define CAN_MO52_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019684u)
+
+
+
+
+#define CAN_EMO52DATA1 (CAN_MO52_EDATA1)
+
+
+#define CAN_MO52_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019688u)
+
+
+
+
+#define CAN_EMO52DATA2 (CAN_MO52_EDATA2)
+
+
+#define CAN_MO52_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001968Cu)
+
+
+
+
+#define CAN_EMO52DATA3 (CAN_MO52_EDATA3)
+
+
+#define CAN_MO52_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019690u)
+
+
+
+
+#define CAN_EMO52DATA4 (CAN_MO52_EDATA4)
+
+
+#define CAN_MO52_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019694u)
+
+
+
+
+#define CAN_EMO52DATA5 (CAN_MO52_EDATA5)
+
+
+#define CAN_MO52_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019698u)
+
+
+
+
+#define CAN_EMO52DATA6 (CAN_MO52_EDATA6)
+
+
+#define CAN_MO52_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019680u)
+
+
+
+
+#define CAN_MOFCR52 (CAN_MO52_FCR)
+
+
+#define CAN_MO52_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019684u)
+
+
+
+
+#define CAN_MOFGPR52 (CAN_MO52_FGPR)
+
+
+#define CAN_MO52_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019688u)
+
+
+
+
+#define CAN_MOIPR52 (CAN_MO52_IPR)
+
+
+#define CAN_MO52_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001969Cu)
+
+
+
+
+#define CAN_MOSTAT52 (CAN_MO52_STAT)
+
+
+#define CAN_MO53_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00196ACu)
+
+
+
+
+#define CAN_MOAMR53 (CAN_MO53_AMR)
+
+
+#define CAN_MO53_AR (*(volatile Ifx_CAN_MO_AR*)0xF00196B8u)
+
+
+
+
+#define CAN_MOAR53 (CAN_MO53_AR)
+
+
+#define CAN_MO53_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00196BCu)
+
+
+
+
+#define CAN_MOCTR53 (CAN_MO53_CTR)
+
+
+#define CAN_MO53_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00196B4u)
+
+
+
+
+#define CAN_MODATAH53 (CAN_MO53_DATAH)
+
+
+#define CAN_MO53_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00196B0u)
+
+
+
+
+#define CAN_MODATAL53 (CAN_MO53_DATAL)
+
+
+#define CAN_MO53_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00196A0u)
+
+
+
+
+#define CAN_EMO53DATA0 (CAN_MO53_EDATA0)
+
+
+#define CAN_MO53_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00196A4u)
+
+
+
+
+#define CAN_EMO53DATA1 (CAN_MO53_EDATA1)
+
+
+#define CAN_MO53_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00196A8u)
+
+
+
+
+#define CAN_EMO53DATA2 (CAN_MO53_EDATA2)
+
+
+#define CAN_MO53_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00196ACu)
+
+
+
+
+#define CAN_EMO53DATA3 (CAN_MO53_EDATA3)
+
+
+#define CAN_MO53_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00196B0u)
+
+
+
+
+#define CAN_EMO53DATA4 (CAN_MO53_EDATA4)
+
+
+#define CAN_MO53_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00196B4u)
+
+
+
+
+#define CAN_EMO53DATA5 (CAN_MO53_EDATA5)
+
+
+#define CAN_MO53_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00196B8u)
+
+
+
+
+#define CAN_EMO53DATA6 (CAN_MO53_EDATA6)
+
+
+#define CAN_MO53_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00196A0u)
+
+
+
+
+#define CAN_MOFCR53 (CAN_MO53_FCR)
+
+
+#define CAN_MO53_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00196A4u)
+
+
+
+
+#define CAN_MOFGPR53 (CAN_MO53_FGPR)
+
+
+#define CAN_MO53_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00196A8u)
+
+
+
+
+#define CAN_MOIPR53 (CAN_MO53_IPR)
+
+
+#define CAN_MO53_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00196BCu)
+
+
+
+
+#define CAN_MOSTAT53 (CAN_MO53_STAT)
+
+
+#define CAN_MO54_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00196CCu)
+
+
+
+
+#define CAN_MOAMR54 (CAN_MO54_AMR)
+
+
+#define CAN_MO54_AR (*(volatile Ifx_CAN_MO_AR*)0xF00196D8u)
+
+
+
+
+#define CAN_MOAR54 (CAN_MO54_AR)
+
+
+#define CAN_MO54_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00196DCu)
+
+
+
+
+#define CAN_MOCTR54 (CAN_MO54_CTR)
+
+
+#define CAN_MO54_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00196D4u)
+
+
+
+
+#define CAN_MODATAH54 (CAN_MO54_DATAH)
+
+
+#define CAN_MO54_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00196D0u)
+
+
+
+
+#define CAN_MODATAL54 (CAN_MO54_DATAL)
+
+
+#define CAN_MO54_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00196C0u)
+
+
+
+
+#define CAN_EMO54DATA0 (CAN_MO54_EDATA0)
+
+
+#define CAN_MO54_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00196C4u)
+
+
+
+
+#define CAN_EMO54DATA1 (CAN_MO54_EDATA1)
+
+
+#define CAN_MO54_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00196C8u)
+
+
+
+
+#define CAN_EMO54DATA2 (CAN_MO54_EDATA2)
+
+
+#define CAN_MO54_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00196CCu)
+
+
+
+
+#define CAN_EMO54DATA3 (CAN_MO54_EDATA3)
+
+
+#define CAN_MO54_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00196D0u)
+
+
+
+
+#define CAN_EMO54DATA4 (CAN_MO54_EDATA4)
+
+
+#define CAN_MO54_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00196D4u)
+
+
+
+
+#define CAN_EMO54DATA5 (CAN_MO54_EDATA5)
+
+
+#define CAN_MO54_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00196D8u)
+
+
+
+
+#define CAN_EMO54DATA6 (CAN_MO54_EDATA6)
+
+
+#define CAN_MO54_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00196C0u)
+
+
+
+
+#define CAN_MOFCR54 (CAN_MO54_FCR)
+
+
+#define CAN_MO54_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00196C4u)
+
+
+
+
+#define CAN_MOFGPR54 (CAN_MO54_FGPR)
+
+
+#define CAN_MO54_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00196C8u)
+
+
+
+
+#define CAN_MOIPR54 (CAN_MO54_IPR)
+
+
+#define CAN_MO54_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00196DCu)
+
+
+
+
+#define CAN_MOSTAT54 (CAN_MO54_STAT)
+
+
+#define CAN_MO55_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00196ECu)
+
+
+
+
+#define CAN_MOAMR55 (CAN_MO55_AMR)
+
+
+#define CAN_MO55_AR (*(volatile Ifx_CAN_MO_AR*)0xF00196F8u)
+
+
+
+
+#define CAN_MOAR55 (CAN_MO55_AR)
+
+
+#define CAN_MO55_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00196FCu)
+
+
+
+
+#define CAN_MOCTR55 (CAN_MO55_CTR)
+
+
+#define CAN_MO55_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00196F4u)
+
+
+
+
+#define CAN_MODATAH55 (CAN_MO55_DATAH)
+
+
+#define CAN_MO55_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00196F0u)
+
+
+
+
+#define CAN_MODATAL55 (CAN_MO55_DATAL)
+
+
+#define CAN_MO55_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00196E0u)
+
+
+
+
+#define CAN_EMO55DATA0 (CAN_MO55_EDATA0)
+
+
+#define CAN_MO55_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00196E4u)
+
+
+
+
+#define CAN_EMO55DATA1 (CAN_MO55_EDATA1)
+
+
+#define CAN_MO55_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00196E8u)
+
+
+
+
+#define CAN_EMO55DATA2 (CAN_MO55_EDATA2)
+
+
+#define CAN_MO55_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00196ECu)
+
+
+
+
+#define CAN_EMO55DATA3 (CAN_MO55_EDATA3)
+
+
+#define CAN_MO55_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00196F0u)
+
+
+
+
+#define CAN_EMO55DATA4 (CAN_MO55_EDATA4)
+
+
+#define CAN_MO55_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00196F4u)
+
+
+
+
+#define CAN_EMO55DATA5 (CAN_MO55_EDATA5)
+
+
+#define CAN_MO55_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00196F8u)
+
+
+
+
+#define CAN_EMO55DATA6 (CAN_MO55_EDATA6)
+
+
+#define CAN_MO55_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00196E0u)
+
+
+
+
+#define CAN_MOFCR55 (CAN_MO55_FCR)
+
+
+#define CAN_MO55_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00196E4u)
+
+
+
+
+#define CAN_MOFGPR55 (CAN_MO55_FGPR)
+
+
+#define CAN_MO55_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00196E8u)
+
+
+
+
+#define CAN_MOIPR55 (CAN_MO55_IPR)
+
+
+#define CAN_MO55_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00196FCu)
+
+
+
+
+#define CAN_MOSTAT55 (CAN_MO55_STAT)
+
+
+#define CAN_MO56_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001970Cu)
+
+
+
+
+#define CAN_MOAMR56 (CAN_MO56_AMR)
+
+
+#define CAN_MO56_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019718u)
+
+
+
+
+#define CAN_MOAR56 (CAN_MO56_AR)
+
+
+#define CAN_MO56_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001971Cu)
+
+
+
+
+#define CAN_MOCTR56 (CAN_MO56_CTR)
+
+
+#define CAN_MO56_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019714u)
+
+
+
+
+#define CAN_MODATAH56 (CAN_MO56_DATAH)
+
+
+#define CAN_MO56_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019710u)
+
+
+
+
+#define CAN_MODATAL56 (CAN_MO56_DATAL)
+
+
+#define CAN_MO56_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019700u)
+
+
+
+
+#define CAN_EMO56DATA0 (CAN_MO56_EDATA0)
+
+
+#define CAN_MO56_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019704u)
+
+
+
+
+#define CAN_EMO56DATA1 (CAN_MO56_EDATA1)
+
+
+#define CAN_MO56_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019708u)
+
+
+
+
+#define CAN_EMO56DATA2 (CAN_MO56_EDATA2)
+
+
+#define CAN_MO56_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001970Cu)
+
+
+
+
+#define CAN_EMO56DATA3 (CAN_MO56_EDATA3)
+
+
+#define CAN_MO56_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019710u)
+
+
+
+
+#define CAN_EMO56DATA4 (CAN_MO56_EDATA4)
+
+
+#define CAN_MO56_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019714u)
+
+
+
+
+#define CAN_EMO56DATA5 (CAN_MO56_EDATA5)
+
+
+#define CAN_MO56_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019718u)
+
+
+
+
+#define CAN_EMO56DATA6 (CAN_MO56_EDATA6)
+
+
+#define CAN_MO56_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019700u)
+
+
+
+
+#define CAN_MOFCR56 (CAN_MO56_FCR)
+
+
+#define CAN_MO56_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019704u)
+
+
+
+
+#define CAN_MOFGPR56 (CAN_MO56_FGPR)
+
+
+#define CAN_MO56_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019708u)
+
+
+
+
+#define CAN_MOIPR56 (CAN_MO56_IPR)
+
+
+#define CAN_MO56_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001971Cu)
+
+
+
+
+#define CAN_MOSTAT56 (CAN_MO56_STAT)
+
+
+#define CAN_MO57_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001972Cu)
+
+
+
+
+#define CAN_MOAMR57 (CAN_MO57_AMR)
+
+
+#define CAN_MO57_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019738u)
+
+
+
+
+#define CAN_MOAR57 (CAN_MO57_AR)
+
+
+#define CAN_MO57_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001973Cu)
+
+
+
+
+#define CAN_MOCTR57 (CAN_MO57_CTR)
+
+
+#define CAN_MO57_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019734u)
+
+
+
+
+#define CAN_MODATAH57 (CAN_MO57_DATAH)
+
+
+#define CAN_MO57_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019730u)
+
+
+
+
+#define CAN_MODATAL57 (CAN_MO57_DATAL)
+
+
+#define CAN_MO57_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019720u)
+
+
+
+
+#define CAN_EMO57DATA0 (CAN_MO57_EDATA0)
+
+
+#define CAN_MO57_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019724u)
+
+
+
+
+#define CAN_EMO57DATA1 (CAN_MO57_EDATA1)
+
+
+#define CAN_MO57_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019728u)
+
+
+
+
+#define CAN_EMO57DATA2 (CAN_MO57_EDATA2)
+
+
+#define CAN_MO57_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001972Cu)
+
+
+
+
+#define CAN_EMO57DATA3 (CAN_MO57_EDATA3)
+
+
+#define CAN_MO57_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019730u)
+
+
+
+
+#define CAN_EMO57DATA4 (CAN_MO57_EDATA4)
+
+
+#define CAN_MO57_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019734u)
+
+
+
+
+#define CAN_EMO57DATA5 (CAN_MO57_EDATA5)
+
+
+#define CAN_MO57_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019738u)
+
+
+
+
+#define CAN_EMO57DATA6 (CAN_MO57_EDATA6)
+
+
+#define CAN_MO57_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019720u)
+
+
+
+
+#define CAN_MOFCR57 (CAN_MO57_FCR)
+
+
+#define CAN_MO57_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019724u)
+
+
+
+
+#define CAN_MOFGPR57 (CAN_MO57_FGPR)
+
+
+#define CAN_MO57_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019728u)
+
+
+
+
+#define CAN_MOIPR57 (CAN_MO57_IPR)
+
+
+#define CAN_MO57_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001973Cu)
+
+
+
+
+#define CAN_MOSTAT57 (CAN_MO57_STAT)
+
+
+#define CAN_MO58_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001974Cu)
+
+
+
+
+#define CAN_MOAMR58 (CAN_MO58_AMR)
+
+
+#define CAN_MO58_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019758u)
+
+
+
+
+#define CAN_MOAR58 (CAN_MO58_AR)
+
+
+#define CAN_MO58_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001975Cu)
+
+
+
+
+#define CAN_MOCTR58 (CAN_MO58_CTR)
+
+
+#define CAN_MO58_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019754u)
+
+
+
+
+#define CAN_MODATAH58 (CAN_MO58_DATAH)
+
+
+#define CAN_MO58_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019750u)
+
+
+
+
+#define CAN_MODATAL58 (CAN_MO58_DATAL)
+
+
+#define CAN_MO58_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019740u)
+
+
+
+
+#define CAN_EMO58DATA0 (CAN_MO58_EDATA0)
+
+
+#define CAN_MO58_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019744u)
+
+
+
+
+#define CAN_EMO58DATA1 (CAN_MO58_EDATA1)
+
+
+#define CAN_MO58_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019748u)
+
+
+
+
+#define CAN_EMO58DATA2 (CAN_MO58_EDATA2)
+
+
+#define CAN_MO58_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001974Cu)
+
+
+
+
+#define CAN_EMO58DATA3 (CAN_MO58_EDATA3)
+
+
+#define CAN_MO58_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019750u)
+
+
+
+
+#define CAN_EMO58DATA4 (CAN_MO58_EDATA4)
+
+
+#define CAN_MO58_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019754u)
+
+
+
+
+#define CAN_EMO58DATA5 (CAN_MO58_EDATA5)
+
+
+#define CAN_MO58_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019758u)
+
+
+
+
+#define CAN_EMO58DATA6 (CAN_MO58_EDATA6)
+
+
+#define CAN_MO58_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019740u)
+
+
+
+
+#define CAN_MOFCR58 (CAN_MO58_FCR)
+
+
+#define CAN_MO58_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019744u)
+
+
+
+
+#define CAN_MOFGPR58 (CAN_MO58_FGPR)
+
+
+#define CAN_MO58_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019748u)
+
+
+
+
+#define CAN_MOIPR58 (CAN_MO58_IPR)
+
+
+#define CAN_MO58_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001975Cu)
+
+
+
+
+#define CAN_MOSTAT58 (CAN_MO58_STAT)
+
+
+#define CAN_MO59_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001976Cu)
+
+
+
+
+#define CAN_MOAMR59 (CAN_MO59_AMR)
+
+
+#define CAN_MO59_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019778u)
+
+
+
+
+#define CAN_MOAR59 (CAN_MO59_AR)
+
+
+#define CAN_MO59_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001977Cu)
+
+
+
+
+#define CAN_MOCTR59 (CAN_MO59_CTR)
+
+
+#define CAN_MO59_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019774u)
+
+
+
+
+#define CAN_MODATAH59 (CAN_MO59_DATAH)
+
+
+#define CAN_MO59_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019770u)
+
+
+
+
+#define CAN_MODATAL59 (CAN_MO59_DATAL)
+
+
+#define CAN_MO59_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019760u)
+
+
+
+
+#define CAN_EMO59DATA0 (CAN_MO59_EDATA0)
+
+
+#define CAN_MO59_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019764u)
+
+
+
+
+#define CAN_EMO59DATA1 (CAN_MO59_EDATA1)
+
+
+#define CAN_MO59_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019768u)
+
+
+
+
+#define CAN_EMO59DATA2 (CAN_MO59_EDATA2)
+
+
+#define CAN_MO59_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001976Cu)
+
+
+
+
+#define CAN_EMO59DATA3 (CAN_MO59_EDATA3)
+
+
+#define CAN_MO59_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019770u)
+
+
+
+
+#define CAN_EMO59DATA4 (CAN_MO59_EDATA4)
+
+
+#define CAN_MO59_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019774u)
+
+
+
+
+#define CAN_EMO59DATA5 (CAN_MO59_EDATA5)
+
+
+#define CAN_MO59_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019778u)
+
+
+
+
+#define CAN_EMO59DATA6 (CAN_MO59_EDATA6)
+
+
+#define CAN_MO59_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019760u)
+
+
+
+
+#define CAN_MOFCR59 (CAN_MO59_FCR)
+
+
+#define CAN_MO59_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019764u)
+
+
+
+
+#define CAN_MOFGPR59 (CAN_MO59_FGPR)
+
+
+#define CAN_MO59_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019768u)
+
+
+
+
+#define CAN_MOIPR59 (CAN_MO59_IPR)
+
+
+#define CAN_MO59_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001977Cu)
+
+
+
+
+#define CAN_MOSTAT59 (CAN_MO59_STAT)
+
+
+#define CAN_MO5_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00190ACu)
+
+
+
+
+#define CAN_MOAMR5 (CAN_MO5_AMR)
+
+
+#define CAN_MO5_AR (*(volatile Ifx_CAN_MO_AR*)0xF00190B8u)
+
+
+
+
+#define CAN_MOAR5 (CAN_MO5_AR)
+
+
+#define CAN_MO5_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00190BCu)
+
+
+
+
+#define CAN_MOCTR5 (CAN_MO5_CTR)
+
+
+#define CAN_MO5_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00190B4u)
+
+
+
+
+#define CAN_MODATAH5 (CAN_MO5_DATAH)
+
+
+#define CAN_MO5_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00190B0u)
+
+
+
+
+#define CAN_MODATAL5 (CAN_MO5_DATAL)
+
+
+#define CAN_MO5_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00190A0u)
+
+
+
+
+#define CAN_EMO5DATA0 (CAN_MO5_EDATA0)
+
+
+#define CAN_MO5_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00190A4u)
+
+
+
+
+#define CAN_EMO5DATA1 (CAN_MO5_EDATA1)
+
+
+#define CAN_MO5_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00190A8u)
+
+
+
+
+#define CAN_EMO5DATA2 (CAN_MO5_EDATA2)
+
+
+#define CAN_MO5_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00190ACu)
+
+
+
+
+#define CAN_EMO5DATA3 (CAN_MO5_EDATA3)
+
+
+#define CAN_MO5_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00190B0u)
+
+
+
+
+#define CAN_EMO5DATA4 (CAN_MO5_EDATA4)
+
+
+#define CAN_MO5_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00190B4u)
+
+
+
+
+#define CAN_EMO5DATA5 (CAN_MO5_EDATA5)
+
+
+#define CAN_MO5_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00190B8u)
+
+
+
+
+#define CAN_EMO5DATA6 (CAN_MO5_EDATA6)
+
+
+#define CAN_MO5_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00190A0u)
+
+
+
+
+#define CAN_MOFCR5 (CAN_MO5_FCR)
+
+
+#define CAN_MO5_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00190A4u)
+
+
+
+
+#define CAN_MOFGPR5 (CAN_MO5_FGPR)
+
+
+#define CAN_MO5_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00190A8u)
+
+
+
+
+#define CAN_MOIPR5 (CAN_MO5_IPR)
+
+
+#define CAN_MO5_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00190BCu)
+
+
+
+
+#define CAN_MOSTAT5 (CAN_MO5_STAT)
+
+
+#define CAN_MO60_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001978Cu)
+
+
+
+
+#define CAN_MOAMR60 (CAN_MO60_AMR)
+
+
+#define CAN_MO60_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019798u)
+
+
+
+
+#define CAN_MOAR60 (CAN_MO60_AR)
+
+
+#define CAN_MO60_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001979Cu)
+
+
+
+
+#define CAN_MOCTR60 (CAN_MO60_CTR)
+
+
+#define CAN_MO60_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019794u)
+
+
+
+
+#define CAN_MODATAH60 (CAN_MO60_DATAH)
+
+
+#define CAN_MO60_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019790u)
+
+
+
+
+#define CAN_MODATAL60 (CAN_MO60_DATAL)
+
+
+#define CAN_MO60_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019780u)
+
+
+
+
+#define CAN_EMO60DATA0 (CAN_MO60_EDATA0)
+
+
+#define CAN_MO60_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019784u)
+
+
+
+
+#define CAN_EMO60DATA1 (CAN_MO60_EDATA1)
+
+
+#define CAN_MO60_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019788u)
+
+
+
+
+#define CAN_EMO60DATA2 (CAN_MO60_EDATA2)
+
+
+#define CAN_MO60_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001978Cu)
+
+
+
+
+#define CAN_EMO60DATA3 (CAN_MO60_EDATA3)
+
+
+#define CAN_MO60_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019790u)
+
+
+
+
+#define CAN_EMO60DATA4 (CAN_MO60_EDATA4)
+
+
+#define CAN_MO60_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019794u)
+
+
+
+
+#define CAN_EMO60DATA5 (CAN_MO60_EDATA5)
+
+
+#define CAN_MO60_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019798u)
+
+
+
+
+#define CAN_EMO60DATA6 (CAN_MO60_EDATA6)
+
+
+#define CAN_MO60_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019780u)
+
+
+
+
+#define CAN_MOFCR60 (CAN_MO60_FCR)
+
+
+#define CAN_MO60_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019784u)
+
+
+
+
+#define CAN_MOFGPR60 (CAN_MO60_FGPR)
+
+
+#define CAN_MO60_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019788u)
+
+
+
+
+#define CAN_MOIPR60 (CAN_MO60_IPR)
+
+
+#define CAN_MO60_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001979Cu)
+
+
+
+
+#define CAN_MOSTAT60 (CAN_MO60_STAT)
+
+
+#define CAN_MO61_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00197ACu)
+
+
+
+
+#define CAN_MOAMR61 (CAN_MO61_AMR)
+
+
+#define CAN_MO61_AR (*(volatile Ifx_CAN_MO_AR*)0xF00197B8u)
+
+
+
+
+#define CAN_MOAR61 (CAN_MO61_AR)
+
+
+#define CAN_MO61_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00197BCu)
+
+
+
+
+#define CAN_MOCTR61 (CAN_MO61_CTR)
+
+
+#define CAN_MO61_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00197B4u)
+
+
+
+
+#define CAN_MODATAH61 (CAN_MO61_DATAH)
+
+
+#define CAN_MO61_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00197B0u)
+
+
+
+
+#define CAN_MODATAL61 (CAN_MO61_DATAL)
+
+
+#define CAN_MO61_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00197A0u)
+
+
+
+
+#define CAN_EMO61DATA0 (CAN_MO61_EDATA0)
+
+
+#define CAN_MO61_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00197A4u)
+
+
+
+
+#define CAN_EMO61DATA1 (CAN_MO61_EDATA1)
+
+
+#define CAN_MO61_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00197A8u)
+
+
+
+
+#define CAN_EMO61DATA2 (CAN_MO61_EDATA2)
+
+
+#define CAN_MO61_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00197ACu)
+
+
+
+
+#define CAN_EMO61DATA3 (CAN_MO61_EDATA3)
+
+
+#define CAN_MO61_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00197B0u)
+
+
+
+
+#define CAN_EMO61DATA4 (CAN_MO61_EDATA4)
+
+
+#define CAN_MO61_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00197B4u)
+
+
+
+
+#define CAN_EMO61DATA5 (CAN_MO61_EDATA5)
+
+
+#define CAN_MO61_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00197B8u)
+
+
+
+
+#define CAN_EMO61DATA6 (CAN_MO61_EDATA6)
+
+
+#define CAN_MO61_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00197A0u)
+
+
+
+
+#define CAN_MOFCR61 (CAN_MO61_FCR)
+
+
+#define CAN_MO61_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00197A4u)
+
+
+
+
+#define CAN_MOFGPR61 (CAN_MO61_FGPR)
+
+
+#define CAN_MO61_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00197A8u)
+
+
+
+
+#define CAN_MOIPR61 (CAN_MO61_IPR)
+
+
+#define CAN_MO61_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00197BCu)
+
+
+
+
+#define CAN_MOSTAT61 (CAN_MO61_STAT)
+
+
+#define CAN_MO62_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00197CCu)
+
+
+
+
+#define CAN_MOAMR62 (CAN_MO62_AMR)
+
+
+#define CAN_MO62_AR (*(volatile Ifx_CAN_MO_AR*)0xF00197D8u)
+
+
+
+
+#define CAN_MOAR62 (CAN_MO62_AR)
+
+
+#define CAN_MO62_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00197DCu)
+
+
+
+
+#define CAN_MOCTR62 (CAN_MO62_CTR)
+
+
+#define CAN_MO62_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00197D4u)
+
+
+
+
+#define CAN_MODATAH62 (CAN_MO62_DATAH)
+
+
+#define CAN_MO62_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00197D0u)
+
+
+
+
+#define CAN_MODATAL62 (CAN_MO62_DATAL)
+
+
+#define CAN_MO62_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00197C0u)
+
+
+
+
+#define CAN_EMO62DATA0 (CAN_MO62_EDATA0)
+
+
+#define CAN_MO62_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00197C4u)
+
+
+
+
+#define CAN_EMO62DATA1 (CAN_MO62_EDATA1)
+
+
+#define CAN_MO62_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00197C8u)
+
+
+
+
+#define CAN_EMO62DATA2 (CAN_MO62_EDATA2)
+
+
+#define CAN_MO62_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00197CCu)
+
+
+
+
+#define CAN_EMO62DATA3 (CAN_MO62_EDATA3)
+
+
+#define CAN_MO62_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00197D0u)
+
+
+
+
+#define CAN_EMO62DATA4 (CAN_MO62_EDATA4)
+
+
+#define CAN_MO62_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00197D4u)
+
+
+
+
+#define CAN_EMO62DATA5 (CAN_MO62_EDATA5)
+
+
+#define CAN_MO62_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00197D8u)
+
+
+
+
+#define CAN_EMO62DATA6 (CAN_MO62_EDATA6)
+
+
+#define CAN_MO62_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00197C0u)
+
+
+
+
+#define CAN_MOFCR62 (CAN_MO62_FCR)
+
+
+#define CAN_MO62_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00197C4u)
+
+
+
+
+#define CAN_MOFGPR62 (CAN_MO62_FGPR)
+
+
+#define CAN_MO62_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00197C8u)
+
+
+
+
+#define CAN_MOIPR62 (CAN_MO62_IPR)
+
+
+#define CAN_MO62_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00197DCu)
+
+
+
+
+#define CAN_MOSTAT62 (CAN_MO62_STAT)
+
+
+#define CAN_MO63_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00197ECu)
+
+
+
+
+#define CAN_MOAMR63 (CAN_MO63_AMR)
+
+
+#define CAN_MO63_AR (*(volatile Ifx_CAN_MO_AR*)0xF00197F8u)
+
+
+
+
+#define CAN_MOAR63 (CAN_MO63_AR)
+
+
+#define CAN_MO63_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00197FCu)
+
+
+
+
+#define CAN_MOCTR63 (CAN_MO63_CTR)
+
+
+#define CAN_MO63_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00197F4u)
+
+
+
+
+#define CAN_MODATAH63 (CAN_MO63_DATAH)
+
+
+#define CAN_MO63_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00197F0u)
+
+
+
+
+#define CAN_MODATAL63 (CAN_MO63_DATAL)
+
+
+#define CAN_MO63_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00197E0u)
+
+
+
+
+#define CAN_EMO63DATA0 (CAN_MO63_EDATA0)
+
+
+#define CAN_MO63_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00197E4u)
+
+
+
+
+#define CAN_EMO63DATA1 (CAN_MO63_EDATA1)
+
+
+#define CAN_MO63_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00197E8u)
+
+
+
+
+#define CAN_EMO63DATA2 (CAN_MO63_EDATA2)
+
+
+#define CAN_MO63_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00197ECu)
+
+
+
+
+#define CAN_EMO63DATA3 (CAN_MO63_EDATA3)
+
+
+#define CAN_MO63_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00197F0u)
+
+
+
+
+#define CAN_EMO63DATA4 (CAN_MO63_EDATA4)
+
+
+#define CAN_MO63_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00197F4u)
+
+
+
+
+#define CAN_EMO63DATA5 (CAN_MO63_EDATA5)
+
+
+#define CAN_MO63_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00197F8u)
+
+
+
+
+#define CAN_EMO63DATA6 (CAN_MO63_EDATA6)
+
+
+#define CAN_MO63_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00197E0u)
+
+
+
+
+#define CAN_MOFCR63 (CAN_MO63_FCR)
+
+
+#define CAN_MO63_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00197E4u)
+
+
+
+
+#define CAN_MOFGPR63 (CAN_MO63_FGPR)
+
+
+#define CAN_MO63_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00197E8u)
+
+
+
+
+#define CAN_MOIPR63 (CAN_MO63_IPR)
+
+
+#define CAN_MO63_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00197FCu)
+
+
+
+
+#define CAN_MOSTAT63 (CAN_MO63_STAT)
+
+
+#define CAN_MO64_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001980Cu)
+
+
+
+
+#define CAN_MOAMR64 (CAN_MO64_AMR)
+
+
+#define CAN_MO64_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019818u)
+
+
+
+
+#define CAN_MOAR64 (CAN_MO64_AR)
+
+
+#define CAN_MO64_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001981Cu)
+
+
+
+
+#define CAN_MOCTR64 (CAN_MO64_CTR)
+
+
+#define CAN_MO64_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019814u)
+
+
+
+
+#define CAN_MODATAH64 (CAN_MO64_DATAH)
+
+
+#define CAN_MO64_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019810u)
+
+
+
+
+#define CAN_MODATAL64 (CAN_MO64_DATAL)
+
+
+#define CAN_MO64_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019800u)
+
+
+
+
+#define CAN_EMO64DATA0 (CAN_MO64_EDATA0)
+
+
+#define CAN_MO64_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019804u)
+
+
+
+
+#define CAN_EMO64DATA1 (CAN_MO64_EDATA1)
+
+
+#define CAN_MO64_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019808u)
+
+
+
+
+#define CAN_EMO64DATA2 (CAN_MO64_EDATA2)
+
+
+#define CAN_MO64_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001980Cu)
+
+
+
+
+#define CAN_EMO64DATA3 (CAN_MO64_EDATA3)
+
+
+#define CAN_MO64_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019810u)
+
+
+
+
+#define CAN_EMO64DATA4 (CAN_MO64_EDATA4)
+
+
+#define CAN_MO64_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019814u)
+
+
+
+
+#define CAN_EMO64DATA5 (CAN_MO64_EDATA5)
+
+
+#define CAN_MO64_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019818u)
+
+
+
+
+#define CAN_EMO64DATA6 (CAN_MO64_EDATA6)
+
+
+#define CAN_MO64_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019800u)
+
+
+
+
+#define CAN_MOFCR64 (CAN_MO64_FCR)
+
+
+#define CAN_MO64_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019804u)
+
+
+
+
+#define CAN_MOFGPR64 (CAN_MO64_FGPR)
+
+
+#define CAN_MO64_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019808u)
+
+
+
+
+#define CAN_MOIPR64 (CAN_MO64_IPR)
+
+
+#define CAN_MO64_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001981Cu)
+
+
+
+
+#define CAN_MOSTAT64 (CAN_MO64_STAT)
+
+
+#define CAN_MO65_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001982Cu)
+
+
+
+
+#define CAN_MOAMR65 (CAN_MO65_AMR)
+
+
+#define CAN_MO65_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019838u)
+
+
+
+
+#define CAN_MOAR65 (CAN_MO65_AR)
+
+
+#define CAN_MO65_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001983Cu)
+
+
+
+
+#define CAN_MOCTR65 (CAN_MO65_CTR)
+
+
+#define CAN_MO65_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019834u)
+
+
+
+
+#define CAN_MODATAH65 (CAN_MO65_DATAH)
+
+
+#define CAN_MO65_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019830u)
+
+
+
+
+#define CAN_MODATAL65 (CAN_MO65_DATAL)
+
+
+#define CAN_MO65_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019820u)
+
+
+
+
+#define CAN_EMO65DATA0 (CAN_MO65_EDATA0)
+
+
+#define CAN_MO65_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019824u)
+
+
+
+
+#define CAN_EMO65DATA1 (CAN_MO65_EDATA1)
+
+
+#define CAN_MO65_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019828u)
+
+
+
+
+#define CAN_EMO65DATA2 (CAN_MO65_EDATA2)
+
+
+#define CAN_MO65_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001982Cu)
+
+
+
+
+#define CAN_EMO65DATA3 (CAN_MO65_EDATA3)
+
+
+#define CAN_MO65_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019830u)
+
+
+
+
+#define CAN_EMO65DATA4 (CAN_MO65_EDATA4)
+
+
+#define CAN_MO65_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019834u)
+
+
+
+
+#define CAN_EMO65DATA5 (CAN_MO65_EDATA5)
+
+
+#define CAN_MO65_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019838u)
+
+
+
+
+#define CAN_EMO65DATA6 (CAN_MO65_EDATA6)
+
+
+#define CAN_MO65_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019820u)
+
+
+
+
+#define CAN_MOFCR65 (CAN_MO65_FCR)
+
+
+#define CAN_MO65_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019824u)
+
+
+
+
+#define CAN_MOFGPR65 (CAN_MO65_FGPR)
+
+
+#define CAN_MO65_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019828u)
+
+
+
+
+#define CAN_MOIPR65 (CAN_MO65_IPR)
+
+
+#define CAN_MO65_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001983Cu)
+
+
+
+
+#define CAN_MOSTAT65 (CAN_MO65_STAT)
+
+
+#define CAN_MO66_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001984Cu)
+
+
+
+
+#define CAN_MOAMR66 (CAN_MO66_AMR)
+
+
+#define CAN_MO66_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019858u)
+
+
+
+
+#define CAN_MOAR66 (CAN_MO66_AR)
+
+
+#define CAN_MO66_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001985Cu)
+
+
+
+
+#define CAN_MOCTR66 (CAN_MO66_CTR)
+
+
+#define CAN_MO66_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019854u)
+
+
+
+
+#define CAN_MODATAH66 (CAN_MO66_DATAH)
+
+
+#define CAN_MO66_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019850u)
+
+
+
+
+#define CAN_MODATAL66 (CAN_MO66_DATAL)
+
+
+#define CAN_MO66_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019840u)
+
+
+
+
+#define CAN_EMO66DATA0 (CAN_MO66_EDATA0)
+
+
+#define CAN_MO66_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019844u)
+
+
+
+
+#define CAN_EMO66DATA1 (CAN_MO66_EDATA1)
+
+
+#define CAN_MO66_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019848u)
+
+
+
+
+#define CAN_EMO66DATA2 (CAN_MO66_EDATA2)
+
+
+#define CAN_MO66_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001984Cu)
+
+
+
+
+#define CAN_EMO66DATA3 (CAN_MO66_EDATA3)
+
+
+#define CAN_MO66_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019850u)
+
+
+
+
+#define CAN_EMO66DATA4 (CAN_MO66_EDATA4)
+
+
+#define CAN_MO66_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019854u)
+
+
+
+
+#define CAN_EMO66DATA5 (CAN_MO66_EDATA5)
+
+
+#define CAN_MO66_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019858u)
+
+
+
+
+#define CAN_EMO66DATA6 (CAN_MO66_EDATA6)
+
+
+#define CAN_MO66_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019840u)
+
+
+
+
+#define CAN_MOFCR66 (CAN_MO66_FCR)
+
+
+#define CAN_MO66_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019844u)
+
+
+
+
+#define CAN_MOFGPR66 (CAN_MO66_FGPR)
+
+
+#define CAN_MO66_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019848u)
+
+
+
+
+#define CAN_MOIPR66 (CAN_MO66_IPR)
+
+
+#define CAN_MO66_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001985Cu)
+
+
+
+
+#define CAN_MOSTAT66 (CAN_MO66_STAT)
+
+
+#define CAN_MO67_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001986Cu)
+
+
+
+
+#define CAN_MOAMR67 (CAN_MO67_AMR)
+
+
+#define CAN_MO67_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019878u)
+
+
+
+
+#define CAN_MOAR67 (CAN_MO67_AR)
+
+
+#define CAN_MO67_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001987Cu)
+
+
+
+
+#define CAN_MOCTR67 (CAN_MO67_CTR)
+
+
+#define CAN_MO67_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019874u)
+
+
+
+
+#define CAN_MODATAH67 (CAN_MO67_DATAH)
+
+
+#define CAN_MO67_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019870u)
+
+
+
+
+#define CAN_MODATAL67 (CAN_MO67_DATAL)
+
+
+#define CAN_MO67_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019860u)
+
+
+
+
+#define CAN_EMO67DATA0 (CAN_MO67_EDATA0)
+
+
+#define CAN_MO67_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019864u)
+
+
+
+
+#define CAN_EMO67DATA1 (CAN_MO67_EDATA1)
+
+
+#define CAN_MO67_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019868u)
+
+
+
+
+#define CAN_EMO67DATA2 (CAN_MO67_EDATA2)
+
+
+#define CAN_MO67_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001986Cu)
+
+
+
+
+#define CAN_EMO67DATA3 (CAN_MO67_EDATA3)
+
+
+#define CAN_MO67_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019870u)
+
+
+
+
+#define CAN_EMO67DATA4 (CAN_MO67_EDATA4)
+
+
+#define CAN_MO67_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019874u)
+
+
+
+
+#define CAN_EMO67DATA5 (CAN_MO67_EDATA5)
+
+
+#define CAN_MO67_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019878u)
+
+
+
+
+#define CAN_EMO67DATA6 (CAN_MO67_EDATA6)
+
+
+#define CAN_MO67_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019860u)
+
+
+
+
+#define CAN_MOFCR67 (CAN_MO67_FCR)
+
+
+#define CAN_MO67_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019864u)
+
+
+
+
+#define CAN_MOFGPR67 (CAN_MO67_FGPR)
+
+
+#define CAN_MO67_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019868u)
+
+
+
+
+#define CAN_MOIPR67 (CAN_MO67_IPR)
+
+
+#define CAN_MO67_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001987Cu)
+
+
+
+
+#define CAN_MOSTAT67 (CAN_MO67_STAT)
+
+
+#define CAN_MO68_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001988Cu)
+
+
+
+
+#define CAN_MOAMR68 (CAN_MO68_AMR)
+
+
+#define CAN_MO68_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019898u)
+
+
+
+
+#define CAN_MOAR68 (CAN_MO68_AR)
+
+
+#define CAN_MO68_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001989Cu)
+
+
+
+
+#define CAN_MOCTR68 (CAN_MO68_CTR)
+
+
+#define CAN_MO68_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019894u)
+
+
+
+
+#define CAN_MODATAH68 (CAN_MO68_DATAH)
+
+
+#define CAN_MO68_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019890u)
+
+
+
+
+#define CAN_MODATAL68 (CAN_MO68_DATAL)
+
+
+#define CAN_MO68_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019880u)
+
+
+
+
+#define CAN_EMO68DATA0 (CAN_MO68_EDATA0)
+
+
+#define CAN_MO68_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019884u)
+
+
+
+
+#define CAN_EMO68DATA1 (CAN_MO68_EDATA1)
+
+
+#define CAN_MO68_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019888u)
+
+
+
+
+#define CAN_EMO68DATA2 (CAN_MO68_EDATA2)
+
+
+#define CAN_MO68_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001988Cu)
+
+
+
+
+#define CAN_EMO68DATA3 (CAN_MO68_EDATA3)
+
+
+#define CAN_MO68_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019890u)
+
+
+
+
+#define CAN_EMO68DATA4 (CAN_MO68_EDATA4)
+
+
+#define CAN_MO68_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019894u)
+
+
+
+
+#define CAN_EMO68DATA5 (CAN_MO68_EDATA5)
+
+
+#define CAN_MO68_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019898u)
+
+
+
+
+#define CAN_EMO68DATA6 (CAN_MO68_EDATA6)
+
+
+#define CAN_MO68_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019880u)
+
+
+
+
+#define CAN_MOFCR68 (CAN_MO68_FCR)
+
+
+#define CAN_MO68_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019884u)
+
+
+
+
+#define CAN_MOFGPR68 (CAN_MO68_FGPR)
+
+
+#define CAN_MO68_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019888u)
+
+
+
+
+#define CAN_MOIPR68 (CAN_MO68_IPR)
+
+
+#define CAN_MO68_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001989Cu)
+
+
+
+
+#define CAN_MOSTAT68 (CAN_MO68_STAT)
+
+
+#define CAN_MO69_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00198ACu)
+
+
+
+
+#define CAN_MOAMR69 (CAN_MO69_AMR)
+
+
+#define CAN_MO69_AR (*(volatile Ifx_CAN_MO_AR*)0xF00198B8u)
+
+
+
+
+#define CAN_MOAR69 (CAN_MO69_AR)
+
+
+#define CAN_MO69_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00198BCu)
+
+
+
+
+#define CAN_MOCTR69 (CAN_MO69_CTR)
+
+
+#define CAN_MO69_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00198B4u)
+
+
+
+
+#define CAN_MODATAH69 (CAN_MO69_DATAH)
+
+
+#define CAN_MO69_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00198B0u)
+
+
+
+
+#define CAN_MODATAL69 (CAN_MO69_DATAL)
+
+
+#define CAN_MO69_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00198A0u)
+
+
+
+
+#define CAN_EMO69DATA0 (CAN_MO69_EDATA0)
+
+
+#define CAN_MO69_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00198A4u)
+
+
+
+
+#define CAN_EMO69DATA1 (CAN_MO69_EDATA1)
+
+
+#define CAN_MO69_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00198A8u)
+
+
+
+
+#define CAN_EMO69DATA2 (CAN_MO69_EDATA2)
+
+
+#define CAN_MO69_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00198ACu)
+
+
+
+
+#define CAN_EMO69DATA3 (CAN_MO69_EDATA3)
+
+
+#define CAN_MO69_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00198B0u)
+
+
+
+
+#define CAN_EMO69DATA4 (CAN_MO69_EDATA4)
+
+
+#define CAN_MO69_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00198B4u)
+
+
+
+
+#define CAN_EMO69DATA5 (CAN_MO69_EDATA5)
+
+
+#define CAN_MO69_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00198B8u)
+
+
+
+
+#define CAN_EMO69DATA6 (CAN_MO69_EDATA6)
+
+
+#define CAN_MO69_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00198A0u)
+
+
+
+
+#define CAN_MOFCR69 (CAN_MO69_FCR)
+
+
+#define CAN_MO69_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00198A4u)
+
+
+
+
+#define CAN_MOFGPR69 (CAN_MO69_FGPR)
+
+
+#define CAN_MO69_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00198A8u)
+
+
+
+
+#define CAN_MOIPR69 (CAN_MO69_IPR)
+
+
+#define CAN_MO69_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00198BCu)
+
+
+
+
+#define CAN_MOSTAT69 (CAN_MO69_STAT)
+
+
+#define CAN_MO6_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00190CCu)
+
+
+
+
+#define CAN_MOAMR6 (CAN_MO6_AMR)
+
+
+#define CAN_MO6_AR (*(volatile Ifx_CAN_MO_AR*)0xF00190D8u)
+
+
+
+
+#define CAN_MOAR6 (CAN_MO6_AR)
+
+
+#define CAN_MO6_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00190DCu)
+
+
+
+
+#define CAN_MOCTR6 (CAN_MO6_CTR)
+
+
+#define CAN_MO6_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00190D4u)
+
+
+
+
+#define CAN_MODATAH6 (CAN_MO6_DATAH)
+
+
+#define CAN_MO6_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00190D0u)
+
+
+
+
+#define CAN_MODATAL6 (CAN_MO6_DATAL)
+
+
+#define CAN_MO6_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00190C0u)
+
+
+
+
+#define CAN_EMO6DATA0 (CAN_MO6_EDATA0)
+
+
+#define CAN_MO6_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00190C4u)
+
+
+
+
+#define CAN_EMO6DATA1 (CAN_MO6_EDATA1)
+
+
+#define CAN_MO6_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00190C8u)
+
+
+
+
+#define CAN_EMO6DATA2 (CAN_MO6_EDATA2)
+
+
+#define CAN_MO6_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00190CCu)
+
+
+
+
+#define CAN_EMO6DATA3 (CAN_MO6_EDATA3)
+
+
+#define CAN_MO6_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00190D0u)
+
+
+
+
+#define CAN_EMO6DATA4 (CAN_MO6_EDATA4)
+
+
+#define CAN_MO6_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00190D4u)
+
+
+
+
+#define CAN_EMO6DATA5 (CAN_MO6_EDATA5)
+
+
+#define CAN_MO6_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00190D8u)
+
+
+
+
+#define CAN_EMO6DATA6 (CAN_MO6_EDATA6)
+
+
+#define CAN_MO6_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00190C0u)
+
+
+
+
+#define CAN_MOFCR6 (CAN_MO6_FCR)
+
+
+#define CAN_MO6_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00190C4u)
+
+
+
+
+#define CAN_MOFGPR6 (CAN_MO6_FGPR)
+
+
+#define CAN_MO6_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00190C8u)
+
+
+
+
+#define CAN_MOIPR6 (CAN_MO6_IPR)
+
+
+#define CAN_MO6_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00190DCu)
+
+
+
+
+#define CAN_MOSTAT6 (CAN_MO6_STAT)
+
+
+#define CAN_MO70_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00198CCu)
+
+
+
+
+#define CAN_MOAMR70 (CAN_MO70_AMR)
+
+
+#define CAN_MO70_AR (*(volatile Ifx_CAN_MO_AR*)0xF00198D8u)
+
+
+
+
+#define CAN_MOAR70 (CAN_MO70_AR)
+
+
+#define CAN_MO70_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00198DCu)
+
+
+
+
+#define CAN_MOCTR70 (CAN_MO70_CTR)
+
+
+#define CAN_MO70_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00198D4u)
+
+
+
+
+#define CAN_MODATAH70 (CAN_MO70_DATAH)
+
+
+#define CAN_MO70_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00198D0u)
+
+
+
+
+#define CAN_MODATAL70 (CAN_MO70_DATAL)
+
+
+#define CAN_MO70_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00198C0u)
+
+
+
+
+#define CAN_EMO70DATA0 (CAN_MO70_EDATA0)
+
+
+#define CAN_MO70_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00198C4u)
+
+
+
+
+#define CAN_EMO70DATA1 (CAN_MO70_EDATA1)
+
+
+#define CAN_MO70_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00198C8u)
+
+
+
+
+#define CAN_EMO70DATA2 (CAN_MO70_EDATA2)
+
+
+#define CAN_MO70_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00198CCu)
+
+
+
+
+#define CAN_EMO70DATA3 (CAN_MO70_EDATA3)
+
+
+#define CAN_MO70_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00198D0u)
+
+
+
+
+#define CAN_EMO70DATA4 (CAN_MO70_EDATA4)
+
+
+#define CAN_MO70_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00198D4u)
+
+
+
+
+#define CAN_EMO70DATA5 (CAN_MO70_EDATA5)
+
+
+#define CAN_MO70_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00198D8u)
+
+
+
+
+#define CAN_EMO70DATA6 (CAN_MO70_EDATA6)
+
+
+#define CAN_MO70_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00198C0u)
+
+
+
+
+#define CAN_MOFCR70 (CAN_MO70_FCR)
+
+
+#define CAN_MO70_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00198C4u)
+
+
+
+
+#define CAN_MOFGPR70 (CAN_MO70_FGPR)
+
+
+#define CAN_MO70_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00198C8u)
+
+
+
+
+#define CAN_MOIPR70 (CAN_MO70_IPR)
+
+
+#define CAN_MO70_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00198DCu)
+
+
+
+
+#define CAN_MOSTAT70 (CAN_MO70_STAT)
+
+
+#define CAN_MO71_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00198ECu)
+
+
+
+
+#define CAN_MOAMR71 (CAN_MO71_AMR)
+
+
+#define CAN_MO71_AR (*(volatile Ifx_CAN_MO_AR*)0xF00198F8u)
+
+
+
+
+#define CAN_MOAR71 (CAN_MO71_AR)
+
+
+#define CAN_MO71_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00198FCu)
+
+
+
+
+#define CAN_MOCTR71 (CAN_MO71_CTR)
+
+
+#define CAN_MO71_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00198F4u)
+
+
+
+
+#define CAN_MODATAH71 (CAN_MO71_DATAH)
+
+
+#define CAN_MO71_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00198F0u)
+
+
+
+
+#define CAN_MODATAL71 (CAN_MO71_DATAL)
+
+
+#define CAN_MO71_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00198E0u)
+
+
+
+
+#define CAN_EMO71DATA0 (CAN_MO71_EDATA0)
+
+
+#define CAN_MO71_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00198E4u)
+
+
+
+
+#define CAN_EMO71DATA1 (CAN_MO71_EDATA1)
+
+
+#define CAN_MO71_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00198E8u)
+
+
+
+
+#define CAN_EMO71DATA2 (CAN_MO71_EDATA2)
+
+
+#define CAN_MO71_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00198ECu)
+
+
+
+
+#define CAN_EMO71DATA3 (CAN_MO71_EDATA3)
+
+
+#define CAN_MO71_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00198F0u)
+
+
+
+
+#define CAN_EMO71DATA4 (CAN_MO71_EDATA4)
+
+
+#define CAN_MO71_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00198F4u)
+
+
+
+
+#define CAN_EMO71DATA5 (CAN_MO71_EDATA5)
+
+
+#define CAN_MO71_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00198F8u)
+
+
+
+
+#define CAN_EMO71DATA6 (CAN_MO71_EDATA6)
+
+
+#define CAN_MO71_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00198E0u)
+
+
+
+
+#define CAN_MOFCR71 (CAN_MO71_FCR)
+
+
+#define CAN_MO71_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00198E4u)
+
+
+
+
+#define CAN_MOFGPR71 (CAN_MO71_FGPR)
+
+
+#define CAN_MO71_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00198E8u)
+
+
+
+
+#define CAN_MOIPR71 (CAN_MO71_IPR)
+
+
+#define CAN_MO71_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00198FCu)
+
+
+
+
+#define CAN_MOSTAT71 (CAN_MO71_STAT)
+
+
+#define CAN_MO72_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001990Cu)
+
+
+
+
+#define CAN_MOAMR72 (CAN_MO72_AMR)
+
+
+#define CAN_MO72_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019918u)
+
+
+
+
+#define CAN_MOAR72 (CAN_MO72_AR)
+
+
+#define CAN_MO72_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001991Cu)
+
+
+
+
+#define CAN_MOCTR72 (CAN_MO72_CTR)
+
+
+#define CAN_MO72_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019914u)
+
+
+
+
+#define CAN_MODATAH72 (CAN_MO72_DATAH)
+
+
+#define CAN_MO72_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019910u)
+
+
+
+
+#define CAN_MODATAL72 (CAN_MO72_DATAL)
+
+
+#define CAN_MO72_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019900u)
+
+
+
+
+#define CAN_EMO72DATA0 (CAN_MO72_EDATA0)
+
+
+#define CAN_MO72_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019904u)
+
+
+
+
+#define CAN_EMO72DATA1 (CAN_MO72_EDATA1)
+
+
+#define CAN_MO72_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019908u)
+
+
+
+
+#define CAN_EMO72DATA2 (CAN_MO72_EDATA2)
+
+
+#define CAN_MO72_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001990Cu)
+
+
+
+
+#define CAN_EMO72DATA3 (CAN_MO72_EDATA3)
+
+
+#define CAN_MO72_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019910u)
+
+
+
+
+#define CAN_EMO72DATA4 (CAN_MO72_EDATA4)
+
+
+#define CAN_MO72_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019914u)
+
+
+
+
+#define CAN_EMO72DATA5 (CAN_MO72_EDATA5)
+
+
+#define CAN_MO72_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019918u)
+
+
+
+
+#define CAN_EMO72DATA6 (CAN_MO72_EDATA6)
+
+
+#define CAN_MO72_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019900u)
+
+
+
+
+#define CAN_MOFCR72 (CAN_MO72_FCR)
+
+
+#define CAN_MO72_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019904u)
+
+
+
+
+#define CAN_MOFGPR72 (CAN_MO72_FGPR)
+
+
+#define CAN_MO72_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019908u)
+
+
+
+
+#define CAN_MOIPR72 (CAN_MO72_IPR)
+
+
+#define CAN_MO72_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001991Cu)
+
+
+
+
+#define CAN_MOSTAT72 (CAN_MO72_STAT)
+
+
+#define CAN_MO73_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001992Cu)
+
+
+
+
+#define CAN_MOAMR73 (CAN_MO73_AMR)
+
+
+#define CAN_MO73_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019938u)
+
+
+
+
+#define CAN_MOAR73 (CAN_MO73_AR)
+
+
+#define CAN_MO73_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001993Cu)
+
+
+
+
+#define CAN_MOCTR73 (CAN_MO73_CTR)
+
+
+#define CAN_MO73_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019934u)
+
+
+
+
+#define CAN_MODATAH73 (CAN_MO73_DATAH)
+
+
+#define CAN_MO73_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019930u)
+
+
+
+
+#define CAN_MODATAL73 (CAN_MO73_DATAL)
+
+
+#define CAN_MO73_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019920u)
+
+
+
+
+#define CAN_EMO73DATA0 (CAN_MO73_EDATA0)
+
+
+#define CAN_MO73_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019924u)
+
+
+
+
+#define CAN_EMO73DATA1 (CAN_MO73_EDATA1)
+
+
+#define CAN_MO73_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019928u)
+
+
+
+
+#define CAN_EMO73DATA2 (CAN_MO73_EDATA2)
+
+
+#define CAN_MO73_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001992Cu)
+
+
+
+
+#define CAN_EMO73DATA3 (CAN_MO73_EDATA3)
+
+
+#define CAN_MO73_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019930u)
+
+
+
+
+#define CAN_EMO73DATA4 (CAN_MO73_EDATA4)
+
+
+#define CAN_MO73_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019934u)
+
+
+
+
+#define CAN_EMO73DATA5 (CAN_MO73_EDATA5)
+
+
+#define CAN_MO73_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019938u)
+
+
+
+
+#define CAN_EMO73DATA6 (CAN_MO73_EDATA6)
+
+
+#define CAN_MO73_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019920u)
+
+
+
+
+#define CAN_MOFCR73 (CAN_MO73_FCR)
+
+
+#define CAN_MO73_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019924u)
+
+
+
+
+#define CAN_MOFGPR73 (CAN_MO73_FGPR)
+
+
+#define CAN_MO73_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019928u)
+
+
+
+
+#define CAN_MOIPR73 (CAN_MO73_IPR)
+
+
+#define CAN_MO73_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001993Cu)
+
+
+
+
+#define CAN_MOSTAT73 (CAN_MO73_STAT)
+
+
+#define CAN_MO74_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001994Cu)
+
+
+
+
+#define CAN_MOAMR74 (CAN_MO74_AMR)
+
+
+#define CAN_MO74_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019958u)
+
+
+
+
+#define CAN_MOAR74 (CAN_MO74_AR)
+
+
+#define CAN_MO74_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001995Cu)
+
+
+
+
+#define CAN_MOCTR74 (CAN_MO74_CTR)
+
+
+#define CAN_MO74_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019954u)
+
+
+
+
+#define CAN_MODATAH74 (CAN_MO74_DATAH)
+
+
+#define CAN_MO74_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019950u)
+
+
+
+
+#define CAN_MODATAL74 (CAN_MO74_DATAL)
+
+
+#define CAN_MO74_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019940u)
+
+
+
+
+#define CAN_EMO74DATA0 (CAN_MO74_EDATA0)
+
+
+#define CAN_MO74_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019944u)
+
+
+
+
+#define CAN_EMO74DATA1 (CAN_MO74_EDATA1)
+
+
+#define CAN_MO74_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019948u)
+
+
+
+
+#define CAN_EMO74DATA2 (CAN_MO74_EDATA2)
+
+
+#define CAN_MO74_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001994Cu)
+
+
+
+
+#define CAN_EMO74DATA3 (CAN_MO74_EDATA3)
+
+
+#define CAN_MO74_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019950u)
+
+
+
+
+#define CAN_EMO74DATA4 (CAN_MO74_EDATA4)
+
+
+#define CAN_MO74_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019954u)
+
+
+
+
+#define CAN_EMO74DATA5 (CAN_MO74_EDATA5)
+
+
+#define CAN_MO74_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019958u)
+
+
+
+
+#define CAN_EMO74DATA6 (CAN_MO74_EDATA6)
+
+
+#define CAN_MO74_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019940u)
+
+
+
+
+#define CAN_MOFCR74 (CAN_MO74_FCR)
+
+
+#define CAN_MO74_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019944u)
+
+
+
+
+#define CAN_MOFGPR74 (CAN_MO74_FGPR)
+
+
+#define CAN_MO74_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019948u)
+
+
+
+
+#define CAN_MOIPR74 (CAN_MO74_IPR)
+
+
+#define CAN_MO74_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001995Cu)
+
+
+
+
+#define CAN_MOSTAT74 (CAN_MO74_STAT)
+
+
+#define CAN_MO75_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001996Cu)
+
+
+
+
+#define CAN_MOAMR75 (CAN_MO75_AMR)
+
+
+#define CAN_MO75_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019978u)
+
+
+
+
+#define CAN_MOAR75 (CAN_MO75_AR)
+
+
+#define CAN_MO75_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001997Cu)
+
+
+
+
+#define CAN_MOCTR75 (CAN_MO75_CTR)
+
+
+#define CAN_MO75_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019974u)
+
+
+
+
+#define CAN_MODATAH75 (CAN_MO75_DATAH)
+
+
+#define CAN_MO75_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019970u)
+
+
+
+
+#define CAN_MODATAL75 (CAN_MO75_DATAL)
+
+
+#define CAN_MO75_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019960u)
+
+
+
+
+#define CAN_EMO75DATA0 (CAN_MO75_EDATA0)
+
+
+#define CAN_MO75_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019964u)
+
+
+
+
+#define CAN_EMO75DATA1 (CAN_MO75_EDATA1)
+
+
+#define CAN_MO75_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019968u)
+
+
+
+
+#define CAN_EMO75DATA2 (CAN_MO75_EDATA2)
+
+
+#define CAN_MO75_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001996Cu)
+
+
+
+
+#define CAN_EMO75DATA3 (CAN_MO75_EDATA3)
+
+
+#define CAN_MO75_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019970u)
+
+
+
+
+#define CAN_EMO75DATA4 (CAN_MO75_EDATA4)
+
+
+#define CAN_MO75_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019974u)
+
+
+
+
+#define CAN_EMO75DATA5 (CAN_MO75_EDATA5)
+
+
+#define CAN_MO75_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019978u)
+
+
+
+
+#define CAN_EMO75DATA6 (CAN_MO75_EDATA6)
+
+
+#define CAN_MO75_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019960u)
+
+
+
+
+#define CAN_MOFCR75 (CAN_MO75_FCR)
+
+
+#define CAN_MO75_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019964u)
+
+
+
+
+#define CAN_MOFGPR75 (CAN_MO75_FGPR)
+
+
+#define CAN_MO75_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019968u)
+
+
+
+
+#define CAN_MOIPR75 (CAN_MO75_IPR)
+
+
+#define CAN_MO75_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001997Cu)
+
+
+
+
+#define CAN_MOSTAT75 (CAN_MO75_STAT)
+
+
+#define CAN_MO76_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001998Cu)
+
+
+
+
+#define CAN_MOAMR76 (CAN_MO76_AMR)
+
+
+#define CAN_MO76_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019998u)
+
+
+
+
+#define CAN_MOAR76 (CAN_MO76_AR)
+
+
+#define CAN_MO76_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001999Cu)
+
+
+
+
+#define CAN_MOCTR76 (CAN_MO76_CTR)
+
+
+#define CAN_MO76_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019994u)
+
+
+
+
+#define CAN_MODATAH76 (CAN_MO76_DATAH)
+
+
+#define CAN_MO76_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019990u)
+
+
+
+
+#define CAN_MODATAL76 (CAN_MO76_DATAL)
+
+
+#define CAN_MO76_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019980u)
+
+
+
+
+#define CAN_EMO76DATA0 (CAN_MO76_EDATA0)
+
+
+#define CAN_MO76_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019984u)
+
+
+
+
+#define CAN_EMO76DATA1 (CAN_MO76_EDATA1)
+
+
+#define CAN_MO76_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019988u)
+
+
+
+
+#define CAN_EMO76DATA2 (CAN_MO76_EDATA2)
+
+
+#define CAN_MO76_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001998Cu)
+
+
+
+
+#define CAN_EMO76DATA3 (CAN_MO76_EDATA3)
+
+
+#define CAN_MO76_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019990u)
+
+
+
+
+#define CAN_EMO76DATA4 (CAN_MO76_EDATA4)
+
+
+#define CAN_MO76_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019994u)
+
+
+
+
+#define CAN_EMO76DATA5 (CAN_MO76_EDATA5)
+
+
+#define CAN_MO76_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019998u)
+
+
+
+
+#define CAN_EMO76DATA6 (CAN_MO76_EDATA6)
+
+
+#define CAN_MO76_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019980u)
+
+
+
+
+#define CAN_MOFCR76 (CAN_MO76_FCR)
+
+
+#define CAN_MO76_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019984u)
+
+
+
+
+#define CAN_MOFGPR76 (CAN_MO76_FGPR)
+
+
+#define CAN_MO76_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019988u)
+
+
+
+
+#define CAN_MOIPR76 (CAN_MO76_IPR)
+
+
+#define CAN_MO76_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001999Cu)
+
+
+
+
+#define CAN_MOSTAT76 (CAN_MO76_STAT)
+
+
+#define CAN_MO77_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00199ACu)
+
+
+
+
+#define CAN_MOAMR77 (CAN_MO77_AMR)
+
+
+#define CAN_MO77_AR (*(volatile Ifx_CAN_MO_AR*)0xF00199B8u)
+
+
+
+
+#define CAN_MOAR77 (CAN_MO77_AR)
+
+
+#define CAN_MO77_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00199BCu)
+
+
+
+
+#define CAN_MOCTR77 (CAN_MO77_CTR)
+
+
+#define CAN_MO77_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00199B4u)
+
+
+
+
+#define CAN_MODATAH77 (CAN_MO77_DATAH)
+
+
+#define CAN_MO77_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00199B0u)
+
+
+
+
+#define CAN_MODATAL77 (CAN_MO77_DATAL)
+
+
+#define CAN_MO77_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00199A0u)
+
+
+
+
+#define CAN_EMO77DATA0 (CAN_MO77_EDATA0)
+
+
+#define CAN_MO77_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00199A4u)
+
+
+
+
+#define CAN_EMO77DATA1 (CAN_MO77_EDATA1)
+
+
+#define CAN_MO77_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00199A8u)
+
+
+
+
+#define CAN_EMO77DATA2 (CAN_MO77_EDATA2)
+
+
+#define CAN_MO77_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00199ACu)
+
+
+
+
+#define CAN_EMO77DATA3 (CAN_MO77_EDATA3)
+
+
+#define CAN_MO77_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00199B0u)
+
+
+
+
+#define CAN_EMO77DATA4 (CAN_MO77_EDATA4)
+
+
+#define CAN_MO77_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00199B4u)
+
+
+
+
+#define CAN_EMO77DATA5 (CAN_MO77_EDATA5)
+
+
+#define CAN_MO77_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00199B8u)
+
+
+
+
+#define CAN_EMO77DATA6 (CAN_MO77_EDATA6)
+
+
+#define CAN_MO77_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00199A0u)
+
+
+
+
+#define CAN_MOFCR77 (CAN_MO77_FCR)
+
+
+#define CAN_MO77_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00199A4u)
+
+
+
+
+#define CAN_MOFGPR77 (CAN_MO77_FGPR)
+
+
+#define CAN_MO77_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00199A8u)
+
+
+
+
+#define CAN_MOIPR77 (CAN_MO77_IPR)
+
+
+#define CAN_MO77_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00199BCu)
+
+
+
+
+#define CAN_MOSTAT77 (CAN_MO77_STAT)
+
+
+#define CAN_MO78_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00199CCu)
+
+
+
+
+#define CAN_MOAMR78 (CAN_MO78_AMR)
+
+
+#define CAN_MO78_AR (*(volatile Ifx_CAN_MO_AR*)0xF00199D8u)
+
+
+
+
+#define CAN_MOAR78 (CAN_MO78_AR)
+
+
+#define CAN_MO78_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00199DCu)
+
+
+
+
+#define CAN_MOCTR78 (CAN_MO78_CTR)
+
+
+#define CAN_MO78_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00199D4u)
+
+
+
+
+#define CAN_MODATAH78 (CAN_MO78_DATAH)
+
+
+#define CAN_MO78_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00199D0u)
+
+
+
+
+#define CAN_MODATAL78 (CAN_MO78_DATAL)
+
+
+#define CAN_MO78_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00199C0u)
+
+
+
+
+#define CAN_EMO78DATA0 (CAN_MO78_EDATA0)
+
+
+#define CAN_MO78_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00199C4u)
+
+
+
+
+#define CAN_EMO78DATA1 (CAN_MO78_EDATA1)
+
+
+#define CAN_MO78_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00199C8u)
+
+
+
+
+#define CAN_EMO78DATA2 (CAN_MO78_EDATA2)
+
+
+#define CAN_MO78_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00199CCu)
+
+
+
+
+#define CAN_EMO78DATA3 (CAN_MO78_EDATA3)
+
+
+#define CAN_MO78_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00199D0u)
+
+
+
+
+#define CAN_EMO78DATA4 (CAN_MO78_EDATA4)
+
+
+#define CAN_MO78_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00199D4u)
+
+
+
+
+#define CAN_EMO78DATA5 (CAN_MO78_EDATA5)
+
+
+#define CAN_MO78_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00199D8u)
+
+
+
+
+#define CAN_EMO78DATA6 (CAN_MO78_EDATA6)
+
+
+#define CAN_MO78_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00199C0u)
+
+
+
+
+#define CAN_MOFCR78 (CAN_MO78_FCR)
+
+
+#define CAN_MO78_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00199C4u)
+
+
+
+
+#define CAN_MOFGPR78 (CAN_MO78_FGPR)
+
+
+#define CAN_MO78_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00199C8u)
+
+
+
+
+#define CAN_MOIPR78 (CAN_MO78_IPR)
+
+
+#define CAN_MO78_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00199DCu)
+
+
+
+
+#define CAN_MOSTAT78 (CAN_MO78_STAT)
+
+
+#define CAN_MO79_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00199ECu)
+
+
+
+
+#define CAN_MOAMR79 (CAN_MO79_AMR)
+
+
+#define CAN_MO79_AR (*(volatile Ifx_CAN_MO_AR*)0xF00199F8u)
+
+
+
+
+#define CAN_MOAR79 (CAN_MO79_AR)
+
+
+#define CAN_MO79_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00199FCu)
+
+
+
+
+#define CAN_MOCTR79 (CAN_MO79_CTR)
+
+
+#define CAN_MO79_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00199F4u)
+
+
+
+
+#define CAN_MODATAH79 (CAN_MO79_DATAH)
+
+
+#define CAN_MO79_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00199F0u)
+
+
+
+
+#define CAN_MODATAL79 (CAN_MO79_DATAL)
+
+
+#define CAN_MO79_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00199E0u)
+
+
+
+
+#define CAN_EMO79DATA0 (CAN_MO79_EDATA0)
+
+
+#define CAN_MO79_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00199E4u)
+
+
+
+
+#define CAN_EMO79DATA1 (CAN_MO79_EDATA1)
+
+
+#define CAN_MO79_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00199E8u)
+
+
+
+
+#define CAN_EMO79DATA2 (CAN_MO79_EDATA2)
+
+
+#define CAN_MO79_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00199ECu)
+
+
+
+
+#define CAN_EMO79DATA3 (CAN_MO79_EDATA3)
+
+
+#define CAN_MO79_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00199F0u)
+
+
+
+
+#define CAN_EMO79DATA4 (CAN_MO79_EDATA4)
+
+
+#define CAN_MO79_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00199F4u)
+
+
+
+
+#define CAN_EMO79DATA5 (CAN_MO79_EDATA5)
+
+
+#define CAN_MO79_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00199F8u)
+
+
+
+
+#define CAN_EMO79DATA6 (CAN_MO79_EDATA6)
+
+
+#define CAN_MO79_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00199E0u)
+
+
+
+
+#define CAN_MOFCR79 (CAN_MO79_FCR)
+
+
+#define CAN_MO79_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00199E4u)
+
+
+
+
+#define CAN_MOFGPR79 (CAN_MO79_FGPR)
+
+
+#define CAN_MO79_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00199E8u)
+
+
+
+
+#define CAN_MOIPR79 (CAN_MO79_IPR)
+
+
+#define CAN_MO79_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00199FCu)
+
+
+
+
+#define CAN_MOSTAT79 (CAN_MO79_STAT)
+
+
+#define CAN_MO7_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF00190ECu)
+
+
+
+
+#define CAN_MOAMR7 (CAN_MO7_AMR)
+
+
+#define CAN_MO7_AR (*(volatile Ifx_CAN_MO_AR*)0xF00190F8u)
+
+
+
+
+#define CAN_MOAR7 (CAN_MO7_AR)
+
+
+#define CAN_MO7_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF00190FCu)
+
+
+
+
+#define CAN_MOCTR7 (CAN_MO7_CTR)
+
+
+#define CAN_MO7_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF00190F4u)
+
+
+
+
+#define CAN_MODATAH7 (CAN_MO7_DATAH)
+
+
+#define CAN_MO7_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF00190F0u)
+
+
+
+
+#define CAN_MODATAL7 (CAN_MO7_DATAL)
+
+
+#define CAN_MO7_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF00190E0u)
+
+
+
+
+#define CAN_EMO7DATA0 (CAN_MO7_EDATA0)
+
+
+#define CAN_MO7_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF00190E4u)
+
+
+
+
+#define CAN_EMO7DATA1 (CAN_MO7_EDATA1)
+
+
+#define CAN_MO7_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF00190E8u)
+
+
+
+
+#define CAN_EMO7DATA2 (CAN_MO7_EDATA2)
+
+
+#define CAN_MO7_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF00190ECu)
+
+
+
+
+#define CAN_EMO7DATA3 (CAN_MO7_EDATA3)
+
+
+#define CAN_MO7_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF00190F0u)
+
+
+
+
+#define CAN_EMO7DATA4 (CAN_MO7_EDATA4)
+
+
+#define CAN_MO7_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF00190F4u)
+
+
+
+
+#define CAN_EMO7DATA5 (CAN_MO7_EDATA5)
+
+
+#define CAN_MO7_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF00190F8u)
+
+
+
+
+#define CAN_EMO7DATA6 (CAN_MO7_EDATA6)
+
+
+#define CAN_MO7_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF00190E0u)
+
+
+
+
+#define CAN_MOFCR7 (CAN_MO7_FCR)
+
+
+#define CAN_MO7_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF00190E4u)
+
+
+
+
+#define CAN_MOFGPR7 (CAN_MO7_FGPR)
+
+
+#define CAN_MO7_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF00190E8u)
+
+
+
+
+#define CAN_MOIPR7 (CAN_MO7_IPR)
+
+
+#define CAN_MO7_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF00190FCu)
+
+
+
+
+#define CAN_MOSTAT7 (CAN_MO7_STAT)
+
+
+#define CAN_MO80_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019A0Cu)
+
+
+
+
+#define CAN_MOAMR80 (CAN_MO80_AMR)
+
+
+#define CAN_MO80_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019A18u)
+
+
+
+
+#define CAN_MOAR80 (CAN_MO80_AR)
+
+
+#define CAN_MO80_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019A1Cu)
+
+
+
+
+#define CAN_MOCTR80 (CAN_MO80_CTR)
+
+
+#define CAN_MO80_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019A14u)
+
+
+
+
+#define CAN_MODATAH80 (CAN_MO80_DATAH)
+
+
+#define CAN_MO80_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019A10u)
+
+
+
+
+#define CAN_MODATAL80 (CAN_MO80_DATAL)
+
+
+#define CAN_MO80_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019A00u)
+
+
+
+
+#define CAN_EMO80DATA0 (CAN_MO80_EDATA0)
+
+
+#define CAN_MO80_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019A04u)
+
+
+
+
+#define CAN_EMO80DATA1 (CAN_MO80_EDATA1)
+
+
+#define CAN_MO80_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019A08u)
+
+
+
+
+#define CAN_EMO80DATA2 (CAN_MO80_EDATA2)
+
+
+#define CAN_MO80_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019A0Cu)
+
+
+
+
+#define CAN_EMO80DATA3 (CAN_MO80_EDATA3)
+
+
+#define CAN_MO80_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019A10u)
+
+
+
+
+#define CAN_EMO80DATA4 (CAN_MO80_EDATA4)
+
+
+#define CAN_MO80_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019A14u)
+
+
+
+
+#define CAN_EMO80DATA5 (CAN_MO80_EDATA5)
+
+
+#define CAN_MO80_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019A18u)
+
+
+
+
+#define CAN_EMO80DATA6 (CAN_MO80_EDATA6)
+
+
+#define CAN_MO80_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019A00u)
+
+
+
+
+#define CAN_MOFCR80 (CAN_MO80_FCR)
+
+
+#define CAN_MO80_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019A04u)
+
+
+
+
+#define CAN_MOFGPR80 (CAN_MO80_FGPR)
+
+
+#define CAN_MO80_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019A08u)
+
+
+
+
+#define CAN_MOIPR80 (CAN_MO80_IPR)
+
+
+#define CAN_MO80_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019A1Cu)
+
+
+
+
+#define CAN_MOSTAT80 (CAN_MO80_STAT)
+
+
+#define CAN_MO81_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019A2Cu)
+
+
+
+
+#define CAN_MOAMR81 (CAN_MO81_AMR)
+
+
+#define CAN_MO81_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019A38u)
+
+
+
+
+#define CAN_MOAR81 (CAN_MO81_AR)
+
+
+#define CAN_MO81_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019A3Cu)
+
+
+
+
+#define CAN_MOCTR81 (CAN_MO81_CTR)
+
+
+#define CAN_MO81_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019A34u)
+
+
+
+
+#define CAN_MODATAH81 (CAN_MO81_DATAH)
+
+
+#define CAN_MO81_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019A30u)
+
+
+
+
+#define CAN_MODATAL81 (CAN_MO81_DATAL)
+
+
+#define CAN_MO81_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019A20u)
+
+
+
+
+#define CAN_EMO81DATA0 (CAN_MO81_EDATA0)
+
+
+#define CAN_MO81_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019A24u)
+
+
+
+
+#define CAN_EMO81DATA1 (CAN_MO81_EDATA1)
+
+
+#define CAN_MO81_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019A28u)
+
+
+
+
+#define CAN_EMO81DATA2 (CAN_MO81_EDATA2)
+
+
+#define CAN_MO81_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019A2Cu)
+
+
+
+
+#define CAN_EMO81DATA3 (CAN_MO81_EDATA3)
+
+
+#define CAN_MO81_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019A30u)
+
+
+
+
+#define CAN_EMO81DATA4 (CAN_MO81_EDATA4)
+
+
+#define CAN_MO81_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019A34u)
+
+
+
+
+#define CAN_EMO81DATA5 (CAN_MO81_EDATA5)
+
+
+#define CAN_MO81_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019A38u)
+
+
+
+
+#define CAN_EMO81DATA6 (CAN_MO81_EDATA6)
+
+
+#define CAN_MO81_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019A20u)
+
+
+
+
+#define CAN_MOFCR81 (CAN_MO81_FCR)
+
+
+#define CAN_MO81_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019A24u)
+
+
+
+
+#define CAN_MOFGPR81 (CAN_MO81_FGPR)
+
+
+#define CAN_MO81_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019A28u)
+
+
+
+
+#define CAN_MOIPR81 (CAN_MO81_IPR)
+
+
+#define CAN_MO81_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019A3Cu)
+
+
+
+
+#define CAN_MOSTAT81 (CAN_MO81_STAT)
+
+
+#define CAN_MO82_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019A4Cu)
+
+
+
+
+#define CAN_MOAMR82 (CAN_MO82_AMR)
+
+
+#define CAN_MO82_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019A58u)
+
+
+
+
+#define CAN_MOAR82 (CAN_MO82_AR)
+
+
+#define CAN_MO82_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019A5Cu)
+
+
+
+
+#define CAN_MOCTR82 (CAN_MO82_CTR)
+
+
+#define CAN_MO82_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019A54u)
+
+
+
+
+#define CAN_MODATAH82 (CAN_MO82_DATAH)
+
+
+#define CAN_MO82_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019A50u)
+
+
+
+
+#define CAN_MODATAL82 (CAN_MO82_DATAL)
+
+
+#define CAN_MO82_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019A40u)
+
+
+
+
+#define CAN_EMO82DATA0 (CAN_MO82_EDATA0)
+
+
+#define CAN_MO82_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019A44u)
+
+
+
+
+#define CAN_EMO82DATA1 (CAN_MO82_EDATA1)
+
+
+#define CAN_MO82_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019A48u)
+
+
+
+
+#define CAN_EMO82DATA2 (CAN_MO82_EDATA2)
+
+
+#define CAN_MO82_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019A4Cu)
+
+
+
+
+#define CAN_EMO82DATA3 (CAN_MO82_EDATA3)
+
+
+#define CAN_MO82_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019A50u)
+
+
+
+
+#define CAN_EMO82DATA4 (CAN_MO82_EDATA4)
+
+
+#define CAN_MO82_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019A54u)
+
+
+
+
+#define CAN_EMO82DATA5 (CAN_MO82_EDATA5)
+
+
+#define CAN_MO82_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019A58u)
+
+
+
+
+#define CAN_EMO82DATA6 (CAN_MO82_EDATA6)
+
+
+#define CAN_MO82_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019A40u)
+
+
+
+
+#define CAN_MOFCR82 (CAN_MO82_FCR)
+
+
+#define CAN_MO82_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019A44u)
+
+
+
+
+#define CAN_MOFGPR82 (CAN_MO82_FGPR)
+
+
+#define CAN_MO82_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019A48u)
+
+
+
+
+#define CAN_MOIPR82 (CAN_MO82_IPR)
+
+
+#define CAN_MO82_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019A5Cu)
+
+
+
+
+#define CAN_MOSTAT82 (CAN_MO82_STAT)
+
+
+#define CAN_MO83_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019A6Cu)
+
+
+
+
+#define CAN_MOAMR83 (CAN_MO83_AMR)
+
+
+#define CAN_MO83_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019A78u)
+
+
+
+
+#define CAN_MOAR83 (CAN_MO83_AR)
+
+
+#define CAN_MO83_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019A7Cu)
+
+
+
+
+#define CAN_MOCTR83 (CAN_MO83_CTR)
+
+
+#define CAN_MO83_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019A74u)
+
+
+
+
+#define CAN_MODATAH83 (CAN_MO83_DATAH)
+
+
+#define CAN_MO83_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019A70u)
+
+
+
+
+#define CAN_MODATAL83 (CAN_MO83_DATAL)
+
+
+#define CAN_MO83_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019A60u)
+
+
+
+
+#define CAN_EMO83DATA0 (CAN_MO83_EDATA0)
+
+
+#define CAN_MO83_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019A64u)
+
+
+
+
+#define CAN_EMO83DATA1 (CAN_MO83_EDATA1)
+
+
+#define CAN_MO83_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019A68u)
+
+
+
+
+#define CAN_EMO83DATA2 (CAN_MO83_EDATA2)
+
+
+#define CAN_MO83_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019A6Cu)
+
+
+
+
+#define CAN_EMO83DATA3 (CAN_MO83_EDATA3)
+
+
+#define CAN_MO83_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019A70u)
+
+
+
+
+#define CAN_EMO83DATA4 (CAN_MO83_EDATA4)
+
+
+#define CAN_MO83_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019A74u)
+
+
+
+
+#define CAN_EMO83DATA5 (CAN_MO83_EDATA5)
+
+
+#define CAN_MO83_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019A78u)
+
+
+
+
+#define CAN_EMO83DATA6 (CAN_MO83_EDATA6)
+
+
+#define CAN_MO83_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019A60u)
+
+
+
+
+#define CAN_MOFCR83 (CAN_MO83_FCR)
+
+
+#define CAN_MO83_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019A64u)
+
+
+
+
+#define CAN_MOFGPR83 (CAN_MO83_FGPR)
+
+
+#define CAN_MO83_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019A68u)
+
+
+
+
+#define CAN_MOIPR83 (CAN_MO83_IPR)
+
+
+#define CAN_MO83_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019A7Cu)
+
+
+
+
+#define CAN_MOSTAT83 (CAN_MO83_STAT)
+
+
+#define CAN_MO84_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019A8Cu)
+
+
+
+
+#define CAN_MOAMR84 (CAN_MO84_AMR)
+
+
+#define CAN_MO84_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019A98u)
+
+
+
+
+#define CAN_MOAR84 (CAN_MO84_AR)
+
+
+#define CAN_MO84_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019A9Cu)
+
+
+
+
+#define CAN_MOCTR84 (CAN_MO84_CTR)
+
+
+#define CAN_MO84_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019A94u)
+
+
+
+
+#define CAN_MODATAH84 (CAN_MO84_DATAH)
+
+
+#define CAN_MO84_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019A90u)
+
+
+
+
+#define CAN_MODATAL84 (CAN_MO84_DATAL)
+
+
+#define CAN_MO84_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019A80u)
+
+
+
+
+#define CAN_EMO84DATA0 (CAN_MO84_EDATA0)
+
+
+#define CAN_MO84_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019A84u)
+
+
+
+
+#define CAN_EMO84DATA1 (CAN_MO84_EDATA1)
+
+
+#define CAN_MO84_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019A88u)
+
+
+
+
+#define CAN_EMO84DATA2 (CAN_MO84_EDATA2)
+
+
+#define CAN_MO84_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019A8Cu)
+
+
+
+
+#define CAN_EMO84DATA3 (CAN_MO84_EDATA3)
+
+
+#define CAN_MO84_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019A90u)
+
+
+
+
+#define CAN_EMO84DATA4 (CAN_MO84_EDATA4)
+
+
+#define CAN_MO84_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019A94u)
+
+
+
+
+#define CAN_EMO84DATA5 (CAN_MO84_EDATA5)
+
+
+#define CAN_MO84_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019A98u)
+
+
+
+
+#define CAN_EMO84DATA6 (CAN_MO84_EDATA6)
+
+
+#define CAN_MO84_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019A80u)
+
+
+
+
+#define CAN_MOFCR84 (CAN_MO84_FCR)
+
+
+#define CAN_MO84_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019A84u)
+
+
+
+
+#define CAN_MOFGPR84 (CAN_MO84_FGPR)
+
+
+#define CAN_MO84_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019A88u)
+
+
+
+
+#define CAN_MOIPR84 (CAN_MO84_IPR)
+
+
+#define CAN_MO84_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019A9Cu)
+
+
+
+
+#define CAN_MOSTAT84 (CAN_MO84_STAT)
+
+
+#define CAN_MO85_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019AACu)
+
+
+
+
+#define CAN_MOAMR85 (CAN_MO85_AMR)
+
+
+#define CAN_MO85_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019AB8u)
+
+
+
+
+#define CAN_MOAR85 (CAN_MO85_AR)
+
+
+#define CAN_MO85_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019ABCu)
+
+
+
+
+#define CAN_MOCTR85 (CAN_MO85_CTR)
+
+
+#define CAN_MO85_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019AB4u)
+
+
+
+
+#define CAN_MODATAH85 (CAN_MO85_DATAH)
+
+
+#define CAN_MO85_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019AB0u)
+
+
+
+
+#define CAN_MODATAL85 (CAN_MO85_DATAL)
+
+
+#define CAN_MO85_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019AA0u)
+
+
+
+
+#define CAN_EMO85DATA0 (CAN_MO85_EDATA0)
+
+
+#define CAN_MO85_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019AA4u)
+
+
+
+
+#define CAN_EMO85DATA1 (CAN_MO85_EDATA1)
+
+
+#define CAN_MO85_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019AA8u)
+
+
+
+
+#define CAN_EMO85DATA2 (CAN_MO85_EDATA2)
+
+
+#define CAN_MO85_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019AACu)
+
+
+
+
+#define CAN_EMO85DATA3 (CAN_MO85_EDATA3)
+
+
+#define CAN_MO85_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019AB0u)
+
+
+
+
+#define CAN_EMO85DATA4 (CAN_MO85_EDATA4)
+
+
+#define CAN_MO85_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019AB4u)
+
+
+
+
+#define CAN_EMO85DATA5 (CAN_MO85_EDATA5)
+
+
+#define CAN_MO85_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019AB8u)
+
+
+
+
+#define CAN_EMO85DATA6 (CAN_MO85_EDATA6)
+
+
+#define CAN_MO85_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019AA0u)
+
+
+
+
+#define CAN_MOFCR85 (CAN_MO85_FCR)
+
+
+#define CAN_MO85_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019AA4u)
+
+
+
+
+#define CAN_MOFGPR85 (CAN_MO85_FGPR)
+
+
+#define CAN_MO85_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019AA8u)
+
+
+
+
+#define CAN_MOIPR85 (CAN_MO85_IPR)
+
+
+#define CAN_MO85_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019ABCu)
+
+
+
+
+#define CAN_MOSTAT85 (CAN_MO85_STAT)
+
+
+#define CAN_MO86_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019ACCu)
+
+
+
+
+#define CAN_MOAMR86 (CAN_MO86_AMR)
+
+
+#define CAN_MO86_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019AD8u)
+
+
+
+
+#define CAN_MOAR86 (CAN_MO86_AR)
+
+
+#define CAN_MO86_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019ADCu)
+
+
+
+
+#define CAN_MOCTR86 (CAN_MO86_CTR)
+
+
+#define CAN_MO86_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019AD4u)
+
+
+
+
+#define CAN_MODATAH86 (CAN_MO86_DATAH)
+
+
+#define CAN_MO86_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019AD0u)
+
+
+
+
+#define CAN_MODATAL86 (CAN_MO86_DATAL)
+
+
+#define CAN_MO86_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019AC0u)
+
+
+
+
+#define CAN_EMO86DATA0 (CAN_MO86_EDATA0)
+
+
+#define CAN_MO86_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019AC4u)
+
+
+
+
+#define CAN_EMO86DATA1 (CAN_MO86_EDATA1)
+
+
+#define CAN_MO86_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019AC8u)
+
+
+
+
+#define CAN_EMO86DATA2 (CAN_MO86_EDATA2)
+
+
+#define CAN_MO86_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019ACCu)
+
+
+
+
+#define CAN_EMO86DATA3 (CAN_MO86_EDATA3)
+
+
+#define CAN_MO86_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019AD0u)
+
+
+
+
+#define CAN_EMO86DATA4 (CAN_MO86_EDATA4)
+
+
+#define CAN_MO86_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019AD4u)
+
+
+
+
+#define CAN_EMO86DATA5 (CAN_MO86_EDATA5)
+
+
+#define CAN_MO86_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019AD8u)
+
+
+
+
+#define CAN_EMO86DATA6 (CAN_MO86_EDATA6)
+
+
+#define CAN_MO86_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019AC0u)
+
+
+
+
+#define CAN_MOFCR86 (CAN_MO86_FCR)
+
+
+#define CAN_MO86_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019AC4u)
+
+
+
+
+#define CAN_MOFGPR86 (CAN_MO86_FGPR)
+
+
+#define CAN_MO86_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019AC8u)
+
+
+
+
+#define CAN_MOIPR86 (CAN_MO86_IPR)
+
+
+#define CAN_MO86_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019ADCu)
+
+
+
+
+#define CAN_MOSTAT86 (CAN_MO86_STAT)
+
+
+#define CAN_MO87_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019AECu)
+
+
+
+
+#define CAN_MOAMR87 (CAN_MO87_AMR)
+
+
+#define CAN_MO87_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019AF8u)
+
+
+
+
+#define CAN_MOAR87 (CAN_MO87_AR)
+
+
+#define CAN_MO87_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019AFCu)
+
+
+
+
+#define CAN_MOCTR87 (CAN_MO87_CTR)
+
+
+#define CAN_MO87_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019AF4u)
+
+
+
+
+#define CAN_MODATAH87 (CAN_MO87_DATAH)
+
+
+#define CAN_MO87_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019AF0u)
+
+
+
+
+#define CAN_MODATAL87 (CAN_MO87_DATAL)
+
+
+#define CAN_MO87_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019AE0u)
+
+
+
+
+#define CAN_EMO87DATA0 (CAN_MO87_EDATA0)
+
+
+#define CAN_MO87_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019AE4u)
+
+
+
+
+#define CAN_EMO87DATA1 (CAN_MO87_EDATA1)
+
+
+#define CAN_MO87_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019AE8u)
+
+
+
+
+#define CAN_EMO87DATA2 (CAN_MO87_EDATA2)
+
+
+#define CAN_MO87_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019AECu)
+
+
+
+
+#define CAN_EMO87DATA3 (CAN_MO87_EDATA3)
+
+
+#define CAN_MO87_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019AF0u)
+
+
+
+
+#define CAN_EMO87DATA4 (CAN_MO87_EDATA4)
+
+
+#define CAN_MO87_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019AF4u)
+
+
+
+
+#define CAN_EMO87DATA5 (CAN_MO87_EDATA5)
+
+
+#define CAN_MO87_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019AF8u)
+
+
+
+
+#define CAN_EMO87DATA6 (CAN_MO87_EDATA6)
+
+
+#define CAN_MO87_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019AE0u)
+
+
+
+
+#define CAN_MOFCR87 (CAN_MO87_FCR)
+
+
+#define CAN_MO87_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019AE4u)
+
+
+
+
+#define CAN_MOFGPR87 (CAN_MO87_FGPR)
+
+
+#define CAN_MO87_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019AE8u)
+
+
+
+
+#define CAN_MOIPR87 (CAN_MO87_IPR)
+
+
+#define CAN_MO87_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019AFCu)
+
+
+
+
+#define CAN_MOSTAT87 (CAN_MO87_STAT)
+
+
+#define CAN_MO88_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019B0Cu)
+
+
+
+
+#define CAN_MOAMR88 (CAN_MO88_AMR)
+
+
+#define CAN_MO88_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019B18u)
+
+
+
+
+#define CAN_MOAR88 (CAN_MO88_AR)
+
+
+#define CAN_MO88_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019B1Cu)
+
+
+
+
+#define CAN_MOCTR88 (CAN_MO88_CTR)
+
+
+#define CAN_MO88_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019B14u)
+
+
+
+
+#define CAN_MODATAH88 (CAN_MO88_DATAH)
+
+
+#define CAN_MO88_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019B10u)
+
+
+
+
+#define CAN_MODATAL88 (CAN_MO88_DATAL)
+
+
+#define CAN_MO88_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019B00u)
+
+
+
+
+#define CAN_EMO88DATA0 (CAN_MO88_EDATA0)
+
+
+#define CAN_MO88_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019B04u)
+
+
+
+
+#define CAN_EMO88DATA1 (CAN_MO88_EDATA1)
+
+
+#define CAN_MO88_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019B08u)
+
+
+
+
+#define CAN_EMO88DATA2 (CAN_MO88_EDATA2)
+
+
+#define CAN_MO88_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019B0Cu)
+
+
+
+
+#define CAN_EMO88DATA3 (CAN_MO88_EDATA3)
+
+
+#define CAN_MO88_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019B10u)
+
+
+
+
+#define CAN_EMO88DATA4 (CAN_MO88_EDATA4)
+
+
+#define CAN_MO88_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019B14u)
+
+
+
+
+#define CAN_EMO88DATA5 (CAN_MO88_EDATA5)
+
+
+#define CAN_MO88_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019B18u)
+
+
+
+
+#define CAN_EMO88DATA6 (CAN_MO88_EDATA6)
+
+
+#define CAN_MO88_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019B00u)
+
+
+
+
+#define CAN_MOFCR88 (CAN_MO88_FCR)
+
+
+#define CAN_MO88_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019B04u)
+
+
+
+
+#define CAN_MOFGPR88 (CAN_MO88_FGPR)
+
+
+#define CAN_MO88_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019B08u)
+
+
+
+
+#define CAN_MOIPR88 (CAN_MO88_IPR)
+
+
+#define CAN_MO88_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019B1Cu)
+
+
+
+
+#define CAN_MOSTAT88 (CAN_MO88_STAT)
+
+
+#define CAN_MO89_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019B2Cu)
+
+
+
+
+#define CAN_MOAMR89 (CAN_MO89_AMR)
+
+
+#define CAN_MO89_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019B38u)
+
+
+
+
+#define CAN_MOAR89 (CAN_MO89_AR)
+
+
+#define CAN_MO89_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019B3Cu)
+
+
+
+
+#define CAN_MOCTR89 (CAN_MO89_CTR)
+
+
+#define CAN_MO89_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019B34u)
+
+
+
+
+#define CAN_MODATAH89 (CAN_MO89_DATAH)
+
+
+#define CAN_MO89_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019B30u)
+
+
+
+
+#define CAN_MODATAL89 (CAN_MO89_DATAL)
+
+
+#define CAN_MO89_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019B20u)
+
+
+
+
+#define CAN_EMO89DATA0 (CAN_MO89_EDATA0)
+
+
+#define CAN_MO89_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019B24u)
+
+
+
+
+#define CAN_EMO89DATA1 (CAN_MO89_EDATA1)
+
+
+#define CAN_MO89_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019B28u)
+
+
+
+
+#define CAN_EMO89DATA2 (CAN_MO89_EDATA2)
+
+
+#define CAN_MO89_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019B2Cu)
+
+
+
+
+#define CAN_EMO89DATA3 (CAN_MO89_EDATA3)
+
+
+#define CAN_MO89_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019B30u)
+
+
+
+
+#define CAN_EMO89DATA4 (CAN_MO89_EDATA4)
+
+
+#define CAN_MO89_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019B34u)
+
+
+
+
+#define CAN_EMO89DATA5 (CAN_MO89_EDATA5)
+
+
+#define CAN_MO89_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019B38u)
+
+
+
+
+#define CAN_EMO89DATA6 (CAN_MO89_EDATA6)
+
+
+#define CAN_MO89_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019B20u)
+
+
+
+
+#define CAN_MOFCR89 (CAN_MO89_FCR)
+
+
+#define CAN_MO89_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019B24u)
+
+
+
+
+#define CAN_MOFGPR89 (CAN_MO89_FGPR)
+
+
+#define CAN_MO89_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019B28u)
+
+
+
+
+#define CAN_MOIPR89 (CAN_MO89_IPR)
+
+
+#define CAN_MO89_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019B3Cu)
+
+
+
+
+#define CAN_MOSTAT89 (CAN_MO89_STAT)
+
+
+#define CAN_MO8_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001910Cu)
+
+
+
+
+#define CAN_MOAMR8 (CAN_MO8_AMR)
+
+
+#define CAN_MO8_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019118u)
+
+
+
+
+#define CAN_MOAR8 (CAN_MO8_AR)
+
+
+#define CAN_MO8_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001911Cu)
+
+
+
+
+#define CAN_MOCTR8 (CAN_MO8_CTR)
+
+
+#define CAN_MO8_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019114u)
+
+
+
+
+#define CAN_MODATAH8 (CAN_MO8_DATAH)
+
+
+#define CAN_MO8_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019110u)
+
+
+
+
+#define CAN_MODATAL8 (CAN_MO8_DATAL)
+
+
+#define CAN_MO8_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019100u)
+
+
+
+
+#define CAN_EMO8DATA0 (CAN_MO8_EDATA0)
+
+
+#define CAN_MO8_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019104u)
+
+
+
+
+#define CAN_EMO8DATA1 (CAN_MO8_EDATA1)
+
+
+#define CAN_MO8_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019108u)
+
+
+
+
+#define CAN_EMO8DATA2 (CAN_MO8_EDATA2)
+
+
+#define CAN_MO8_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001910Cu)
+
+
+
+
+#define CAN_EMO8DATA3 (CAN_MO8_EDATA3)
+
+
+#define CAN_MO8_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019110u)
+
+
+
+
+#define CAN_EMO8DATA4 (CAN_MO8_EDATA4)
+
+
+#define CAN_MO8_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019114u)
+
+
+
+
+#define CAN_EMO8DATA5 (CAN_MO8_EDATA5)
+
+
+#define CAN_MO8_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019118u)
+
+
+
+
+#define CAN_EMO8DATA6 (CAN_MO8_EDATA6)
+
+
+#define CAN_MO8_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019100u)
+
+
+
+
+#define CAN_MOFCR8 (CAN_MO8_FCR)
+
+
+#define CAN_MO8_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019104u)
+
+
+
+
+#define CAN_MOFGPR8 (CAN_MO8_FGPR)
+
+
+#define CAN_MO8_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019108u)
+
+
+
+
+#define CAN_MOIPR8 (CAN_MO8_IPR)
+
+
+#define CAN_MO8_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001911Cu)
+
+
+
+
+#define CAN_MOSTAT8 (CAN_MO8_STAT)
+
+
+#define CAN_MO90_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019B4Cu)
+
+
+
+
+#define CAN_MOAMR90 (CAN_MO90_AMR)
+
+
+#define CAN_MO90_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019B58u)
+
+
+
+
+#define CAN_MOAR90 (CAN_MO90_AR)
+
+
+#define CAN_MO90_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019B5Cu)
+
+
+
+
+#define CAN_MOCTR90 (CAN_MO90_CTR)
+
+
+#define CAN_MO90_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019B54u)
+
+
+
+
+#define CAN_MODATAH90 (CAN_MO90_DATAH)
+
+
+#define CAN_MO90_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019B50u)
+
+
+
+
+#define CAN_MODATAL90 (CAN_MO90_DATAL)
+
+
+#define CAN_MO90_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019B40u)
+
+
+
+
+#define CAN_EMO90DATA0 (CAN_MO90_EDATA0)
+
+
+#define CAN_MO90_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019B44u)
+
+
+
+
+#define CAN_EMO90DATA1 (CAN_MO90_EDATA1)
+
+
+#define CAN_MO90_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019B48u)
+
+
+
+
+#define CAN_EMO90DATA2 (CAN_MO90_EDATA2)
+
+
+#define CAN_MO90_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019B4Cu)
+
+
+
+
+#define CAN_EMO90DATA3 (CAN_MO90_EDATA3)
+
+
+#define CAN_MO90_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019B50u)
+
+
+
+
+#define CAN_EMO90DATA4 (CAN_MO90_EDATA4)
+
+
+#define CAN_MO90_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019B54u)
+
+
+
+
+#define CAN_EMO90DATA5 (CAN_MO90_EDATA5)
+
+
+#define CAN_MO90_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019B58u)
+
+
+
+
+#define CAN_EMO90DATA6 (CAN_MO90_EDATA6)
+
+
+#define CAN_MO90_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019B40u)
+
+
+
+
+#define CAN_MOFCR90 (CAN_MO90_FCR)
+
+
+#define CAN_MO90_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019B44u)
+
+
+
+
+#define CAN_MOFGPR90 (CAN_MO90_FGPR)
+
+
+#define CAN_MO90_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019B48u)
+
+
+
+
+#define CAN_MOIPR90 (CAN_MO90_IPR)
+
+
+#define CAN_MO90_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019B5Cu)
+
+
+
+
+#define CAN_MOSTAT90 (CAN_MO90_STAT)
+
+
+#define CAN_MO91_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019B6Cu)
+
+
+
+
+#define CAN_MOAMR91 (CAN_MO91_AMR)
+
+
+#define CAN_MO91_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019B78u)
+
+
+
+
+#define CAN_MOAR91 (CAN_MO91_AR)
+
+
+#define CAN_MO91_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019B7Cu)
+
+
+
+
+#define CAN_MOCTR91 (CAN_MO91_CTR)
+
+
+#define CAN_MO91_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019B74u)
+
+
+
+
+#define CAN_MODATAH91 (CAN_MO91_DATAH)
+
+
+#define CAN_MO91_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019B70u)
+
+
+
+
+#define CAN_MODATAL91 (CAN_MO91_DATAL)
+
+
+#define CAN_MO91_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019B60u)
+
+
+
+
+#define CAN_EMO91DATA0 (CAN_MO91_EDATA0)
+
+
+#define CAN_MO91_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019B64u)
+
+
+
+
+#define CAN_EMO91DATA1 (CAN_MO91_EDATA1)
+
+
+#define CAN_MO91_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019B68u)
+
+
+
+
+#define CAN_EMO91DATA2 (CAN_MO91_EDATA2)
+
+
+#define CAN_MO91_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019B6Cu)
+
+
+
+
+#define CAN_EMO91DATA3 (CAN_MO91_EDATA3)
+
+
+#define CAN_MO91_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019B70u)
+
+
+
+
+#define CAN_EMO91DATA4 (CAN_MO91_EDATA4)
+
+
+#define CAN_MO91_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019B74u)
+
+
+
+
+#define CAN_EMO91DATA5 (CAN_MO91_EDATA5)
+
+
+#define CAN_MO91_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019B78u)
+
+
+
+
+#define CAN_EMO91DATA6 (CAN_MO91_EDATA6)
+
+
+#define CAN_MO91_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019B60u)
+
+
+
+
+#define CAN_MOFCR91 (CAN_MO91_FCR)
+
+
+#define CAN_MO91_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019B64u)
+
+
+
+
+#define CAN_MOFGPR91 (CAN_MO91_FGPR)
+
+
+#define CAN_MO91_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019B68u)
+
+
+
+
+#define CAN_MOIPR91 (CAN_MO91_IPR)
+
+
+#define CAN_MO91_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019B7Cu)
+
+
+
+
+#define CAN_MOSTAT91 (CAN_MO91_STAT)
+
+
+#define CAN_MO92_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019B8Cu)
+
+
+
+
+#define CAN_MOAMR92 (CAN_MO92_AMR)
+
+
+#define CAN_MO92_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019B98u)
+
+
+
+
+#define CAN_MOAR92 (CAN_MO92_AR)
+
+
+#define CAN_MO92_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019B9Cu)
+
+
+
+
+#define CAN_MOCTR92 (CAN_MO92_CTR)
+
+
+#define CAN_MO92_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019B94u)
+
+
+
+
+#define CAN_MODATAH92 (CAN_MO92_DATAH)
+
+
+#define CAN_MO92_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019B90u)
+
+
+
+
+#define CAN_MODATAL92 (CAN_MO92_DATAL)
+
+
+#define CAN_MO92_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019B80u)
+
+
+
+
+#define CAN_EMO92DATA0 (CAN_MO92_EDATA0)
+
+
+#define CAN_MO92_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019B84u)
+
+
+
+
+#define CAN_EMO92DATA1 (CAN_MO92_EDATA1)
+
+
+#define CAN_MO92_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019B88u)
+
+
+
+
+#define CAN_EMO92DATA2 (CAN_MO92_EDATA2)
+
+
+#define CAN_MO92_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019B8Cu)
+
+
+
+
+#define CAN_EMO92DATA3 (CAN_MO92_EDATA3)
+
+
+#define CAN_MO92_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019B90u)
+
+
+
+
+#define CAN_EMO92DATA4 (CAN_MO92_EDATA4)
+
+
+#define CAN_MO92_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019B94u)
+
+
+
+
+#define CAN_EMO92DATA5 (CAN_MO92_EDATA5)
+
+
+#define CAN_MO92_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019B98u)
+
+
+
+
+#define CAN_EMO92DATA6 (CAN_MO92_EDATA6)
+
+
+#define CAN_MO92_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019B80u)
+
+
+
+
+#define CAN_MOFCR92 (CAN_MO92_FCR)
+
+
+#define CAN_MO92_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019B84u)
+
+
+
+
+#define CAN_MOFGPR92 (CAN_MO92_FGPR)
+
+
+#define CAN_MO92_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019B88u)
+
+
+
+
+#define CAN_MOIPR92 (CAN_MO92_IPR)
+
+
+#define CAN_MO92_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019B9Cu)
+
+
+
+
+#define CAN_MOSTAT92 (CAN_MO92_STAT)
+
+
+#define CAN_MO93_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019BACu)
+
+
+
+
+#define CAN_MOAMR93 (CAN_MO93_AMR)
+
+
+#define CAN_MO93_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019BB8u)
+
+
+
+
+#define CAN_MOAR93 (CAN_MO93_AR)
+
+
+#define CAN_MO93_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019BBCu)
+
+
+
+
+#define CAN_MOCTR93 (CAN_MO93_CTR)
+
+
+#define CAN_MO93_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019BB4u)
+
+
+
+
+#define CAN_MODATAH93 (CAN_MO93_DATAH)
+
+
+#define CAN_MO93_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019BB0u)
+
+
+
+
+#define CAN_MODATAL93 (CAN_MO93_DATAL)
+
+
+#define CAN_MO93_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019BA0u)
+
+
+
+
+#define CAN_EMO93DATA0 (CAN_MO93_EDATA0)
+
+
+#define CAN_MO93_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019BA4u)
+
+
+
+
+#define CAN_EMO93DATA1 (CAN_MO93_EDATA1)
+
+
+#define CAN_MO93_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019BA8u)
+
+
+
+
+#define CAN_EMO93DATA2 (CAN_MO93_EDATA2)
+
+
+#define CAN_MO93_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019BACu)
+
+
+
+
+#define CAN_EMO93DATA3 (CAN_MO93_EDATA3)
+
+
+#define CAN_MO93_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019BB0u)
+
+
+
+
+#define CAN_EMO93DATA4 (CAN_MO93_EDATA4)
+
+
+#define CAN_MO93_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019BB4u)
+
+
+
+
+#define CAN_EMO93DATA5 (CAN_MO93_EDATA5)
+
+
+#define CAN_MO93_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019BB8u)
+
+
+
+
+#define CAN_EMO93DATA6 (CAN_MO93_EDATA6)
+
+
+#define CAN_MO93_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019BA0u)
+
+
+
+
+#define CAN_MOFCR93 (CAN_MO93_FCR)
+
+
+#define CAN_MO93_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019BA4u)
+
+
+
+
+#define CAN_MOFGPR93 (CAN_MO93_FGPR)
+
+
+#define CAN_MO93_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019BA8u)
+
+
+
+
+#define CAN_MOIPR93 (CAN_MO93_IPR)
+
+
+#define CAN_MO93_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019BBCu)
+
+
+
+
+#define CAN_MOSTAT93 (CAN_MO93_STAT)
+
+
+#define CAN_MO94_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019BCCu)
+
+
+
+
+#define CAN_MOAMR94 (CAN_MO94_AMR)
+
+
+#define CAN_MO94_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019BD8u)
+
+
+
+
+#define CAN_MOAR94 (CAN_MO94_AR)
+
+
+#define CAN_MO94_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019BDCu)
+
+
+
+
+#define CAN_MOCTR94 (CAN_MO94_CTR)
+
+
+#define CAN_MO94_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019BD4u)
+
+
+
+
+#define CAN_MODATAH94 (CAN_MO94_DATAH)
+
+
+#define CAN_MO94_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019BD0u)
+
+
+
+
+#define CAN_MODATAL94 (CAN_MO94_DATAL)
+
+
+#define CAN_MO94_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019BC0u)
+
+
+
+
+#define CAN_EMO94DATA0 (CAN_MO94_EDATA0)
+
+
+#define CAN_MO94_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019BC4u)
+
+
+
+
+#define CAN_EMO94DATA1 (CAN_MO94_EDATA1)
+
+
+#define CAN_MO94_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019BC8u)
+
+
+
+
+#define CAN_EMO94DATA2 (CAN_MO94_EDATA2)
+
+
+#define CAN_MO94_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019BCCu)
+
+
+
+
+#define CAN_EMO94DATA3 (CAN_MO94_EDATA3)
+
+
+#define CAN_MO94_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019BD0u)
+
+
+
+
+#define CAN_EMO94DATA4 (CAN_MO94_EDATA4)
+
+
+#define CAN_MO94_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019BD4u)
+
+
+
+
+#define CAN_EMO94DATA5 (CAN_MO94_EDATA5)
+
+
+#define CAN_MO94_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019BD8u)
+
+
+
+
+#define CAN_EMO94DATA6 (CAN_MO94_EDATA6)
+
+
+#define CAN_MO94_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019BC0u)
+
+
+
+
+#define CAN_MOFCR94 (CAN_MO94_FCR)
+
+
+#define CAN_MO94_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019BC4u)
+
+
+
+
+#define CAN_MOFGPR94 (CAN_MO94_FGPR)
+
+
+#define CAN_MO94_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019BC8u)
+
+
+
+
+#define CAN_MOIPR94 (CAN_MO94_IPR)
+
+
+#define CAN_MO94_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019BDCu)
+
+
+
+
+#define CAN_MOSTAT94 (CAN_MO94_STAT)
+
+
+#define CAN_MO95_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019BECu)
+
+
+
+
+#define CAN_MOAMR95 (CAN_MO95_AMR)
+
+
+#define CAN_MO95_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019BF8u)
+
+
+
+
+#define CAN_MOAR95 (CAN_MO95_AR)
+
+
+#define CAN_MO95_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019BFCu)
+
+
+
+
+#define CAN_MOCTR95 (CAN_MO95_CTR)
+
+
+#define CAN_MO95_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019BF4u)
+
+
+
+
+#define CAN_MODATAH95 (CAN_MO95_DATAH)
+
+
+#define CAN_MO95_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019BF0u)
+
+
+
+
+#define CAN_MODATAL95 (CAN_MO95_DATAL)
+
+
+#define CAN_MO95_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019BE0u)
+
+
+
+
+#define CAN_EMO95DATA0 (CAN_MO95_EDATA0)
+
+
+#define CAN_MO95_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019BE4u)
+
+
+
+
+#define CAN_EMO95DATA1 (CAN_MO95_EDATA1)
+
+
+#define CAN_MO95_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019BE8u)
+
+
+
+
+#define CAN_EMO95DATA2 (CAN_MO95_EDATA2)
+
+
+#define CAN_MO95_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019BECu)
+
+
+
+
+#define CAN_EMO95DATA3 (CAN_MO95_EDATA3)
+
+
+#define CAN_MO95_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019BF0u)
+
+
+
+
+#define CAN_EMO95DATA4 (CAN_MO95_EDATA4)
+
+
+#define CAN_MO95_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019BF4u)
+
+
+
+
+#define CAN_EMO95DATA5 (CAN_MO95_EDATA5)
+
+
+#define CAN_MO95_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019BF8u)
+
+
+
+
+#define CAN_EMO95DATA6 (CAN_MO95_EDATA6)
+
+
+#define CAN_MO95_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019BE0u)
+
+
+
+
+#define CAN_MOFCR95 (CAN_MO95_FCR)
+
+
+#define CAN_MO95_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019BE4u)
+
+
+
+
+#define CAN_MOFGPR95 (CAN_MO95_FGPR)
+
+
+#define CAN_MO95_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019BE8u)
+
+
+
+
+#define CAN_MOIPR95 (CAN_MO95_IPR)
+
+
+#define CAN_MO95_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019BFCu)
+
+
+
+
+#define CAN_MOSTAT95 (CAN_MO95_STAT)
+
+
+#define CAN_MO96_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019C0Cu)
+
+
+
+
+#define CAN_MOAMR96 (CAN_MO96_AMR)
+
+
+#define CAN_MO96_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019C18u)
+
+
+
+
+#define CAN_MOAR96 (CAN_MO96_AR)
+
+
+#define CAN_MO96_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019C1Cu)
+
+
+
+
+#define CAN_MOCTR96 (CAN_MO96_CTR)
+
+
+#define CAN_MO96_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019C14u)
+
+
+
+
+#define CAN_MODATAH96 (CAN_MO96_DATAH)
+
+
+#define CAN_MO96_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019C10u)
+
+
+
+
+#define CAN_MODATAL96 (CAN_MO96_DATAL)
+
+
+#define CAN_MO96_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019C00u)
+
+
+
+
+#define CAN_EMO96DATA0 (CAN_MO96_EDATA0)
+
+
+#define CAN_MO96_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019C04u)
+
+
+
+
+#define CAN_EMO96DATA1 (CAN_MO96_EDATA1)
+
+
+#define CAN_MO96_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019C08u)
+
+
+
+
+#define CAN_EMO96DATA2 (CAN_MO96_EDATA2)
+
+
+#define CAN_MO96_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019C0Cu)
+
+
+
+
+#define CAN_EMO96DATA3 (CAN_MO96_EDATA3)
+
+
+#define CAN_MO96_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019C10u)
+
+
+
+
+#define CAN_EMO96DATA4 (CAN_MO96_EDATA4)
+
+
+#define CAN_MO96_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019C14u)
+
+
+
+
+#define CAN_EMO96DATA5 (CAN_MO96_EDATA5)
+
+
+#define CAN_MO96_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019C18u)
+
+
+
+
+#define CAN_EMO96DATA6 (CAN_MO96_EDATA6)
+
+
+#define CAN_MO96_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019C00u)
+
+
+
+
+#define CAN_MOFCR96 (CAN_MO96_FCR)
+
+
+#define CAN_MO96_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019C04u)
+
+
+
+
+#define CAN_MOFGPR96 (CAN_MO96_FGPR)
+
+
+#define CAN_MO96_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019C08u)
+
+
+
+
+#define CAN_MOIPR96 (CAN_MO96_IPR)
+
+
+#define CAN_MO96_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019C1Cu)
+
+
+
+
+#define CAN_MOSTAT96 (CAN_MO96_STAT)
+
+
+#define CAN_MO97_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019C2Cu)
+
+
+
+
+#define CAN_MOAMR97 (CAN_MO97_AMR)
+
+
+#define CAN_MO97_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019C38u)
+
+
+
+
+#define CAN_MOAR97 (CAN_MO97_AR)
+
+
+#define CAN_MO97_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019C3Cu)
+
+
+
+
+#define CAN_MOCTR97 (CAN_MO97_CTR)
+
+
+#define CAN_MO97_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019C34u)
+
+
+
+
+#define CAN_MODATAH97 (CAN_MO97_DATAH)
+
+
+#define CAN_MO97_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019C30u)
+
+
+
+
+#define CAN_MODATAL97 (CAN_MO97_DATAL)
+
+
+#define CAN_MO97_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019C20u)
+
+
+
+
+#define CAN_EMO97DATA0 (CAN_MO97_EDATA0)
+
+
+#define CAN_MO97_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019C24u)
+
+
+
+
+#define CAN_EMO97DATA1 (CAN_MO97_EDATA1)
+
+
+#define CAN_MO97_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019C28u)
+
+
+
+
+#define CAN_EMO97DATA2 (CAN_MO97_EDATA2)
+
+
+#define CAN_MO97_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019C2Cu)
+
+
+
+
+#define CAN_EMO97DATA3 (CAN_MO97_EDATA3)
+
+
+#define CAN_MO97_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019C30u)
+
+
+
+
+#define CAN_EMO97DATA4 (CAN_MO97_EDATA4)
+
+
+#define CAN_MO97_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019C34u)
+
+
+
+
+#define CAN_EMO97DATA5 (CAN_MO97_EDATA5)
+
+
+#define CAN_MO97_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019C38u)
+
+
+
+
+#define CAN_EMO97DATA6 (CAN_MO97_EDATA6)
+
+
+#define CAN_MO97_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019C20u)
+
+
+
+
+#define CAN_MOFCR97 (CAN_MO97_FCR)
+
+
+#define CAN_MO97_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019C24u)
+
+
+
+
+#define CAN_MOFGPR97 (CAN_MO97_FGPR)
+
+
+#define CAN_MO97_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019C28u)
+
+
+
+
+#define CAN_MOIPR97 (CAN_MO97_IPR)
+
+
+#define CAN_MO97_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019C3Cu)
+
+
+
+
+#define CAN_MOSTAT97 (CAN_MO97_STAT)
+
+
+#define CAN_MO98_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019C4Cu)
+
+
+
+
+#define CAN_MOAMR98 (CAN_MO98_AMR)
+
+
+#define CAN_MO98_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019C58u)
+
+
+
+
+#define CAN_MOAR98 (CAN_MO98_AR)
+
+
+#define CAN_MO98_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019C5Cu)
+
+
+
+
+#define CAN_MOCTR98 (CAN_MO98_CTR)
+
+
+#define CAN_MO98_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019C54u)
+
+
+
+
+#define CAN_MODATAH98 (CAN_MO98_DATAH)
+
+
+#define CAN_MO98_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019C50u)
+
+
+
+
+#define CAN_MODATAL98 (CAN_MO98_DATAL)
+
+
+#define CAN_MO98_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019C40u)
+
+
+
+
+#define CAN_EMO98DATA0 (CAN_MO98_EDATA0)
+
+
+#define CAN_MO98_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019C44u)
+
+
+
+
+#define CAN_EMO98DATA1 (CAN_MO98_EDATA1)
+
+
+#define CAN_MO98_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019C48u)
+
+
+
+
+#define CAN_EMO98DATA2 (CAN_MO98_EDATA2)
+
+
+#define CAN_MO98_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019C4Cu)
+
+
+
+
+#define CAN_EMO98DATA3 (CAN_MO98_EDATA3)
+
+
+#define CAN_MO98_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019C50u)
+
+
+
+
+#define CAN_EMO98DATA4 (CAN_MO98_EDATA4)
+
+
+#define CAN_MO98_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019C54u)
+
+
+
+
+#define CAN_EMO98DATA5 (CAN_MO98_EDATA5)
+
+
+#define CAN_MO98_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019C58u)
+
+
+
+
+#define CAN_EMO98DATA6 (CAN_MO98_EDATA6)
+
+
+#define CAN_MO98_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019C40u)
+
+
+
+
+#define CAN_MOFCR98 (CAN_MO98_FCR)
+
+
+#define CAN_MO98_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019C44u)
+
+
+
+
+#define CAN_MOFGPR98 (CAN_MO98_FGPR)
+
+
+#define CAN_MO98_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019C48u)
+
+
+
+
+#define CAN_MOIPR98 (CAN_MO98_IPR)
+
+
+#define CAN_MO98_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019C5Cu)
+
+
+
+
+#define CAN_MOSTAT98 (CAN_MO98_STAT)
+
+
+#define CAN_MO99_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF0019C6Cu)
+
+
+
+
+#define CAN_MOAMR99 (CAN_MO99_AMR)
+
+
+#define CAN_MO99_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019C78u)
+
+
+
+
+#define CAN_MOAR99 (CAN_MO99_AR)
+
+
+#define CAN_MO99_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF0019C7Cu)
+
+
+
+
+#define CAN_MOCTR99 (CAN_MO99_CTR)
+
+
+#define CAN_MO99_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019C74u)
+
+
+
+
+#define CAN_MODATAH99 (CAN_MO99_DATAH)
+
+
+#define CAN_MO99_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019C70u)
+
+
+
+
+#define CAN_MODATAL99 (CAN_MO99_DATAL)
+
+
+#define CAN_MO99_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019C60u)
+
+
+
+
+#define CAN_EMO99DATA0 (CAN_MO99_EDATA0)
+
+
+#define CAN_MO99_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019C64u)
+
+
+
+
+#define CAN_EMO99DATA1 (CAN_MO99_EDATA1)
+
+
+#define CAN_MO99_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019C68u)
+
+
+
+
+#define CAN_EMO99DATA2 (CAN_MO99_EDATA2)
+
+
+#define CAN_MO99_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF0019C6Cu)
+
+
+
+
+#define CAN_EMO99DATA3 (CAN_MO99_EDATA3)
+
+
+#define CAN_MO99_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019C70u)
+
+
+
+
+#define CAN_EMO99DATA4 (CAN_MO99_EDATA4)
+
+
+#define CAN_MO99_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019C74u)
+
+
+
+
+#define CAN_EMO99DATA5 (CAN_MO99_EDATA5)
+
+
+#define CAN_MO99_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019C78u)
+
+
+
+
+#define CAN_EMO99DATA6 (CAN_MO99_EDATA6)
+
+
+#define CAN_MO99_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019C60u)
+
+
+
+
+#define CAN_MOFCR99 (CAN_MO99_FCR)
+
+
+#define CAN_MO99_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019C64u)
+
+
+
+
+#define CAN_MOFGPR99 (CAN_MO99_FGPR)
+
+
+#define CAN_MO99_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019C68u)
+
+
+
+
+#define CAN_MOIPR99 (CAN_MO99_IPR)
+
+
+#define CAN_MO99_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF0019C7Cu)
+
+
+
+
+#define CAN_MOSTAT99 (CAN_MO99_STAT)
+
+
+#define CAN_MO9_AMR (*(volatile Ifx_CAN_MO_AMR*)0xF001912Cu)
+
+
+
+
+#define CAN_MOAMR9 (CAN_MO9_AMR)
+
+
+#define CAN_MO9_AR (*(volatile Ifx_CAN_MO_AR*)0xF0019138u)
+
+
+
+
+#define CAN_MOAR9 (CAN_MO9_AR)
+
+
+#define CAN_MO9_CTR (*(volatile Ifx_CAN_MO_CTR*)0xF001913Cu)
+
+
+
+
+#define CAN_MOCTR9 (CAN_MO9_CTR)
+
+
+#define CAN_MO9_DATAH (*(volatile Ifx_CAN_MO_DATAH*)0xF0019134u)
+
+
+
+
+#define CAN_MODATAH9 (CAN_MO9_DATAH)
+
+
+#define CAN_MO9_DATAL (*(volatile Ifx_CAN_MO_DATAL*)0xF0019130u)
+
+
+
+
+#define CAN_MODATAL9 (CAN_MO9_DATAL)
+
+
+#define CAN_MO9_EDATA0 (*(volatile Ifx_CAN_MO_EDATA0*)0xF0019120u)
+
+
+
+
+#define CAN_EMO9DATA0 (CAN_MO9_EDATA0)
+
+
+#define CAN_MO9_EDATA1 (*(volatile Ifx_CAN_MO_EDATA1*)0xF0019124u)
+
+
+
+
+#define CAN_EMO9DATA1 (CAN_MO9_EDATA1)
+
+
+#define CAN_MO9_EDATA2 (*(volatile Ifx_CAN_MO_EDATA2*)0xF0019128u)
+
+
+
+
+#define CAN_EMO9DATA2 (CAN_MO9_EDATA2)
+
+
+#define CAN_MO9_EDATA3 (*(volatile Ifx_CAN_MO_EDATA3*)0xF001912Cu)
+
+
+
+
+#define CAN_EMO9DATA3 (CAN_MO9_EDATA3)
+
+
+#define CAN_MO9_EDATA4 (*(volatile Ifx_CAN_MO_EDATA4*)0xF0019130u)
+
+
+
+
+#define CAN_EMO9DATA4 (CAN_MO9_EDATA4)
+
+
+#define CAN_MO9_EDATA5 (*(volatile Ifx_CAN_MO_EDATA5*)0xF0019134u)
+
+
+
+
+#define CAN_EMO9DATA5 (CAN_MO9_EDATA5)
+
+
+#define CAN_MO9_EDATA6 (*(volatile Ifx_CAN_MO_EDATA6*)0xF0019138u)
+
+
+
+
+#define CAN_EMO9DATA6 (CAN_MO9_EDATA6)
+
+
+#define CAN_MO9_FCR (*(volatile Ifx_CAN_MO_FCR*)0xF0019120u)
+
+
+
+
+#define CAN_MOFCR9 (CAN_MO9_FCR)
+
+
+#define CAN_MO9_FGPR (*(volatile Ifx_CAN_MO_FGPR*)0xF0019124u)
+
+
+
+
+#define CAN_MOFGPR9 (CAN_MO9_FGPR)
+
+
+#define CAN_MO9_IPR (*(volatile Ifx_CAN_MO_IPR*)0xF0019128u)
+
+
+
+
+#define CAN_MOIPR9 (CAN_MO9_IPR)
+
+
+#define CAN_MO9_STAT (*(volatile Ifx_CAN_MO_STAT*)0xF001913Cu)
+
+
+
+
+#define CAN_MOSTAT9 (CAN_MO9_STAT)
+
+
+#define CAN_MSID0 (*(volatile Ifx_CAN_MSID*)0xF0018180u)
+
+
+#define CAN_MSID1 (*(volatile Ifx_CAN_MSID*)0xF0018184u)
+
+
+#define CAN_MSID2 (*(volatile Ifx_CAN_MSID*)0xF0018188u)
+
+
+#define CAN_MSID3 (*(volatile Ifx_CAN_MSID*)0xF001818Cu)
+
+
+#define CAN_MSID4 (*(volatile Ifx_CAN_MSID*)0xF0018190u)
+
+
+#define CAN_MSID5 (*(volatile Ifx_CAN_MSID*)0xF0018194u)
+
+
+#define CAN_MSID6 (*(volatile Ifx_CAN_MSID*)0xF0018198u)
+
+
+#define CAN_MSID7 (*(volatile Ifx_CAN_MSID*)0xF001819Cu)
+
+
+#define CAN_MSIMASK (*(volatile Ifx_CAN_MSIMASK*)0xF00181C0u)
+
+
+#define CAN_MSPND0 (*(volatile Ifx_CAN_MSPND*)0xF0018140u)
+
+
+#define CAN_MSPND1 (*(volatile Ifx_CAN_MSPND*)0xF0018144u)
+
+
+#define CAN_MSPND2 (*(volatile Ifx_CAN_MSPND*)0xF0018148u)
+
+
+#define CAN_MSPND3 (*(volatile Ifx_CAN_MSPND*)0xF001814Cu)
+
+
+#define CAN_MSPND4 (*(volatile Ifx_CAN_MSPND*)0xF0018150u)
+
+
+#define CAN_MSPND5 (*(volatile Ifx_CAN_MSPND*)0xF0018154u)
+
+
+#define CAN_MSPND6 (*(volatile Ifx_CAN_MSPND*)0xF0018158u)
+
+
+#define CAN_MSPND7 (*(volatile Ifx_CAN_MSPND*)0xF001815Cu)
+
+
+#define CAN_N0_BTEVR (*(volatile Ifx_CAN_N_BTEVR*)0xF0018210u)
+
+
+
+
+#define CAN_NBTEVR0 (CAN_N0_BTEVR)
+
+
+#define CAN_N0_BTR (*(volatile Ifx_CAN_N_BTR*)0xF0018210u)
+
+
+
+
+#define CAN_NBTR0 (CAN_N0_BTR)
+
+
+#define CAN_N0_CR (*(volatile Ifx_CAN_N_CR*)0xF0018200u)
+
+
+
+
+#define CAN_NCR0 (CAN_N0_CR)
+
+
+#define CAN_N0_ECNT (*(volatile Ifx_CAN_N_ECNT*)0xF0018214u)
+
+
+
+
+#define CAN_NECNT0 (CAN_N0_ECNT)
+
+
+#define CAN_N0_FBTR (*(volatile Ifx_CAN_N_FBTR*)0xF0018238u)
+
+
+
+
+#define CAN_FNBTR0 (CAN_N0_FBTR)
+
+
+#define CAN_N0_FCR (*(volatile Ifx_CAN_N_FCR*)0xF0018218u)
+
+
+
+
+#define CAN_NFCR0 (CAN_N0_FCR)
+
+
+#define CAN_N0_IPR (*(volatile Ifx_CAN_N_IPR*)0xF0018208u)
+
+
+
+
+#define CAN_NIPR0 (CAN_N0_IPR)
+
+
+#define CAN_N0_PCR (*(volatile Ifx_CAN_N_PCR*)0xF001820Cu)
+
+
+
+
+#define CAN_NPCR0 (CAN_N0_PCR)
+
+
+#define CAN_N0_SR (*(volatile Ifx_CAN_N_SR*)0xF0018204u)
+
+
+
+
+#define CAN_NSR0 (CAN_N0_SR)
+
+
+#define CAN_N0_TATTR (*(volatile Ifx_CAN_N_TTTR*)0xF0018224u)
+
+
+
+
+#define CAN_NTATTR0 (CAN_N0_TATTR)
+
+
+#define CAN_N0_TBTTR (*(volatile Ifx_CAN_N_TTTR*)0xF0018228u)
+
+
+
+
+#define CAN_NTBTTR0 (CAN_N0_TBTTR)
+
+
+#define CAN_N0_TCCR (*(volatile Ifx_CAN_N_TCCR*)0xF001821Cu)
+
+
+
+
+#define CAN_NTCCR0 (CAN_N0_TCCR)
+
+
+#define CAN_N0_TCTTR (*(volatile Ifx_CAN_N_TTTR*)0xF001822Cu)
+
+
+
+
+#define CAN_NTCTTR0 (CAN_N0_TCTTR)
+
+
+#define CAN_N0_TDCR (*(volatile Ifx_CAN_N_TDCR*)0xF001823Cu)
+
+
+
+
+#define CAN_NTDCR0 (CAN_N0_TDCR)
+
+
+#define CAN_N0_TRTR (*(volatile Ifx_CAN_N_TRTR*)0xF0018220u)
+
+
+
+
+#define CAN_NTRTR0 (CAN_N0_TRTR)
+
+
+#define CAN_N1_BTEVR (*(volatile Ifx_CAN_N_BTEVR*)0xF0018310u)
+
+
+
+
+#define CAN_NBTEVR1 (CAN_N1_BTEVR)
+
+
+#define CAN_N1_BTR (*(volatile Ifx_CAN_N_BTR*)0xF0018310u)
+
+
+
+
+#define CAN_NBTR1 (CAN_N1_BTR)
+
+
+#define CAN_N1_CR (*(volatile Ifx_CAN_N_CR*)0xF0018300u)
+
+
+
+
+#define CAN_NCR1 (CAN_N1_CR)
+
+
+#define CAN_N1_ECNT (*(volatile Ifx_CAN_N_ECNT*)0xF0018314u)
+
+
+
+
+#define CAN_NECNT1 (CAN_N1_ECNT)
+
+
+#define CAN_N1_FBTR (*(volatile Ifx_CAN_N_FBTR*)0xF0018338u)
+
+
+
+
+#define CAN_FNBTR1 (CAN_N1_FBTR)
+
+
+#define CAN_N1_FCR (*(volatile Ifx_CAN_N_FCR*)0xF0018318u)
+
+
+
+
+#define CAN_NFCR1 (CAN_N1_FCR)
+
+
+#define CAN_N1_IPR (*(volatile Ifx_CAN_N_IPR*)0xF0018308u)
+
+
+
+
+#define CAN_NIPR1 (CAN_N1_IPR)
+
+
+#define CAN_N1_PCR (*(volatile Ifx_CAN_N_PCR*)0xF001830Cu)
+
+
+
+
+#define CAN_NPCR1 (CAN_N1_PCR)
+
+
+#define CAN_N1_SR (*(volatile Ifx_CAN_N_SR*)0xF0018304u)
+
+
+
+
+#define CAN_NSR1 (CAN_N1_SR)
+
+
+#define CAN_N1_TATTR (*(volatile Ifx_CAN_N_TTTR*)0xF0018324u)
+
+
+
+
+#define CAN_NTATTR1 (CAN_N1_TATTR)
+
+
+#define CAN_N1_TBTTR (*(volatile Ifx_CAN_N_TTTR*)0xF0018328u)
+
+
+
+
+#define CAN_NTBTTR1 (CAN_N1_TBTTR)
+
+
+#define CAN_N1_TCCR (*(volatile Ifx_CAN_N_TCCR*)0xF001831Cu)
+
+
+
+
+#define CAN_NTCCR1 (CAN_N1_TCCR)
+
+
+#define CAN_N1_TCTTR (*(volatile Ifx_CAN_N_TTTR*)0xF001832Cu)
+
+
+
+
+#define CAN_NTCTTR1 (CAN_N1_TCTTR)
+
+
+#define CAN_N1_TDCR (*(volatile Ifx_CAN_N_TDCR*)0xF001833Cu)
+
+
+
+
+#define CAN_NTDCR1 (CAN_N1_TDCR)
+
+
+#define CAN_N1_TRTR (*(volatile Ifx_CAN_N_TRTR*)0xF0018320u)
+
+
+
+
+#define CAN_NTRTR1 (CAN_N1_TRTR)
+
+
+#define CAN_N2_BTEVR (*(volatile Ifx_CAN_N_BTEVR*)0xF0018410u)
+
+
+
+
+#define CAN_NBTEVR2 (CAN_N2_BTEVR)
+
+
+#define CAN_N2_BTR (*(volatile Ifx_CAN_N_BTR*)0xF0018410u)
+
+
+
+
+#define CAN_NBTR2 (CAN_N2_BTR)
+
+
+#define CAN_N2_CR (*(volatile Ifx_CAN_N_CR*)0xF0018400u)
+
+
+
+
+#define CAN_NCR2 (CAN_N2_CR)
+
+
+#define CAN_N2_ECNT (*(volatile Ifx_CAN_N_ECNT*)0xF0018414u)
+
+
+
+
+#define CAN_NECNT2 (CAN_N2_ECNT)
+
+
+#define CAN_N2_FBTR (*(volatile Ifx_CAN_N_FBTR*)0xF0018438u)
+
+
+
+
+#define CAN_FNBTR2 (CAN_N2_FBTR)
+
+
+#define CAN_N2_FCR (*(volatile Ifx_CAN_N_FCR*)0xF0018418u)
+
+
+
+
+#define CAN_NFCR2 (CAN_N2_FCR)
+
+
+#define CAN_N2_IPR (*(volatile Ifx_CAN_N_IPR*)0xF0018408u)
+
+
+
+
+#define CAN_NIPR2 (CAN_N2_IPR)
+
+
+#define CAN_N2_PCR (*(volatile Ifx_CAN_N_PCR*)0xF001840Cu)
+
+
+
+
+#define CAN_NPCR2 (CAN_N2_PCR)
+
+
+#define CAN_N2_SR (*(volatile Ifx_CAN_N_SR*)0xF0018404u)
+
+
+
+
+#define CAN_NSR2 (CAN_N2_SR)
+
+
+#define CAN_N2_TATTR (*(volatile Ifx_CAN_N_TTTR*)0xF0018424u)
+
+
+
+
+#define CAN_NTATTR2 (CAN_N2_TATTR)
+
+
+#define CAN_N2_TBTTR (*(volatile Ifx_CAN_N_TTTR*)0xF0018428u)
+
+
+
+
+#define CAN_NTBTTR2 (CAN_N2_TBTTR)
+
+
+#define CAN_N2_TCCR (*(volatile Ifx_CAN_N_TCCR*)0xF001841Cu)
+
+
+
+
+#define CAN_NTCCR2 (CAN_N2_TCCR)
+
+
+#define CAN_N2_TCTTR (*(volatile Ifx_CAN_N_TTTR*)0xF001842Cu)
+
+
+
+
+#define CAN_NTCTTR2 (CAN_N2_TCTTR)
+
+
+#define CAN_N2_TDCR (*(volatile Ifx_CAN_N_TDCR*)0xF001843Cu)
+
+
+
+
+#define CAN_NTDCR2 (CAN_N2_TDCR)
+
+
+#define CAN_N2_TRTR (*(volatile Ifx_CAN_N_TRTR*)0xF0018420u)
+
+
+
+
+#define CAN_NTRTR2 (CAN_N2_TRTR)
+
+
+#define CAN_OCS (*(volatile Ifx_CAN_OCS*)0xF00180E8u)
+
+
+#define CAN_PANCTR (*(volatile Ifx_CAN_PANCTR*)0xF00181C4u)
+
+
+
+#endif

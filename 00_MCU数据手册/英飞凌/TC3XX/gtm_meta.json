@@ -1,0 +1,4142 @@
+[
+ {
+  "name": "REV",
+  "long_name": "GTM Version Control Register",
+  "cat": "TOP顶层",
+  "offset": "000000H",
+  "page": 105,
+  "cond": null,
+  "nfields": 7,
+  "shared_with": null
+ },
+ {
+  "name": "RST",
+  "long_name": "GTM Global Reset Register",
+  "cat": "TOP顶层",
+  "offset": "000004H",
+  "page": 106,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CTRL",
+  "long_name": "GTM Global Control Register",
+  "cat": "TOP顶层",
+  "offset": "000008H",
+  "page": 106,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "AEI_ADDR_XPT",
+  "long_name": "GTM AEI Timeout Exception Address Register",
+  "cat": "TOP顶层",
+  "offset": "00000CH",
+  "page": 107,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "AEI_STA_XPT",
+  "long_name": "GTM AEI Non Zero Status Register",
+  "cat": "TOP顶层",
+  "offset": "00002CH",
+  "page": 108,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "IRQ_NOTIFY",
+  "long_name": "GTM Interrupt Notification Register",
+  "cat": "TOP顶层",
+  "offset": "000010H",
+  "page": 109,
+  "cond": null,
+  "nfields": 14,
+  "shared_with": null
+ },
+ {
+  "name": "IRQ_EN",
+  "long_name": "GTM Interrupt Enable Register",
+  "cat": "TOP顶层",
+  "offset": "000014H",
+  "page": 111,
+  "cond": null,
+  "nfields": 10,
+  "shared_with": null
+ },
+ {
+  "name": "IRQ_FORCINT",
+  "long_name": "GTM Software Interrupt Generation Register",
+  "cat": "TOP顶层",
+  "offset": "000018H",
+  "page": 112,
+  "cond": null,
+  "nfields": 10,
+  "shared_with": null
+ },
+ {
+  "name": "IRQ_MODE",
+  "long_name": "GTM Top Level Interrupts Mode Selection Register",
+  "cat": "TOP顶层",
+  "offset": "00001CH",
+  "page": 114,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "BRIDGE_MODE",
+  "long_name": "GTM AEI Bridge Mode Register",
+  "cat": "TOP顶层",
+  "offset": "000030H",
+  "page": 114,
+  "cond": null,
+  "nfields": 9,
+  "shared_with": null
+ },
+ {
+  "name": "BRIDGE_PTR1",
+  "long_name": "GTM AEI Bridge Pointer 1 Register",
+  "cat": "TOP顶层",
+  "offset": "000034H",
+  "page": 116,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "BRIDGE_PTR2",
+  "long_name": "GTM AEI Bridge Pointer 2 Register",
+  "cat": "TOP顶层",
+  "offset": "000038H",
+  "page": 117,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS_AEM_DIS",
+  "long_name": "GTM MCS Master Port Disable Register",
+  "cat": "TOP顶层",
+  "offset": "00003CH",
+  "page": 118,
+  "cond": null,
+  "nfields": 13,
+  "shared_with": null
+ },
+ {
+  "name": "EIRQ_EN",
+  "long_name": "GTM Error Interrupt Enable Register",
+  "cat": "TOP顶层",
+  "offset": "000020H",
+  "page": 119,
+  "cond": null,
+  "nfields": 10,
+  "shared_with": null
+ },
+ {
+  "name": "CLS_CLK_CFG",
+  "long_name": "GTM Cluster Clock Configuration",
+  "cat": "TOP顶层",
+  "offset": "0000B0H",
+  "page": 120,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "CFG",
+  "long_name": "GTM Configuration Register",
+  "cat": "TOP顶层",
+  "offset": "000028H",
+  "page": 121,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_ACCESS",
+  "long_name": "ARU Access Register",
+  "cat": "ARU路由单元",
+  "offset": "000280H",
+  "page": 128,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_DATA_H",
+  "long_name": "ARU Access Register Upper Data Word",
+  "cat": "ARU路由单元",
+  "offset": "000284H",
+  "page": 129,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_DATA_L",
+  "long_name": "ARU Access Register Lower Data Word",
+  "cat": "ARU路由单元",
+  "offset": "000288H",
+  "page": 130,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_DBG_ACCESS0",
+  "long_name": "ARU Debug Access Channel 0",
+  "cat": "ARU路由单元",
+  "offset": "00028CH",
+  "page": 130,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_DBG_DATA0_H",
+  "long_name": "ARU Debug Access 0 Transfer Register Upper Data Word",
+  "cat": "ARU路由单元",
+  "offset": "000290H",
+  "page": 132,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_DBG_DATA0_L",
+  "long_name": "ARU Debug Access 0 Transfer Register Lower Data Word",
+  "cat": "ARU路由单元",
+  "offset": "000294H",
+  "page": 132,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_DBG_ACCESS1",
+  "long_name": "ARU Debug Access Channel 1",
+  "cat": "ARU路由单元",
+  "offset": "000298H",
+  "page": 133,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_DBG_DATA1_H",
+  "long_name": "ARU Debug Access 1 Transfer Register Upper Data Word",
+  "cat": "ARU路由单元",
+  "offset": "00029CH",
+  "page": 134,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_DBG_DATA1_L",
+  "long_name": "ARU Debug Access 1 Transfer Register Lower Data Word",
+  "cat": "ARU路由单元",
+  "offset": "0002A0H",
+  "page": 135,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_IRQ_NOTIFY",
+  "long_name": "ARU Interrupt Notification Register",
+  "cat": "ARU路由单元",
+  "offset": "0002A4H",
+  "page": 135,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_IRQ_EN",
+  "long_name": "ARU Interrupt Enable Register",
+  "cat": "ARU路由单元",
+  "offset": "0002A8H",
+  "page": 136,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_IRQ_FORCINT",
+  "long_name": "ARU Force Interrupt Register",
+  "cat": "ARU路由单元",
+  "offset": "0002ACH",
+  "page": 137,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_IRQ_MODE",
+  "long_name": "ARU Interrupt Mode Register",
+  "cat": "ARU路由单元",
+  "offset": "0002B0H",
+  "page": 138,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_CADDR_END",
+  "long_name": "ARU caddr Counter End Value Register",
+  "cat": "ARU路由单元",
+  "offset": "0002B4H",
+  "page": 138,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_CADDR",
+  "long_name": "ARU caddr Counter Value",
+  "cat": "ARU路由单元",
+  "offset": "0002FCH",
+  "page": 139,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_CTRL",
+  "long_name": "ARU Enable Dynamic Routing Register",
+  "cat": "ARU路由单元",
+  "offset": "0002BCH",
+  "page": 140,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_z_DYN_CTRL",
+  "long_name": "ARU z Dynamic Routing Control Register",
+  "cat": "ARU路由单元",
+  "offset": "0002C0H+z*4",
+  "page": 141,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_z_DYN_RDADDR",
+  "long_name": "ARU z Read ID for Dynamic Routing",
+  "cat": "ARU路由单元",
+  "offset": "0002E8H+z*4",
+  "page": 141,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_z_DYN_ROUTE_LOW",
+  "long_name": "ARU z Lower Bits of DYN_ROUTE Register",
+  "cat": "ARU路由单元",
+  "offset": "0002C8H+z*4",
+  "page": 142,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_z_DYN_ROUTE_HIGH",
+  "long_name": "ARU z Higher Bits of DYN_ROUTE Register",
+  "cat": "ARU路由单元",
+  "offset": "0002D0H+z*4",
+  "page": 143,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_z_DYN_ROUTE_SR_LOW",
+  "long_name": "ARU z Shadow Register for ARU_z_DYN_ROUTE_LOW",
+  "cat": "ARU路由单元",
+  "offset": "0002D8H+z*4",
+  "page": 143,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ARU_z_DYN_ROUTE_SR_HIGH",
+  "long_name": "ARU z Shadow Register for ARU_z_DYN_ROUTE_HIGH",
+  "cat": "ARU路由单元",
+  "offset": "0002E0H+z*4",
+  "page": 144,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "BRC_SRC_z_ADDR",
+  "long_name": "BRC Read Address for Input Channel z",
+  "cat": "BRC广播",
+  "offset": "000400H+z*8",
+  "page": 149,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "BRC_SRC_z_DEST",
+  "long_name": "BRC Destination Channels for Input Channel z",
+  "cat": "BRC广播",
+  "offset": "000404H+z*8",
+  "page": 150,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "BRC_IRQ_NOTIFY",
+  "long_name": "BRC Interrupt Notification Register",
+  "cat": "BRC广播",
+  "offset": "000460H",
+  "page": 151,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "BRC_IRQ_EN",
+  "long_name": "BRC Interrupt Enable Register",
+  "cat": "BRC广播",
+  "offset": "000464H",
+  "page": 152,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "BRC_IRQ_FORCINT",
+  "long_name": "BRC Force Interrupt Register",
+  "cat": "BRC广播",
+  "offset": "000468H",
+  "page": 153,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "BRC_IRQ_MODE",
+  "long_name": "BRC Interrupt Mode Configuration Register",
+  "cat": "BRC广播",
+  "offset": "00046CH",
+  "page": 153,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "BRC_EIRQ_EN",
+  "long_name": "BRC Error Interrupt Enable Register",
+  "cat": "BRC广播",
+  "offset": "000474H",
+  "page": 154,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "BRC_RST",
+  "long_name": "BRC Software Reset Register",
+  "cat": "BRC广播",
+  "offset": "000470H",
+  "page": 155,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_CTRL",
+  "long_name": "FIFOi Channel z Control Register",
+  "cat": "FIFO",
+  "offset": "018400H+i*4000H+z*40H",
+  "page": 159,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_END_ADDR",
+  "long_name": "FIFOi Channel z End Address Register",
+  "cat": "FIFO",
+  "offset": "018404H+i*4000H+z*40H",
+  "page": 160,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_START_ADDR",
+  "long_name": "FIFOi Channel z Start Address Register",
+  "cat": "FIFO",
+  "offset": "018408H+i*4000H+z*40H",
+  "page": 160,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_UPPER_WM",
+  "long_name": "FIFOi Channel z Upper Watermark Register",
+  "cat": "FIFO",
+  "offset": "01840CH+i*4000H+z*40H",
+  "page": 161,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_LOWER_WM",
+  "long_name": "FIFOi Channel z Lower Watermark Register",
+  "cat": "FIFO",
+  "offset": "018410H+i*4000H+z*40H",
+  "page": 161,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_STATUS",
+  "long_name": "FIFOi Channel z Status Register",
+  "cat": "FIFO",
+  "offset": "018414H+i*4000H+z*40H",
+  "page": 162,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_FILL_LEVEL",
+  "long_name": "FIFOi Channel z Fill Level Register",
+  "cat": "FIFO",
+  "offset": "018418H+i*4000H+z*40H",
+  "page": 163,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_WR_PTR",
+  "long_name": "FIFOi Channel z Write Pointer Register",
+  "cat": "FIFO",
+  "offset": "01841CH+i*4000H+z*40H",
+  "page": 163,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_RD_PTR",
+  "long_name": "FIFOi Channel z Read Pointer Register",
+  "cat": "FIFO",
+  "offset": "018420H+i*4000H+z*40H",
+  "page": 164,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_IRQ_NOTIFY",
+  "long_name": "FIFOi Channel z Interrupt Notification Register",
+  "cat": "FIFO",
+  "offset": "018424H+i*4000H+z*40H",
+  "page": 165,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_IRQ_EN",
+  "long_name": "FIFOi Channel z Interrupt Enable Register",
+  "cat": "FIFO",
+  "offset": "018428H+i*4000H+z*40H",
+  "page": 166,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_IRQ_FORCINT",
+  "long_name": "FIFOi Channel z Force Interrupt Register",
+  "cat": "FIFO",
+  "offset": "01842CH+i*4000H+z*40H",
+  "page": 167,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_IRQ_MODE",
+  "long_name": "FIFOi Channel z Interrupt Mode Control Register",
+  "cat": "FIFO",
+  "offset": "018430H+i*4000H+z*40H",
+  "page": 168,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "FIFOi_CHz_EIRQ_EN",
+  "long_name": "FIFOi Channel z Error Interrupt Enable Register",
+  "cat": "FIFO",
+  "offset": "018434H+i*4000H+z*40H",
+  "page": 169,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "AFDi_CHx_BUF_ACC",
+  "long_name": "AFD i FIFO x Buffer Access Register",
+  "cat": "AFD",
+  "offset": "018080H+i*4000H+x*10H",
+  "page": 170,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "F2Ai_ENABLE",
+  "long_name": "F2Ai Stream Activation Register",
+  "cat": "F2A",
+  "offset": "018040H+i*4000H",
+  "page": 174,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "F2Ai_CHz_ARU_RD_FIFO",
+  "long_name": "F2Ai Stream z Read Address Register",
+  "cat": "F2A",
+  "offset": "018000H+i*4000H+z*4",
+  "page": 174,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "F2Ai_CHz_STR_CFG",
+  "long_name": "F2Ai Stream z Configuration Register",
+  "cat": "F2A",
+  "offset": "018020H+i*4000H+z*4",
+  "page": 175,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "F2Ai_CTRL",
+  "long_name": "F2Ai Stream Control Register",
+  "cat": "F2A",
+  "offset": "018044H+i*4000H",
+  "page": 176,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "CMU_CLK_EN",
+  "long_name": "CMU Clock Enable Register",
+  "cat": "CMU时钟管理",
+  "offset": "000300H",
+  "page": 182,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "CMU_GCLK_NUM",
+  "long_name": "CMU Global Clock Control Numerator",
+  "cat": "CMU时钟管理",
+  "offset": "000304H",
+  "page": 183,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CMU_GCLK_DEN",
+  "long_name": "CMU Global Clock Control Denominator",
+  "cat": "CMU时钟管理",
+  "offset": "000308H",
+  "page": 183,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CMU_CLK_z_CTRL",
+  "long_name": "CMU Control for Clock Source z",
+  "cat": "CMU时钟管理",
+  "offset": "00030CH+z*4",
+  "page": 184,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "CMU_ECLK_z_NUM",
+  "long_name": "CMU External Clock z Control Numerator",
+  "cat": "CMU时钟管理",
+  "offset": "00032CH+z*8",
+  "page": 185,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CMU_ECLK_z_DEN",
+  "long_name": "CMU External Clock z Control Denominator",
+  "cat": "CMU时钟管理",
+  "offset": "000330H+z*8",
+  "page": 185,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CMU_FXCLK_CTRL",
+  "long_name": "CMU Control FXCLK Sub-Unit Input Clock",
+  "cat": "CMU时钟管理",
+  "offset": "000344H",
+  "page": 186,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CMU_GLB_CTRL",
+  "long_name": "CMU Synchronizing ARU and Clock Source",
+  "cat": "CMU时钟管理",
+  "offset": "000348H",
+  "page": 187,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CMU_CLK_CTRL",
+  "long_name": "CMU Control for Clock Source Selection",
+  "cat": "CMU时钟管理",
+  "offset": "00034CH",
+  "page": 188,
+  "cond": null,
+  "nfields": 10,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_PROT",
+  "long_name": "CCMi Protection Register",
+  "cat": "CCM簇配置",
+  "offset": "0E21FCH+i*200H",
+  "page": 194,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_CFG",
+  "long_name": "CCMi Configuration Register",
+  "cat": "CCM簇配置",
+  "offset": "0E21F8H+i*200H",
+  "page": 194,
+  "cond": null,
+  "nfields": 12,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_CMU_CLK_CFG",
+  "long_name": "CCMi CMU Clock Configuration Register",
+  "cat": "CCM簇配置",
+  "offset": "0E21F0H+i*200H",
+  "page": 196,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_CMU_FXCLK_CFG",
+  "long_name": "CCMi CMU Fixed Clock Configuration Register",
+  "cat": "CCM簇配置",
+  "offset": "0E21F4H+i*200H",
+  "page": 197,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_AEIM_STA",
+  "long_name": "CCMi MCS Bus Master Status Register",
+  "cat": "CCM簇配置",
+  "offset": "0E21D8H+i*200H",
+  "page": 198,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_ARPz_CTRL",
+  "long_name": "CCMi Address Range Protector z Control Register",
+  "cat": "CCM簇配置",
+  "offset": "0E2000H+i*200H+z*8",
+  "page": 198,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_ARPz_PROT",
+  "long_name": "CCMi Address Range Protector z Protection Register",
+  "cat": "CCM簇配置",
+  "offset": "0E2004H+i*200H+z*8",
+  "page": 200,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_HW_CONF",
+  "long_name": "CCMi Hardware Configuration Register",
+  "cat": "CCM簇配置",
+  "offset": "0E21DCH+i*200H",
+  "page": 200,
+  "cond": null,
+  "nfields": 19,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_TIM_AUX_IN_SRC",
+  "long_name": "CCMi TIM Module AUX_IN Source Selection Register",
+  "cat": "CCM簇配置",
+  "offset": "0E21E0H+i*200H",
+  "page": 203,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_EXT_CAP_EN",
+  "long_name": "CCMi External Capture Trigger Enable Register",
+  "cat": "CCM簇配置",
+  "offset": "0E21E4H+i*200H",
+  "page": 204,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_TOM_OUT",
+  "long_name": "CCMi TOM Output Level Register",
+  "cat": "CCM簇配置",
+  "offset": "0E21E8H+i*200H",
+  "page": 205,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CCMi_ATOM_OUT",
+  "long_name": "CCMi ATOM Output Level Register",
+  "cat": "CCM簇配置",
+  "offset": "0E21ECH+i*200H",
+  "page": 205,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CHEN",
+  "long_name": "TBU Global Channel Enable",
+  "cat": "TBU时基",
+  "offset": "000100H",
+  "page": 210,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CH0_CTRL",
+  "long_name": "TBU Channel 0 Control Register",
+  "cat": "TBU时基",
+  "offset": "000104H",
+  "page": 210,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CH0_BASE",
+  "long_name": "TBU Channel 0 Base Register",
+  "cat": "TBU时基",
+  "offset": "000108H",
+  "page": 211,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CH1_CTRL",
+  "long_name": "TBU Channel 1 Control Register",
+  "cat": "TBU时基",
+  "offset": "00010CH",
+  "page": 212,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CH2_CTRL",
+  "long_name": "TBU Channel 2 Control Register",
+  "cat": "TBU时基",
+  "offset": "000114H",
+  "page": 213,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CH1_BASE",
+  "long_name": "TBU Channel 1 Base Register",
+  "cat": "TBU时基",
+  "offset": "000110H",
+  "page": 214,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CH2_BASE",
+  "long_name": "TBU Channel 2 Base Register",
+  "cat": "TBU时基",
+  "offset": "000118H",
+  "page": 214,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CH3_CTRL",
+  "long_name": "TBU Channel 3 Control Register",
+  "cat": "TBU时基",
+  "offset": "00011CH",
+  "page": 215,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CH3_BASE",
+  "long_name": "TBU Channel 3 Base Register",
+  "cat": "TBU时基",
+  "offset": "000120H",
+  "page": 215,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CH3_BASE_MARK",
+  "long_name": "TBU Channel 3 Modulo Value Register",
+  "cat": "TBU时基",
+  "offset": "000124H",
+  "page": 216,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TBU_CH3_BASE_CAPTURE",
+  "long_name": "TBU Channel 3 Base Captured Register",
+  "cat": "TBU时基",
+  "offset": "000128H",
+  "page": 216,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_CTRL",
+  "long_name": "TIMi Channel x Control Register",
+  "cat": "TIM输入",
+  "offset": "001024H+i*800H+x*80H",
+  "page": 253,
+  "cond": null,
+  "nfields": 24,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_FLT_RE",
+  "long_name": "TIMi Channel x Filter Parameter 0 Register",
+  "cat": "TIM输入",
+  "offset": "00101CH+i*800H+x*80H",
+  "page": 257,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_FLT_FE",
+  "long_name": "TIMi Channel x Filter Parameter 1 Register",
+  "cat": "TIM输入",
+  "offset": "001020H+i*800H+x*80H",
+  "page": 258,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_GPR0",
+  "long_name": "TIMi Channel x General Purpose 0 Register",
+  "cat": "TIM输入",
+  "offset": "001000H+i*800H+x*80H",
+  "page": 258,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_GPR1",
+  "long_name": "TIMi Channel x General Purpose 1 Register",
+  "cat": "TIM输入",
+  "offset": "001004H+i*800H+x*80H",
+  "page": 259,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_CNT",
+  "long_name": "TIMi Channel x SMU Counter Register",
+  "cat": "TIM输入",
+  "offset": "001008H+i*800H+x*80H",
+  "page": 260,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_CNTS",
+  "long_name": "TIMi Channel x SMU Shadow Counter Register",
+  "cat": "TIM输入",
+  "offset": "001010H+i*800H+x*80H",
+  "page": 260,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_IRQ_NOTIFY",
+  "long_name": "TIMi Channel x Interrupt Notification Register",
+  "cat": "TIM输入",
+  "offset": "00102CH+i*800H+x*80H",
+  "page": 261,
+  "cond": null,
+  "nfields": 7,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_IRQ_EN",
+  "long_name": "TIMi Channel x Interrupt Enable Register",
+  "cat": "TIM输入",
+  "offset": "001030H+i*800H+x*80H",
+  "page": 262,
+  "cond": null,
+  "nfields": 7,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_IRQ_FORCINT",
+  "long_name": "TIMi Channel x Force Interrupt Register",
+  "cat": "TIM输入",
+  "offset": "001034H+i*800H+x*80H",
+  "page": 263,
+  "cond": null,
+  "nfields": 7,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_IRQ_MODE",
+  "long_name": "TIMi Channel x Interrupt Mode Configuration Register",
+  "cat": "TIM输入",
+  "offset": "001038H+i*800H+x*80H",
+  "page": 264,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_RST",
+  "long_name": "TIMi Global Software Reset Register",
+  "cat": "TIM输入",
+  "offset": "00107CH+i*800H",
+  "page": 264,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_IN_SRC",
+  "long_name": "TIMi AUX IN Source Selection Register",
+  "cat": "TIM输入",
+  "offset": "001078H+i*800H",
+  "page": 265,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_EIRQ_EN",
+  "long_name": "TIMi Channel x Error Interrupt Enable Register",
+  "cat": "TIM输入",
+  "offset": "00103CH+i*800H+x*80H",
+  "page": 266,
+  "cond": null,
+  "nfields": 7,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_TDUV",
+  "long_name": "TIMi Channel x TDU Control Register",
+  "cat": "TIM输入",
+  "offset": "001018H+i*800H+x*80H",
+  "page": 267,
+  "cond": null,
+  "nfields": 8,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_TDUC",
+  "long_name": "TIMi Channel x TDU Counter Register",
+  "cat": "TIM输入",
+  "offset": "001014H+i*800H+x*80H",
+  "page": 268,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_ECNT",
+  "long_name": "TIMi Channel x SMU Edge Counter Register",
+  "cat": "TIM输入",
+  "offset": "00100CH+i*800H+x*80H",
+  "page": 269,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_CHx_ECTRL",
+  "long_name": "TIMi Channel x Extended Control Register",
+  "cat": "TIM输入",
+  "offset": "001028H+i*800H+x*80H",
+  "page": 269,
+  "cond": null,
+  "nfields": 14,
+  "shared_with": null
+ },
+ {
+  "name": "TIMi_INP_VAL",
+  "long_name": "TIMi Input Value Observation Register",
+  "cat": "TIM输入",
+  "offset": "001074H+i*800H",
+  "page": 273,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_TGC0_GLB_CTRL",
+  "long_name": "TOMi TGC0 Global Control Register",
+  "cat": "TOM输出",
+  "offset": "008030H+i*800H",
+  "page": 296,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": "TOMi_TGC1_GLB_CTRL"
+ },
+ {
+  "name": "TOMi_TGC1_GLB_CTRL",
+  "long_name": "TOMi TGC1 Global Control Register",
+  "cat": "TOM输出",
+  "offset": "008230H+i*800H",
+  "page": 296,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_TGC0_ENDIS_CTRL",
+  "long_name": "TOMi TGC0 Enable/Disable Control Register",
+  "cat": "TOM输出",
+  "offset": "008070H+i*800H",
+  "page": 297,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": "TOMi_TGC1_ENDIS_CTRL"
+ },
+ {
+  "name": "TOMi_TGC1_ENDIS_CTRL",
+  "long_name": "TOMi TGC1 Enable/Disable Control Register",
+  "cat": "TOM输出",
+  "offset": "008270H+i*800H",
+  "page": 297,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_TGC0_ENDIS_STAT",
+  "long_name": "TOMi TGC0 Enable/Disable Status Register",
+  "cat": "TOM输出",
+  "offset": "008074H+i*800H",
+  "page": 298,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": "TOMi_TGC1_ENDIS_STAT"
+ },
+ {
+  "name": "TOMi_TGC1_ENDIS_STAT",
+  "long_name": "TOMi TGC1 Enable/Disable Status Register",
+  "cat": "TOM输出",
+  "offset": "008274H+i*800H",
+  "page": 298,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_TGC0_ACT_TB",
+  "long_name": "TOMi TGC0 Action Time Base Register",
+  "cat": "TOM输出",
+  "offset": "008034H+i*800H",
+  "page": 299,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": "TOMi_TGC1_ACT_TB"
+ },
+ {
+  "name": "TOMi_TGC1_ACT_TB",
+  "long_name": "TOMi TGC1 Action Time Base Register",
+  "cat": "TOM输出",
+  "offset": "008234H+i*800H",
+  "page": 299,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_TGC0_OUTEN_CTRL",
+  "long_name": "TOMi TGC0 Output Enable Control Register",
+  "cat": "TOM输出",
+  "offset": "008078H+i*800H",
+  "page": 300,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": "TOMi_TGC1_OUTEN_CTRL"
+ },
+ {
+  "name": "TOMi_TGC1_OUTEN_CTRL",
+  "long_name": "TOMi TGC1 Output Enable Control Register",
+  "cat": "TOM输出",
+  "offset": "008278H+i*800H",
+  "page": 300,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_TGC0_OUTEN_STAT",
+  "long_name": "TOMi TGC0 Output Enable Status Register",
+  "cat": "TOM输出",
+  "offset": "00807CH+i*800H",
+  "page": 301,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": "TOMi_TGC1_OUTEN_STAT"
+ },
+ {
+  "name": "TOMi_TGC1_OUTEN_STAT",
+  "long_name": "TOMi TGC1 Output Enable Status Register",
+  "cat": "TOM输出",
+  "offset": "00827CH+i*800H",
+  "page": 301,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_TGC0_FUPD_CTRL",
+  "long_name": "TOMi TGC0 Force Update Control Register",
+  "cat": "TOM输出",
+  "offset": "008038H+i*800H",
+  "page": 301,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": "TOMi_TGC1_FUPD_CTRL"
+ },
+ {
+  "name": "TOMi_TGC1_FUPD_CTRL",
+  "long_name": "TOMi TGC1 Force Update Control Register",
+  "cat": "TOM输出",
+  "offset": "008238H+i*800H",
+  "page": 301,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_TGC0_INT_TRIG",
+  "long_name": "TOMi TGC0 Internal Trigger Control Register",
+  "cat": "TOM输出",
+  "offset": "00803CH+i*800H",
+  "page": 302,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": "TOMi_TGC1_INT_TRIG"
+ },
+ {
+  "name": "TOMi_TGC1_INT_TRIG",
+  "long_name": "TOMi TGC1 Internal Trigger Control Register",
+  "cat": "TOM输出",
+  "offset": "00823CH+i*800H",
+  "page": 302,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_CTRL",
+  "long_name": "TOMi Channel x Control Register",
+  "cat": "TOM输出",
+  "offset": "008000H+i*800H+x*40H",
+  "page": 303,
+  "cond": null,
+  "nfields": 18,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_CN0",
+  "long_name": "TOMi Channel x CCU0 Counter Register",
+  "cat": "TOM输出",
+  "offset": "008014H+i*800H+x*40H",
+  "page": 307,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_CM0",
+  "long_name": "TOMi Channel x CCU0 Compare Register",
+  "cat": "TOM输出",
+  "offset": "00800CH+i*800H+x*40H",
+  "page": 308,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_SR0",
+  "long_name": "TOMi Channel x CCU0 Compare Shadow Register",
+  "cat": "TOM输出",
+  "offset": "008004H+i*800H+x*40H",
+  "page": 308,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_CM1",
+  "long_name": "TOMi Channel x CCU1 Compare Register",
+  "cat": "TOM输出",
+  "offset": "008010H+i*800H+x*40H",
+  "page": 309,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_SR1",
+  "long_name": "TOMi Channel x CCU1 Compare Shadow Register",
+  "cat": "TOM输出",
+  "offset": "008008H+i*800H+x*40H",
+  "page": 309,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_STAT",
+  "long_name": "TOMi Channel x Status Register",
+  "cat": "TOM输出",
+  "offset": "008018H+i*800H+x*40H",
+  "page": 310,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_IRQ_NOTIFY",
+  "long_name": "TOMi Channel x Interrupt Notification Register",
+  "cat": "TOM输出",
+  "offset": "00801CH+i*800H+x*40H",
+  "page": 310,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_IRQ_EN",
+  "long_name": "TOMi Channel x Interrupt Enable Register",
+  "cat": "TOM输出",
+  "offset": "008020H+i*800H+x*40H",
+  "page": 311,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_IRQ_FORCINT",
+  "long_name": "TOMi Channel x Force Interrupt Register",
+  "cat": "TOM输出",
+  "offset": "008024H+i*800H+x*40H",
+  "page": 312,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "TOMi_CHx_IRQ_MODE",
+  "long_name": "TOMi Channel x Interrupt Mode Register",
+  "cat": "TOM输出",
+  "offset": "008028H+i*800H+x*40H",
+  "page": 312,
+  "cond": null,
+  "nfields": 123,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_AGC_GLB_CTRL",
+  "long_name": "ATOMi AGC Global Control Register",
+  "cat": "ATOM输出",
+  "offset": "0E8040H+i*800H",
+  "page": 372,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_AGC_ENDIS_CTRL",
+  "long_name": "ATOMi AGC Enable/Disable Control Register",
+  "cat": "ATOM输出",
+  "offset": "0E8044H+i*800H",
+  "page": 373,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_AGC_ENDIS_STAT",
+  "long_name": "ATOMi AGC Enable/Disable Status Register",
+  "cat": "ATOM输出",
+  "offset": "0E8048H+i*800H",
+  "page": 374,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_AGC_ACT_TB",
+  "long_name": "ATOMi AGC Action Time Base Register",
+  "cat": "ATOM输出",
+  "offset": "0E804CH+i*800H",
+  "page": 375,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_AGC_OUTEN_CTRL",
+  "long_name": "ATOMi AGC Output Enable Control Register",
+  "cat": "ATOM输出",
+  "offset": "0E8050H+i*800H",
+  "page": 376,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_AGC_OUTEN_STAT",
+  "long_name": "ATOMi AGC Output Enable Status Register",
+  "cat": "ATOM输出",
+  "offset": "0E8054H+i*800H",
+  "page": 376,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_AGC_FUPD_CTRL",
+  "long_name": "ATOMi AGC Force Update Control Register",
+  "cat": "ATOM输出",
+  "offset": "0E8058H+i*800H",
+  "page": 377,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_AGC_INT_TRIG",
+  "long_name": "ATOMi AGC Internal Trigger Control Register",
+  "cat": "ATOM输出",
+  "offset": "0E805CH+i*800H",
+  "page": 378,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_CTRL",
+  "long_name": "ATOMi Channel x Control Register",
+  "cat": "ATOM输出",
+  "offset": "0E8004H+i*800H+x*80H",
+  "page": 379,
+  "cond": null,
+  "nfields": 24,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_STAT",
+  "long_name": "ATOMi Channel x Status Register",
+  "cat": "ATOM输出",
+  "offset": "0E801CH+i*800H+x*80H",
+  "page": 384,
+  "cond": null,
+  "nfields": 7,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_RDADDR",
+  "long_name": "ATOMi Channel x ARU read address Register",
+  "cat": "ATOM输出",
+  "offset": "0E8000H+i*800H+x*80H",
+  "page": 386,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_CN0",
+  "long_name": "ATOMi Channel x CCU0 Counter Register",
+  "cat": "ATOM输出",
+  "offset": "0E8018H+i*800H+x*80H",
+  "page": 386,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_CM0",
+  "long_name": "ATOMi Channel x CCU0 Compare Register",
+  "cat": "ATOM输出",
+  "offset": "0E8010H+i*800H+x*80H",
+  "page": 387,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_SR0",
+  "long_name": "ATOMi Channel x CCU0 Compare Shadow Register",
+  "cat": "ATOM输出",
+  "offset": "0E8008H+i*800H+x*80H",
+  "page": 387,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_CM1",
+  "long_name": "ATOMi Channel x CCU1 Compare Register",
+  "cat": "ATOM输出",
+  "offset": "0E8014H+i*800H+x*80H",
+  "page": 388,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_SR1",
+  "long_name": "ATOMi Channel x CCU1 Compare Shadow Register",
+  "cat": "ATOM输出",
+  "offset": "0E800CH+i*800H+x*80H",
+  "page": 389,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_IRQ_NOTIFY",
+  "long_name": "ATOMi Channel x Interrupt Notification Register",
+  "cat": "ATOM输出",
+  "offset": "0E8020H+i*800H+x*80H",
+  "page": 389,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_IRQ_EN",
+  "long_name": "ATOMi Channel x Interrupt Enable Register",
+  "cat": "ATOM输出",
+  "offset": "0E8024H+i*800H+x*80H",
+  "page": 390,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_IRQ_FORCINT",
+  "long_name": "ATOMi Channel x Software Interrupt Generation Register",
+  "cat": "ATOM输出",
+  "offset": "0E8028H+i*800H+x*80H",
+  "page": 391,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "ATOMi_CHx_IRQ_MODE",
+  "long_name": "ATOMi Channel x Interrupt Mode Configuration Register",
+  "cat": "ATOM输出",
+  "offset": "0E802CH+i*800H+x*80H",
+  "page": 391,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CDTMi_DTMj_CTRL",
+  "long_name": "CDTMi DTMj Global Configuration and Control Register",
+  "cat": "DTM死区",
+  "offset": "0E4000H+i*400H+j*40H",
+  "page": 407,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "CDTMi_DTMj_CH_CTRL1",
+  "long_name": "CDTMi DTMj Channel Control Register 1",
+  "cat": "DTM死区",
+  "offset": "0E4004H+i*400H+j*40H",
+  "page": 409,
+  "cond": null,
+  "nfields": 22,
+  "shared_with": null
+ },
+ {
+  "name": "CDTMi_DTMj_CH_CTRL2",
+  "long_name": "CDTMi DTMj Channel Control Register 2",
+  "cat": "DTM死区",
+  "offset": "0E4008H+i*400H+j*40H",
+  "page": 412,
+  "cond": null,
+  "nfields": 32,
+  "shared_with": null
+ },
+ {
+  "name": "CDTMi_DTMj_CH_CTRL2_SR",
+  "long_name": "CDTMi DTMj Channel Control Register 2 Shadow",
+  "cat": "DTM死区",
+  "offset": "0E400CH+i*400H+j*40H",
+  "page": 415,
+  "cond": null,
+  "nfields": 32,
+  "shared_with": null
+ },
+ {
+  "name": "CDTMi_DTMj_CH_CTRL3",
+  "long_name": "CDTMi DTMj Channel Control Register 3",
+  "cat": "DTM死区",
+  "offset": "0E4028H+i*400H+j*40H",
+  "page": 418,
+  "cond": null,
+  "nfields": 23,
+  "shared_with": null
+ },
+ {
+  "name": "CDTMi_DTMj_CHz_DTV",
+  "long_name": "CDTMi DTMj Channel z Dead Time Reload Values",
+  "cat": "DTM死区",
+  "offset": "0E4014H+i*400H+j*40H+z*4",
+  "page": 421,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "CDTMi_DTMj_CH_SR",
+  "long_name": "CDTMi DTMj Channel Shadow Register",
+  "cat": "DTM死区",
+  "offset": "0E4024H+i*400H+j*40H",
+  "page": 422,
+  "cond": null,
+  "nfields": 99,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CHx_CTRL",
+  "long_name": "MCSi Channel x Control Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0020H+i*1000H+x*80H",
+  "page": 484,
+  "cond": null,
+  "nfields": 12,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CHx_PC",
+  "long_name": "MCSi Channel x Program Counter Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0040H+i*1000H+x*80H",
+  "page": 485,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CHx_Ry",
+  "long_name": "MCSi Channel x General Purpose Register y",
+  "cat": "MCS协处理器",
+  "offset": "0F0000H+i*1000H+x*80H+y*4",
+  "page": 486,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CHx_ACB",
+  "long_name": "MCSi Channel x ARU Control Bit Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0024H+i*1000H+x*80H",
+  "page": 486,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CHx_MHB",
+  "long_name": "MCSi Channel x Memory High Byte Register",
+  "cat": "MCS协处理器",
+  "offset": "0F003CH+i*1000H+x*80H",
+  "page": 487,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CHx_IRQ_NOTIFY",
+  "long_name": "MCSi Channel x Interrupt Notification Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0044H+i*1000H+x*80H",
+  "page": 488,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CHx_IRQ_EN",
+  "long_name": "MCSi Channel x Interrupt Enable Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0048H+i*1000H+x*80H",
+  "page": 489,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CHx_IRQ_FORCINT",
+  "long_name": "MCSi Channel x Force Interrupt Register",
+  "cat": "MCS协处理器",
+  "offset": "0F004CH+i*1000H+x*80H",
+  "page": 489,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CHx_IRQ_MODE",
+  "long_name": "MCSi Channel x Interrupt Mode Configuration Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0050H+i*1000H+x*80H",
+  "page": 490,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CHx_EIRQ_EN",
+  "long_name": "MCSi Channel x Error Interrupt Enable Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0054H+i*1000H+x*80H",
+  "page": 491,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CTRL_STAT",
+  "long_name": "MCSi Control and Status Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0064H+i*1000H",
+  "page": 492,
+  "cond": null,
+  "nfields": 9,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_REG_PROT",
+  "long_name": "MCSi Write Protection Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0060H+i*1000H",
+  "page": 495,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CTRG",
+  "long_name": "MCSi Clear Trigger Control Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0028H+i*1000H+x*80H",
+  "page": 496,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_STRG",
+  "long_name": "MCSi Set Trigger Control Register",
+  "cat": "MCS协处理器",
+  "offset": "0F002CH+i*1000H+x*80H",
+  "page": 497,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_RESET",
+  "long_name": "MCSi Reset Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0068H+i*1000H",
+  "page": 498,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CAT",
+  "long_name": "MCSi Cancel ARU Transfer Instruction Register",
+  "cat": "MCS协处理器",
+  "offset": "0F006CH+i*1000H",
+  "page": 498,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_CWT",
+  "long_name": "MCSi Cancel WURM Instruction Register",
+  "cat": "MCS协处理器",
+  "offset": "0F0070H+i*1000H",
+  "page": 499,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSi_ERR",
+  "long_name": "MCSi error register",
+  "cat": "MCS协处理器",
+  "offset": "0F007CH+i*1000H",
+  "page": 500,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCFG_CTRL",
+  "long_name": "MCFG Memory Layout Configuration Register",
+  "cat": "MCFG",
+  "offset": "000F40H",
+  "page": 505,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MAP_CTRL",
+  "long_name": "MAP Control Register",
+  "cat": "MAP映射",
+  "offset": "000F00H",
+  "page": 509,
+  "cond": null,
+  "nfields": 14,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_0",
+  "long_name": "DPLL Control Register 0",
+  "cat": "DPLL锁相环",
+  "offset": "028000H",
+  "page": 586,
+  "cond": null,
+  "nfields": 11,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_1",
+  "long_name": "DPLL Control Register 1",
+  "cat": "DPLL锁相环",
+  "offset": "028004H",
+  "page": 589,
+  "cond": null,
+  "nfields": 21,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_2",
+  "long_name": "DPLL Control Register 2",
+  "cat": "DPLL锁相环",
+  "offset": "028008H",
+  "page": 595,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_3",
+  "long_name": "DPLL Control Register 3",
+  "cat": "DPLL锁相环",
+  "offset": "02800CH",
+  "page": 596,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_4",
+  "long_name": "DPLL Control Register 4",
+  "cat": "DPLL锁相环",
+  "offset": "028010H",
+  "page": 597,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_5",
+  "long_name": "DPLL Control Register 5",
+  "cat": "DPLL锁相环",
+  "offset": "028014H",
+  "page": 598,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_ACT_STA",
+  "long_name": "DPLL ACTION Status Register with Connected Shadow Register",
+  "cat": "DPLL锁相环",
+  "offset": "028018H",
+  "page": 599,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_OSW",
+  "long_name": "DPLL Offset and Switch Old/New Address Register",
+  "cat": "DPLL锁相环",
+  "offset": "02801CH",
+  "page": 600,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_AOSV_2",
+  "long_name": "DPLL Address Offset Register of RAM 2 Regions",
+  "cat": "DPLL锁相环",
+  "offset": "028020H",
+  "page": 602,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_APT",
+  "long_name": "DPLL Actual RAM Pointer Address for TRIGGER",
+  "cat": "DPLL锁相环",
+  "offset": "028024H",
+  "page": 603,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_APS",
+  "long_name": "DPLL Actual RAM Pointer Address for STATE",
+  "cat": "DPLL锁相环",
+  "offset": "028028H",
+  "page": 605,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_APT_2C",
+  "long_name": "DPLL Actual RAM Pointer for Region 2C",
+  "cat": "DPLL锁相环",
+  "offset": "02802CH",
+  "page": 606,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_APS_1C3",
+  "long_name": "DPLL Actual RAM Pointer for RAM Region 1C3",
+  "cat": "DPLL锁相环",
+  "offset": "028030H",
+  "page": 607,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NUTC",
+  "long_name": "DPLL Number of Recent TRIGGER Events Used for Calculations",
+  "cat": "DPLL锁相环",
+  "offset": "028034H",
+  "page": 608,
+  "cond": null,
+  "nfields": 9,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NUSC",
+  "long_name": "DPLL Number of Recent STATE Events Used for Calculations",
+  "cat": "DPLL锁相环",
+  "offset": "028038H",
+  "page": 611,
+  "cond": null,
+  "nfields": 9,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NTI_CNT",
+  "long_name": "DPLL Number of Active TRIGGER Events to Interrupt",
+  "cat": "DPLL锁相环",
+  "offset": "02803CH",
+  "page": 612,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_IRQ_NOTIFY",
+  "long_name": "DPLL Interrupt Notification Register",
+  "cat": "DPLL锁相环",
+  "offset": "028040H",
+  "page": 613,
+  "cond": null,
+  "nfields": 29,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_IRQ_EN",
+  "long_name": "DPLL Interrupt Enable Register",
+  "cat": "DPLL锁相环",
+  "offset": "028044H",
+  "page": 616,
+  "cond": null,
+  "nfields": 29,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_IRQ_FORCINT",
+  "long_name": "DPLL Interrupt Force Register",
+  "cat": "DPLL锁相环",
+  "offset": "028048H",
+  "page": 619,
+  "cond": null,
+  "nfields": 29,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_IRQ_MODE",
+  "long_name": "DPLL Interrupt Mode Register",
+  "cat": "DPLL锁相环",
+  "offset": "02804CH",
+  "page": 621,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_EIRQ_EN",
+  "long_name": "DPLL Error Interrupt Enable Register",
+  "cat": "DPLL锁相环",
+  "offset": "028050H",
+  "page": 621,
+  "cond": null,
+  "nfields": 31,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_INC_CNT2",
+  "long_name": "DPLL Counter for Pulses for TBU_TS2 to be Sent in Automatic End Mode",
+  "cat": "DPLL锁相环",
+  "offset": "0280B4H",
+  "page": 625,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_APT_SYNC",
+  "long_name": "DPLL Old RAM Pointer and Offset Value for TRIGGER",
+  "cat": "DPLL锁相环",
+  "offset": "0280B8H",
+  "page": 625,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_APS_SYNC",
+  "long_name": "DPLL Old RAM Pointer and Offset Value for STATE",
+  "cat": "DPLL锁相环",
+  "offset": "0280BCH",
+  "page": 627,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TBU_TS0_T",
+  "long_name": "DPLL TBU_TS0 Value at Last TRIGGER Event",
+  "cat": "DPLL锁相环",
+  "offset": "0280C0H",
+  "page": 628,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TBU_TS0_S",
+  "long_name": "DPLL TBU_TS0 Value at Last STATE Event",
+  "cat": "DPLL锁相环",
+  "offset": "0280C4H",
+  "page": 628,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_ADD_IN_LD1",
+  "long_name": "DPLL Direct Load Input Value for SUB_INC1",
+  "cat": "DPLL锁相环",
+  "offset": "0280C8H",
+  "page": 629,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_ADD_IN_LD2",
+  "long_name": "DPLL Direct Load Input Value for SUB_INC2",
+  "cat": "DPLL锁相环",
+  "offset": "0280CCH",
+  "page": 630,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_STATUS",
+  "long_name": "DPLL Status Register",
+  "cat": "DPLL锁相环",
+  "offset": "0280FCH",
+  "page": 631,
+  "cond": null,
+  "nfields": 29,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_ID_PMTR_z",
+  "long_name": "DPLL ID Information for Input Signal PMT z Register",
+  "cat": "DPLL锁相环",
+  "offset": "028100H+z*4",
+  "page": 637,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_0_SHADOW_TRIGGER",
+  "long_name": "DPLL Control 0 Shadow Trigger Register",
+  "cat": "DPLL锁相环",
+  "offset": "0281E0H",
+  "page": 637,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_0_SHADOW_STATE",
+  "long_name": "DPLL Control 0 Shadow STATE Register",
+  "cat": "DPLL锁相环",
+  "offset": "0281E4H",
+  "page": 638,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_1_SHADOW_TRIGGER",
+  "long_name": "DPLL Control 1 Shadow TRIGGER Register",
+  "cat": "DPLL锁相环",
+  "offset": "0281E8H",
+  "page": 639,
+  "cond": null,
+  "nfields": 7,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_1_SHADOW_STATE",
+  "long_name": "DPLL Control 1 Shadow STATE Register",
+  "cat": "DPLL锁相环",
+  "offset": "0281ECH",
+  "page": 640,
+  "cond": null,
+  "nfields": 9,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_RAM_INI",
+  "long_name": "DPLL RAM Initialization Register",
+  "cat": "DPLL锁相环",
+  "offset": "0281FCH",
+  "page": 641,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TS_T",
+  "long_name": "DPLL Actual TRIGGER Time Stamp Value",
+  "cat": "DPLL锁相环",
+  "offset": "028400H",
+  "page": 642,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TS_T_OLD",
+  "long_name": "DPLL Previous TRIGGER Time Stamp Value",
+  "cat": "DPLL锁相环",
+  "offset": "028404H",
+  "page": 642,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_FTV_T",
+  "long_name": "DPLL Actual TRIGGER Filter Value",
+  "cat": "DPLL锁相环",
+  "offset": "028408H",
+  "page": 643,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TS_S",
+  "long_name": "DPLL Actual STATE Time Stamp",
+  "cat": "DPLL锁相环",
+  "offset": "028410H",
+  "page": 644,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TS_S_OLD",
+  "long_name": "DPLL Previous STATE Time Stamp",
+  "cat": "DPLL锁相环",
+  "offset": "028414H",
+  "page": 644,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_FTV_S",
+  "long_name": "DPLL Actual STATE Filter Value",
+  "cat": "DPLL锁相环",
+  "offset": "028418H",
+  "page": 645,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_THMI",
+  "long_name": "DPLL TRIGGER Hold Time Minimum Value",
+  "cat": "DPLL锁相环",
+  "offset": "028420H",
+  "page": 646,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_THMA",
+  "long_name": "DPLL TRIGGER Hold Time Maximum Value",
+  "cat": "DPLL锁相环",
+  "offset": "028424H",
+  "page": 647,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_THVAL",
+  "long_name": "DPLL Measured TRIGGER Hold Time Value",
+  "cat": "DPLL锁相环",
+  "offset": "028428H",
+  "page": 648,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TOV",
+  "long_name": "DPLL Time Out Value of Active TRIGGER Slope",
+  "cat": "DPLL锁相环",
+  "offset": "028430H",
+  "page": 648,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TOV_S",
+  "long_name": "DPLL Time Out Value of Active STATE Slope",
+  "cat": "DPLL锁相环",
+  "offset": "028434H",
+  "page": 649,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_ADD_IN_CAL1",
+  "long_name": "DPLL Calculated ADD_IN Value for SUB_INC1 Generation",
+  "cat": "DPLL锁相环",
+  "offset": "028438H",
+  "page": 650,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_ADD_IN_CAL2",
+  "long_name": "DPLL Calculated ADD_IN Value for SUB_INC2 Generation",
+  "cat": "DPLL锁相环",
+  "offset": "02843CH",
+  "page": 651,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_MPVAL1",
+  "long_name": "DPLL Missing Pulses to be Added or Subtracted Directly 1",
+  "cat": "DPLL锁相环",
+  "offset": "028440H",
+  "page": 652,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_MPVAL2",
+  "long_name": "DPLL Missing Pulses to be Added or Subtracted Directly 2",
+  "cat": "DPLL锁相环",
+  "offset": "028444H",
+  "page": 653,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NMB_T_TAR",
+  "long_name": "DPLL Target Number of Pulses to be Sent in Normal Mode",
+  "cat": "DPLL锁相环",
+  "offset": "028448H",
+  "page": 654,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NMB_T_TAR_OLD",
+  "long_name": "DPLL Last but One Target Number of Pulses to be Sent in Normal Mode",
+  "cat": "DPLL锁相环",
+  "offset": "02844CH",
+  "page": 655,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NMB_S_TAR",
+  "long_name": "DPLL Target Number of Pulses to be Sent in Emergency Mode",
+  "cat": "DPLL锁相环",
+  "offset": "028450H",
+  "page": 656,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NMB_S_TAR_OLD",
+  "long_name": "DPLL Last but One Target Number of Pulses to be Sent in Emergency Mode",
+  "cat": "DPLL锁相环",
+  "offset": "028454H",
+  "page": 657,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_RCDT_TX",
+  "long_name": "DPLL Reciprocal Value of the Expected Increment Duration of TRIGGER",
+  "cat": "DPLL锁相环",
+  "offset": "028460H",
+  "page": 658,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_RCDT_SX",
+  "long_name": "DPLL Reciprocal Value of the Expected Increment Duration of STATE",
+  "cat": "DPLL锁相环",
+  "offset": "028464H",
+  "page": 658,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_RCDT_TX_NOM",
+  "long_name": "DPLL Reciprocal Value of the Expected Nominal Increment Duration of TRIGGER",
+  "cat": "DPLL锁相环",
+  "offset": "028468H",
+  "page": 659,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_RCDT_SX_NOM",
+  "long_name": "DPLL Reciprocal Value of the Expected Nominal Increment Duration of STATE",
+  "cat": "DPLL锁相环",
+  "offset": "02846CH",
+  "page": 660,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_RDT_T_ACT",
+  "long_name": "DPLL Reciprocal Value of the Last Increment of TRIGGER",
+  "cat": "DPLL锁相环",
+  "offset": "028470H",
+  "page": 661,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_RDT_S_ACT",
+  "long_name": "DPLL Reciprocal Value of the Last Increment of STATE",
+  "cat": "DPLL锁相环",
+  "offset": "028474H",
+  "page": 661,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_DT_T_ACT",
+  "long_name": "DPLL Duration of the Last TRIGGER Increment",
+  "cat": "DPLL锁相环",
+  "offset": "028478H",
+  "page": 662,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_DT_S_ACT",
+  "long_name": "DPLL Duration of the Last STATE Increment",
+  "cat": "DPLL锁相环",
+  "offset": "02847CH",
+  "page": 663,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_EDT_T",
+  "long_name": "DPLL Difference of Prediction to Actual Value of the Last TRIGGER Increment",
+  "cat": "DPLL锁相环",
+  "offset": "028480H",
+  "page": 664,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_MEDT_T",
+  "long_name": "DPLL Weighted Difference of Prediction Errors of TRIGGER",
+  "cat": "DPLL锁相环",
+  "offset": "028484H",
+  "page": 664,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_EDT_S",
+  "long_name": "DPLL Difference of Prediction to Actual Value of the Last STATE Increment",
+  "cat": "DPLL锁相环",
+  "offset": "028488H",
+  "page": 665,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_MEDT_S",
+  "long_name": "DPLL Weighted Difference of Prediction Errors of STATE",
+  "cat": "DPLL锁相环",
+  "offset": "02848CH",
+  "page": 666,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CDT_TX",
+  "long_name": "DPLL Prediction of the Actual TRIGGER Increment Duration",
+  "cat": "DPLL锁相环",
+  "offset": "028490H",
+  "page": 667,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CDT_SX",
+  "long_name": "DPLL Prediction of the Actual STATE Increment Duration",
+  "cat": "DPLL锁相环",
+  "offset": "028494H",
+  "page": 667,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CDT_TX_NOM",
+  "long_name": "DPLL Prediction of the Nominal TRIGGER Increment Duration",
+  "cat": "DPLL锁相环",
+  "offset": "028498H",
+  "page": 668,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CDT_SX_NOM",
+  "long_name": "DPLL Prediction of the Nominal STATE Increment Duration",
+  "cat": "DPLL锁相环",
+  "offset": "02849CH",
+  "page": 669,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TLR",
+  "long_name": "DPLL TRIGGER Locking Range",
+  "cat": "DPLL锁相环",
+  "offset": "0284A0H",
+  "page": 669,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_SLR",
+  "long_name": "DPLL STATE Locking Range",
+  "cat": "DPLL锁相环",
+  "offset": "0284A4H",
+  "page": 670,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_PDT_z",
+  "long_name": "DPLL Projected Increment Sum Relations for Action z",
+  "cat": "DPLL锁相环",
+  "offset": "028500H+z*4",
+  "page": 671,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_MLS2",
+  "long_name": "",
+  "cat": "DPLL锁相环",
+  "offset": "0285C4H",
+  "page": 673,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CNT_NUM_1",
+  "long_name": "DPLL Number of Sub-Pulses of SUB_INC1 in Continuous Mode",
+  "cat": "DPLL锁相环",
+  "offset": "0285C8H",
+  "page": 673,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CNT_NUM_2",
+  "long_name": "DPLL Number of Sub-Pulses of SUB_INC2 in Continuous Mode",
+  "cat": "DPLL锁相环",
+  "offset": "0285CCH",
+  "page": 674,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_PVT",
+  "long_name": "DPLL Plausibility Value of Next TRIGGER Slope",
+  "cat": "DPLL锁相环",
+  "offset": "0285D0H",
+  "page": 675,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_PSTC",
+  "long_name": "DPLL Actual Calculated Position Stamp of TRIGGER",
+  "cat": "DPLL锁相环",
+  "offset": "0285E0H",
+  "page": 676,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_PSSC",
+  "long_name": "DPLL Actual Calculated Position Stamp of STATE",
+  "cat": "DPLL锁相环",
+  "offset": "0285E4H",
+  "page": 677,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_PSTM",
+  "long_name": "DPLL Measured Position Stamp at Last TRIGGER Input",
+  "cat": "DPLL锁相环",
+  "offset": "0285E8H",
+  "page": 678,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_PSTM_OLD",
+  "long_name": "DPLL Measured Position Stamp at Last but One TRIGGER Input",
+  "cat": "DPLL锁相环",
+  "offset": "0285ECH",
+  "page": 678,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_PSSM",
+  "long_name": "DPLL Measured Position Stamp at Last STATE Input",
+  "cat": "DPLL锁相环",
+  "offset": "0285F0H",
+  "page": 679,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_PSSM_OLD",
+  "long_name": "DPLL Measured Position Stamp at Last but One STATE Input",
+  "cat": "DPLL锁相环",
+  "offset": "0285F4H",
+  "page": 680,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NMB_T",
+  "long_name": "DPLL Number of Pulses to be Sent in Normal Mode",
+  "cat": "DPLL锁相环",
+  "offset": "0285F8H",
+  "page": 681,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NMB_S",
+  "long_name": "DPLL Number of Pulses to be Sent in Emergency Mode",
+  "cat": "DPLL锁相环",
+  "offset": "0285FCH",
+  "page": 681,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TSF_Si",
+  "long_name": "DPLL Time Stamp Values of the Nominal STATE i Events in FULL_SCALE",
+  "cat": "DPLL锁相环",
+  "offset": "028700H+i*4",
+  "page": 683,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_ADT_Si",
+  "long_name": "DPLL Adapt and Profile Values of the STATE i Increments in FULL_SCALE",
+  "cat": "DPLL锁相环",
+  "offset": "028800H+i*4",
+  "page": 684,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_DT_Si",
+  "long_name": "DPLL Nominal STATE i Increment Duration in FULL_SCALE",
+  "cat": "DPLL锁相环",
+  "offset": "028900H+i*4",
+  "page": 685,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TSACz",
+  "long_name": "DPLL Calculated Time Value to start Action z Register",
+  "cat": "DPLL锁相环",
+  "offset": "028E00H+z*4",
+  "page": 686,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_PSACz",
+  "long_name": "DPLL ACTION Position/Value Action z Request Register",
+  "cat": "DPLL锁相环",
+  "offset": "028E80H+z*4",
+  "page": 686,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_ACB_z",
+  "long_name": "DPLL Control Bits Register z for up to 32 Actions",
+  "cat": "DPLL锁相环",
+  "offset": "028F00H+z*4",
+  "page": 687,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_11",
+  "long_name": "DPLL Control Register 11",
+  "cat": "DPLL锁相环",
+  "offset": "028F20H",
+  "page": 689,
+  "cond": null,
+  "nfields": 32,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_THVAL2",
+  "long_name": "DPLL Immediate THVAL Value Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F24H",
+  "page": 697,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TIDEL",
+  "long_name": "DPLL Additional TRIGGER Input Delay Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F28H",
+  "page": 698,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_SIDEL",
+  "long_name": "DPLL Additional STATE Input Delay Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F2CH",
+  "page": 698,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTN_MIN",
+  "long_name": "DPLL Minimum CDT_T Nominal Value Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F6CH",
+  "page": 699,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTN_MAX",
+  "long_name": "DPLL Maximum CDT_T Nominal Value Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F70H",
+  "page": 699,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CSN_MIN",
+  "long_name": "DPLL Minimum CDT_S Nominal Value Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F74H",
+  "page": 700,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CSN_MAX",
+  "long_name": "DPLL Maximum CDT_S Nominal Value Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F78H",
+  "page": 700,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_STA",
+  "long_name": "DPLL Status of the State Machine States Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F40H",
+  "page": 701,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_INCF1_OFFSET",
+  "long_name": "DPLL Start Value of the ADD_IN_ADDER1 Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F44H",
+  "page": 705,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_INCF2_OFFSET",
+  "long_name": "DPLL Start Value of the ADD_IN_ADDER2 Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F48H",
+  "page": 705,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_STA_MASK",
+  "long_name": "DPLL Trigger Masks for Signals DPLL_STA_T and DPLL_STA_S",
+  "cat": "DPLL锁相环",
+  "offset": "028F54H",
+  "page": 707,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_STA_FLAG",
+  "long_name": "DPLL STA Flag Register",
+  "cat": "DPLL锁相环",
+  "offset": "028F58H",
+  "page": 708,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_INC_CNT1_MASK",
+  "long_name": "DPLL INC_CNT1 Trigger Mask",
+  "cat": "DPLL锁相环",
+  "offset": "028F5CH",
+  "page": 709,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_INC_CNT2_MASK",
+  "long_name": "DPLL INC_CNT2 Trigger Mask",
+  "cat": "DPLL锁相环",
+  "offset": "028F60H",
+  "page": 710,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NUSC_EXT1",
+  "long_name": "DPLL Extension Register Number 1 for DPLL_NUSC 4",
+  "cat": "DPLL锁相环",
+  "offset": "028F64H",
+  "page": 710,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NUSC_EXT2",
+  "long_name": "DPLL Extension Register Number 2 for DPLL_NUSC 4",
+  "cat": "DPLL锁相环",
+  "offset": "028F68H",
+  "page": 711,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_APS_EXT",
+  "long_name": "DPLL Extension Register for DPLL_APS",
+  "cat": "DPLL锁相环",
+  "offset": "028F38H",
+  "page": 713,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_APS_1C3_EXT",
+  "long_name": "DPLL Extension Register for DPLL_APS_1C3",
+  "cat": "DPLL锁相环",
+  "offset": "028F3CH",
+  "page": 714,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_APS_SYNC_EXT",
+  "long_name": "DPLL Extension Register for DPLL_APS_SYNC",
+  "cat": "DPLL锁相环",
+  "offset": "028F30H",
+  "page": 715,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_CTRL_EXT",
+  "long_name": "DPLL Extension Register for DPLL_CTRL",
+  "cat": "DPLL锁相环",
+  "offset": "028F34H",
+  "page": 717,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_PSAi",
+  "long_name": "DPLL ACTION_i Position/Value Request",
+  "cat": "DPLL锁相环",
+  "offset": "028200H+i*4",
+  "page": 718,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_DLAi",
+  "long_name": "DPLL ACTION_i Time to React before PSAi",
+  "cat": "DPLL锁相环",
+  "offset": "028280H+i*4",
+  "page": 718,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_NAi",
+  "long_name": "DPLL Calculated Number of TRIGGER/STATE Increments to ACTION_i",
+  "cat": "DPLL锁相环",
+  "offset": "028300H+i*4",
+  "page": 719,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_DTAi",
+  "long_name": "DPLL Calculated Relative TIME to ACTION_i",
+  "cat": "DPLL锁相环",
+  "offset": "028380H+i*4",
+  "page": 720,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_RDT_Ti",
+  "long_name": "",
+  "cat": "DPLL锁相环",
+  "offset": "02C000H",
+  "page": 721,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "DPLL_TSF_Ti",
+  "long_name": "increment.",
+  "cat": "DPLL锁相环",
+  "offset": "02C000H",
+  "page": 722,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB0",
+  "long_name": "MCS to DPLL Data Exchange Buffer 0 (007800H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007800H",
+  "page": 725,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB1",
+  "long_name": "MCS to DPLL Data Exchange Buffer 1 (007804H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007804H",
+  "page": 726,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB2",
+  "long_name": "MCS to DPLL Data Exchange Buffer 2 (007808H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007808H",
+  "page": 726,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB3",
+  "long_name": "MCS to DPLL Data Exchange Buffer 3 (00780CH) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "00780CH",
+  "page": 727,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB4",
+  "long_name": "MCS to DPLL Data Exchange Buffer 4 (007810H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007810H",
+  "page": 728,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB5",
+  "long_name": "MCS to DPLL Data Exchange Buffer 5 (007814H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007814H",
+  "page": 729,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB6",
+  "long_name": "MCS to DPLL Data Exchange Buffer 6 (007818H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007818H",
+  "page": 729,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB7",
+  "long_name": "MCS to DPLL Data Exchange Buffer 7 (00781CH) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "00781CH",
+  "page": 730,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB8",
+  "long_name": "MCS to DPLL Data Exchange Buffer 8 (007820H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007820H",
+  "page": 731,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB9",
+  "long_name": "MCS to DPLL Data Exchange Buffer 9 (007824H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007824H",
+  "page": 731,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB10",
+  "long_name": "MCS to DPLL Data Exchange Buffer 10 (007828H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007828H",
+  "page": 732,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB11",
+  "long_name": "MCS to DPLL Data Exchange Buffer 11 (00782CH) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "00782CH",
+  "page": 732,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB12",
+  "long_name": "MCS to DPLL Data Exchange Buffer 12 (007830H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007830H",
+  "page": 733,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB13",
+  "long_name": "MCS to DPLL Data Exchange Buffer 13 (007834H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007834H",
+  "page": 734,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB14",
+  "long_name": "MCS to DPLL Data Exchange Buffer 14 (007838H) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "007838H",
+  "page": 734,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCS2DPLL_DEB15",
+  "long_name": "MCS to DPLL Data Exchange Buffer 15 (00783CH) PowerOn Reset Value: 0000 0000H",
+  "cat": "MCS协处理器",
+  "offset": "00783CH",
+  "page": 735,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_CTRL_STAT",
+  "long_name": "SPEi Control Status Register",
+  "cat": "SPE传感器",
+  "offset": "000800H+i*80H",
+  "page": 745,
+  "cond": null,
+  "nfields": 16,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_PAT",
+  "long_name": "SPEi Input Pattern Definition Register",
+  "cat": "SPE传感器",
+  "offset": "000804H+i*80H",
+  "page": 747,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_OUT_PATz",
+  "long_name": "SPEi Output Definition Register z",
+  "cat": "SPE传感器",
+  "offset": "000808H+i*80H+z*4",
+  "page": 747,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_OUT_CTRL",
+  "long_name": "SPEi Output Control Register",
+  "cat": "SPE传感器",
+  "offset": "000828H+i*80H",
+  "page": 748,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_REV_CNT",
+  "long_name": "SPEi Input Revolution Counter",
+  "cat": "SPE传感器",
+  "offset": "000840H+i*80H",
+  "page": 749,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_REV_CMP",
+  "long_name": "SPEi Revolution Counter Compare Value",
+  "cat": "SPE传感器",
+  "offset": "000844H+i*80H",
+  "page": 749,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_IRQ_NOTIFY",
+  "long_name": "SPEi Interrupt Notification Register",
+  "cat": "SPE传感器",
+  "offset": "00082CH+i*80H",
+  "page": 750,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_IRQ_EN",
+  "long_name": "SPEi Interrupt Enable Register",
+  "cat": "SPE传感器",
+  "offset": "000830H+i*80H",
+  "page": 751,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_IRQ_FORCINT",
+  "long_name": "SPEi Interrupt Generation by Software",
+  "cat": "SPE传感器",
+  "offset": "000834H+i*80H",
+  "page": 752,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_IRQ_MODE",
+  "long_name": "SPEi Interrupt Mode Configuration Register",
+  "cat": "SPE传感器",
+  "offset": "000838H+i*80H",
+  "page": 753,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_EIRQ_EN",
+  "long_name": "SPEi Error Interrupt Enable Register",
+  "cat": "SPE传感器",
+  "offset": "00083CH+i*80H",
+  "page": 753,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_CTRL_STAT2",
+  "long_name": "SPEi Control Status Register 2",
+  "cat": "SPE传感器",
+  "offset": "000848H+i*80H",
+  "page": 754,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "SPEi_CMD",
+  "long_name": "SPEi Command register",
+  "cat": "SPE传感器",
+  "offset": "00084CH+i*80H",
+  "page": 755,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_0",
+  "long_name": "MAP, CMP, SPE",
+  "cat": "ICM中断集中",
+  "offset": "000600H",
+  "page": 764,
+  "cond": null,
+  "nfields": 15,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_1",
+  "long_name": "ICM Interrupt Group Register Covering DPLL",
+  "cat": "ICM中断集中",
+  "offset": "000604H",
+  "page": 765,
+  "cond": null,
+  "nfields": 28,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_2",
+  "long_name": "ICM Interrupt Group Register Covering TIM0, TIM1, TIM2, TIM3",
+  "cat": "ICM中断集中",
+  "offset": "000608H",
+  "page": 767,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_3",
+  "long_name": "ICM Interrupt Group Register Covering TIM4, TIM5, TIM6, TIM7",
+  "cat": "ICM中断集中",
+  "offset": "00060CH",
+  "page": 769,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_4",
+  "long_name": "ICM Interrupt Group Register Covering MCS0 to MCS3 Sub-Modules",
+  "cat": "ICM中断集中",
+  "offset": "000610H",
+  "page": 770,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_5",
+  "long_name": "ICM Interrupt Group Register Covering MCS4 to MCS6 Sub-Modules",
+  "cat": "ICM中断集中",
+  "offset": "000614H",
+  "page": 771,
+  "cond": null,
+  "nfields": 10,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_9",
+  "long_name": "",
+  "cat": "ICM中断集中",
+  "offset": "000624H",
+  "page": 775,
+  "cond": null,
+  "nfields": 12,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_MEI",
+  "long_name": "ICM Interrupt Group Register for Module Error Interrupt Information",
+  "cat": "ICM中断集中",
+  "offset": "000630H",
+  "page": 778,
+  "cond": null,
+  "nfields": 10,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_CEI0",
+  "long_name": "ICM Interrupt Group Register 0 for Channel Error Interrupt Information",
+  "cat": "ICM中断集中",
+  "offset": "000634H",
+  "page": 780,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_CEI1",
+  "long_name": "ICM Interrupt Group Register 1 for Channel Error Interrupt Information",
+  "cat": "ICM中断集中",
+  "offset": "000638H",
+  "page": 781,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_CEI2",
+  "long_name": "ICM Interrupt Group Register 2 for Channel Error Interrupt Information",
+  "cat": "ICM中断集中",
+  "offset": "00063CH",
+  "page": 782,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_CEI3",
+  "long_name": "ICM Interrupt Group Register 3 for Channel Error Interrupt Information",
+  "cat": "ICM中断集中",
+  "offset": "000640H",
+  "page": 783,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_CEI4",
+  "long_name": "ICM Interrupt Group Register 4 for Channel Error Interrupt Information",
+  "cat": "ICM中断集中",
+  "offset": "000644H",
+  "page": 784,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_MCSi_CI",
+  "long_name": "ICM Interrupt Group MCS i for Channel Interrupt Information",
+  "cat": "ICM中断集中",
+  "offset": "000720H+i*4",
+  "page": 785,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_MCSi_CEI",
+  "long_name": "ICM Interrupt Group MCS i for Channel Error Interrupt information",
+  "cat": "ICM中断集中",
+  "offset": "000664H+i*4",
+  "page": 785,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_SPE_CI",
+  "long_name": "ICM Interrupt Group SPE for Module Interrupt Information",
+  "cat": "ICM中断集中",
+  "offset": "000770H",
+  "page": 786,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_SPE_CEI",
+  "long_name": "ICM Interrupt Group SPE for Module Error Interrupt Information",
+  "cat": "ICM中断集中",
+  "offset": "0006B4H",
+  "page": 787,
+  "cond": null,
+  "nfields": 16,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_CLS_k_MEI",
+  "long_name": "",
+  "cat": "ICM中断集中",
+  "offset": "000710H+k*4",
+  "page": 791,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "CMP_EN",
+  "long_name": "CMP Comparator Enable Register",
+  "cat": "CMP比较",
+  "offset": "000200H",
+  "page": 796,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "CMP_IRQ_NOTIFY",
+  "long_name": "CMP Event Notification Register",
+  "cat": "CMP比较",
+  "offset": "000204H",
+  "page": 796,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "CMP_IRQ_EN",
+  "long_name": "CMP Interrupt Enable Register",
+  "cat": "CMP比较",
+  "offset": "000208H",
+  "page": 797,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "CMP_IRQ_FORCINT",
+  "long_name": "CMP Interrupt Force Register",
+  "cat": "CMP比较",
+  "offset": "00020CH",
+  "page": 798,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "CMP_IRQ_MODE",
+  "long_name": "CMP Interrupt Mode Configuration Register",
+  "cat": "CMP比较",
+  "offset": "000210H",
+  "page": 798,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CMP_EIRQ_EN",
+  "long_name": "CMP error interrupt enable register",
+  "cat": "CMP比较",
+  "offset": "000214H",
+  "page": 799,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "MON_STATUS",
+  "long_name": "Monitor Status Register",
+  "cat": "MON监控",
+  "offset": "000180H",
+  "page": 803,
+  "cond": null,
+  "nfields": 6,
+  "shared_with": null
+ },
+ {
+  "name": "MON_ACTIVITY_0",
+  "long_name": "Monitor Activity Register 0",
+  "cat": "MON监控",
+  "offset": "000184H",
+  "page": 804,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "MON_ACTIVITY_1",
+  "long_name": "Monitor Activity Register 1",
+  "cat": "MON监控",
+  "offset": "000188H",
+  "page": 805,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "MON_ACTIVITY_MCSz",
+  "long_name": "Monitor Activity Register for MCS z",
+  "cat": "MON监控",
+  "offset": "00018CH+z*4",
+  "page": 805,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CLC",
+  "long_name": "Clock Control Register",
+  "cat": "TOP顶层",
+  "offset": "09FD00H",
+  "page": 814,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "OCS",
+  "long_name": "OCDS Control and Status (09FD38H) Debug Reset Value: 0000 0000H",
+  "cat": "TOP顶层",
+  "offset": "09FD38H",
+  "page": 815,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ACCEN0",
+  "long_name": "Access Enable Register 0",
+  "cat": "实现章节寄存器",
+  "offset": "09FD10H",
+  "page": 816,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "ACCEN1",
+  "long_name": "Access Enable Register 1",
+  "cat": "实现章节寄存器",
+  "offset": "09FD14H",
+  "page": 816,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "RESET1",
+  "long_name": "Kernel Reset Register 0",
+  "cat": "实现章节寄存器",
+  "offset": "09FD08H",
+  "page": 817,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "RESET2",
+  "long_name": "Kernel Reset Register 1",
+  "cat": "实现章节寄存器",
+  "offset": "09FD0CH",
+  "page": 818,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "RESET_CLR",
+  "long_name": "Kernel Reset Status Clear Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FD04H",
+  "page": 818,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TOUTSELn",
+  "long_name": "Timer Output Select Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FD60H+n*4",
+  "page": 821,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "TIMnINSEL",
+  "long_name": "TIMn Input Select Register",
+  "cat": "TIM输入",
+  "offset": "09FD40H+n*4",
+  "page": 822,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "DTMAUXINSEL",
+  "long_name": "DTM_AUX Input Selection Register",
+  "cat": "DTM死区",
+  "offset": "09FFD8H",
+  "page": 824,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "MSCiINLCON",
+  "long_name": "MSCi Input Low Control Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FF90H+i*12",
+  "page": 829,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "MSCiINHCON",
+  "long_name": "MSCi Input High Control Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FF94H+i*12",
+  "page": 829,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "MSCiINLEXTCON",
+  "long_name": "MSCi Input Low Extended Control Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FF98H+i*12",
+  "page": 829,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "DSADCINSELi",
+  "long_name": "DSADC Input Select i Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FE00H+i*4",
+  "page": 832,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "DSADCOUTSELi0",
+  "long_name": "DSADC Output Select i0 Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FE20H+i*8",
+  "page": 832,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "DSADCOUTSELi1",
+  "long_name": "DSADC Output Select i1 Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FE24H+i*8",
+  "page": 833,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "ADCTRIGiOUT0",
+  "long_name": "ADC Trigger i Output Select 0 Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FE40H+i*8",
+  "page": 834,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "ADCTRIGiOUT1",
+  "long_name": "ADC Trigger i Output Select 1 Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FE44H+i*8",
+  "page": 834,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "CANOUTSEL0",
+  "long_name": "CAN0/CAN1 Output Select Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FFDCH",
+  "page": 839,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "CANOUTSEL1",
+  "long_name": "CAN2 Output Select Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FFE0H",
+  "page": 839,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "LCDCDCOUTSEL",
+  "long_name": "LCDCDC Output Select Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FFD4H",
+  "page": 841,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "PSI5OUTSEL",
+  "long_name": "PSI5 Output Select Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FFCCH",
+  "page": 844,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "PSI5SOUTSEL",
+  "long_name": "PSI5-S Output Select Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FFD0H",
+  "page": 844,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "DXOUTCON",
+  "long_name": "Data Exchange Output Control Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FE70H",
+  "page": 846,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "TRIGOUTn",
+  "long_name": "Trigger Output Register n",
+  "cat": "实现章节寄存器",
+  "offset": "09FE74H+n*4",
+  "page": 846,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "INTOUTn",
+  "long_name": "Interrupt Output Register n",
+  "cat": "实现章节寄存器",
+  "offset": "09FE9CH+n*4",
+  "page": 847,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSTRIGOUTSEL",
+  "long_name": "Trigger Output Select Register",
+  "cat": "MCS协处理器",
+  "offset": "09FEC4H",
+  "page": 847,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "MCSINTSTAT",
+  "long_name": "MCS Interrupt Status Register",
+  "cat": "MCS协处理器",
+  "offset": "09FEC8H",
+  "page": 848,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "MCSINTCLR",
+  "long_name": "MCS Interrupt Clear Register",
+  "cat": "MCS协处理器",
+  "offset": "09FECCH",
+  "page": 849,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "DXINCON",
+  "long_name": "Data Exchange Input Control Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FED0H",
+  "page": 850,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "DATAINn",
+  "long_name": "Data Input n Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FED4H+n*4",
+  "page": 851,
+  "cond": null,
+  "nfields": 1,
+  "shared_with": null
+ },
+ {
+  "name": "OTSS",
+  "long_name": "OCDS Trigger Set Select Register (09FD28H) Debug Reset Value: 0000 0000H",
+  "cat": "OCDS调试",
+  "offset": "09FD28H",
+  "page": 859,
+  "cond": null,
+  "nfields": 5,
+  "shared_with": null
+ },
+ {
+  "name": "OTSC0",
+  "long_name": "OCDS Trigger Set Control 0 Register (09FD2CH) Debug Reset Value: 0000 0000H",
+  "cat": "OCDS调试",
+  "offset": "09FD2CH",
+  "page": 861,
+  "cond": null,
+  "nfields": 9,
+  "shared_with": null
+ },
+ {
+  "name": "OTSC1",
+  "long_name": "OCDS Trigger Set Control 1 Register (09FD30H) Debug Reset Value: 0000 0000H",
+  "cat": "OCDS调试",
+  "offset": "09FD30H",
+  "page": 862,
+  "cond": null,
+  "nfields": 4,
+  "shared_with": null
+ },
+ {
+  "name": "ODA",
+  "long_name": "OCDS Debug Access Register (09FD34H) Debug Reset Value: 0000 0000H",
+  "cat": "OCDS调试",
+  "offset": "09FD34H",
+  "page": 863,
+  "cond": null,
+  "nfields": 2,
+  "shared_with": null
+ },
+ {
+  "name": "OTBU0T",
+  "long_name": "OCDS TBU0 Trigger Register (09FD18H) Debug Reset Value: 0000 0000H",
+  "cat": "OCDS调试",
+  "offset": "09FD18H",
+  "page": 864,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "OTBU1T",
+  "long_name": "OCDS TBU1 Trigger Register (09FD1CH) Debug Reset Value: 0000 0000H",
+  "cat": "OCDS调试",
+  "offset": "09FD1CH",
+  "page": 865,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "OTBU2T",
+  "long_name": "OCDS TBU2 Trigger Register (09FD20H) Debug Reset Value: 0000 0000H",
+  "cat": "OCDS调试",
+  "offset": "09FD20H",
+  "page": 865,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "OTBU3T",
+  "long_name": "OCDS TBU3 Trigger Register (09FD24H) Debug Reset Value: 0000 0000H",
+  "cat": "OCDS调试",
+  "offset": "09FD24H",
+  "page": 866,
+  "cond": null,
+  "nfields": 3,
+  "shared_with": null
+ },
+ {
+  "name": "ICM_IRQG_PSM_0_CI",
+  "long_name": "ICM Interrupt Group PSM 0 for Channel Interrupt Information of FIFO0/1/2",
+  "cat": "ICM中断集中",
+  "offset": "000760H",
+  "page": 787,
+  "cond": "None",
+  "nfields": "3",
+  "shared_with": "None"
+ },
+ {
+  "name": "ICM_IRQG_PSM_0_CEI",
+  "long_name": "ICM Interrupt Group PSM 0 for Channel Error Interrupt Information of FIFO0/1/2",
+  "cat": "ICM中断集中",
+  "offset": "0006A4H",
+  "page": 788,
+  "cond": "None",
+  "nfields": "3",
+  "shared_with": "None"
+ },
+ {
+  "name": "ICM_IRQG_TOM_k_CI",
+  "long_name": "ICM Interrupt Group TOM k for Channel Interrupt Information of TOMm",
+  "cat": "ICM中断集中",
+  "offset": "0007A0H+k*4",
+  "page": 789,
+  "cond": "None",
+  "nfields": "2",
+  "shared_with": "None"
+ },
+ {
+  "name": "ICM_IRQG_ATOM_k_CI",
+  "long_name": "ICM Interrupt Group ATOM k for Channel Interrupt Information of ATOMm",
+  "cat": "ICM中断集中",
+  "offset": "000790H+k*4",
+  "page": 790,
+  "cond": "None",
+  "nfields": "4",
+  "shared_with": "None"
+ },
+ {
+  "name": "CDTMi_DTMj_PS_CTRL",
+  "long_name": "CDTMi DTMj Pattern Generator Start Control Register",
+  "cat": "DTM死区",
+  "offset": "0E4010H+i*400H+j*40H",
+  "page": 420,
+  "cond": "None",
+  "nfields": "1",
+  "shared_with": "None"
+ },
+ {
+  "name": "DPLL_INC_CNT1",
+  "long_name": "DPLL Increment Counter 1 Register",
+  "cat": "DPLL锁相环",
+  "offset": "028044H",
+  "page": 624,
+  "cond": "None",
+  "nfields": "1",
+  "shared_with": "None"
+ },
+ {
+  "name": "MSCSETiCON0",
+  "long_name": "MSC Set i Control 0 Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FF00H+i*10H+0*4",
+  "page": 827,
+  "cond": "None",
+  "nfields": "1",
+  "shared_with": "None"
+ },
+ {
+  "name": "MSCSETiCON1",
+  "long_name": "MSC Set i Control 1 Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FF00H+i*10H+1*4",
+  "page": 827,
+  "cond": "None",
+  "nfields": "1",
+  "shared_with": "None"
+ },
+ {
+  "name": "MSCSETiCON2",
+  "long_name": "MSC Set i Control 2 Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FF00H+i*10H+2*4",
+  "page": 827,
+  "cond": "None",
+  "nfields": "1",
+  "shared_with": "None"
+ },
+ {
+  "name": "MSCSETiCON3",
+  "long_name": "MSC Set i Control 3 Register",
+  "cat": "实现章节寄存器",
+  "offset": "09FF00H+i*10H+3*4",
+  "page": 827,
+  "cond": "None",
+  "nfields": "1",
+  "shared_with": "None"
+ }
+]

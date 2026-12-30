@@ -1,0 +1,219 @@
+#ifndef IFXASCLIN_REG_H
+#define IFXASCLIN_REG_H 1
+
+#include "IfxAsclin_regdef.h"
+
+
+
+
+
+#define MODULE_ASCLIN0 (*(Ifx_ASCLIN*)0xF0000600u)
+
+
+#define MODULE_ASCLIN1 (*(Ifx_ASCLIN*)0xF0000700u)
+
+
+
+
+
+
+
+#define ASCLIN0_ACCEN0 (*(volatile Ifx_ASCLIN_ACCEN0*)0xF00006FCu)
+
+
+#define ASCLIN0_ACCEN1 (*(volatile Ifx_ASCLIN_ACCEN1*)0xF00006F8u)
+
+
+#define ASCLIN0_BITCON (*(volatile Ifx_ASCLIN_BITCON*)0xF0000614u)
+
+
+#define ASCLIN0_BRD (*(volatile Ifx_ASCLIN_BRD*)0xF0000624u)
+
+
+#define ASCLIN0_BRG (*(volatile Ifx_ASCLIN_BRG*)0xF0000620u)
+
+
+#define ASCLIN0_CLC (*(volatile Ifx_ASCLIN_CLC*)0xF0000600u)
+
+
+#define ASCLIN0_CSR (*(volatile Ifx_ASCLIN_CSR*)0xF000064Cu)
+
+
+#define ASCLIN0_DATCON (*(volatile Ifx_ASCLIN_DATCON*)0xF000061Cu)
+
+
+#define ASCLIN0_FLAGS (*(volatile Ifx_ASCLIN_FLAGS*)0xF0000634u)
+
+
+#define ASCLIN0_FLAGSCLEAR (*(volatile Ifx_ASCLIN_FLAGSCLEAR*)0xF000063Cu)
+
+
+#define ASCLIN0_FLAGSENABLE (*(volatile Ifx_ASCLIN_FLAGSENABLE*)0xF0000640u)
+
+
+#define ASCLIN0_FLAGSSET (*(volatile Ifx_ASCLIN_FLAGSSET*)0xF0000638u)
+
+
+#define ASCLIN0_FRAMECON (*(volatile Ifx_ASCLIN_FRAMECON*)0xF0000618u)
+
+
+#define ASCLIN0_ID (*(volatile Ifx_ASCLIN_ID*)0xF0000608u)
+
+
+#define ASCLIN0_IOCR (*(volatile Ifx_ASCLIN_IOCR*)0xF0000604u)
+
+
+#define ASCLIN0_KRST0 (*(volatile Ifx_ASCLIN_KRST0*)0xF00006F4u)
+
+
+#define ASCLIN0_KRST1 (*(volatile Ifx_ASCLIN_KRST1*)0xF00006F0u)
+
+
+#define ASCLIN0_KRSTCLR (*(volatile Ifx_ASCLIN_KRSTCLR*)0xF00006ECu)
+
+
+#define ASCLIN0_LIN_BTIMER (*(volatile Ifx_ASCLIN_LIN_BTIMER*)0xF000062Cu)
+
+
+
+
+#define ASCLIN0_LINBTIMER (ASCLIN0_LIN_BTIMER)
+
+
+#define ASCLIN0_LIN_CON (*(volatile Ifx_ASCLIN_LIN_CON*)0xF0000628u)
+
+
+
+
+#define ASCLIN0_LINCON (ASCLIN0_LIN_CON)
+
+
+#define ASCLIN0_LIN_HTIMER (*(volatile Ifx_ASCLIN_LIN_HTIMER*)0xF0000630u)
+
+
+
+
+#define ASCLIN0_LINHTIMER (ASCLIN0_LIN_HTIMER)
+
+
+#define ASCLIN0_OCS (*(volatile Ifx_ASCLIN_OCS*)0xF00006E8u)
+
+
+#define ASCLIN0_RXDATA (*(volatile Ifx_ASCLIN_RXDATA*)0xF0000648u)
+
+
+#define ASCLIN0_RXDATAD (*(volatile Ifx_ASCLIN_RXDATAD*)0xF0000650u)
+
+
+#define ASCLIN0_RXFIFOCON (*(volatile Ifx_ASCLIN_RXFIFOCON*)0xF0000610u)
+
+
+#define ASCLIN0_TXDATA (*(volatile Ifx_ASCLIN_TXDATA*)0xF0000644u)
+
+
+#define ASCLIN0_TXFIFOCON (*(volatile Ifx_ASCLIN_TXFIFOCON*)0xF000060Cu)
+
+
+
+
+
+
+
+#define ASCLIN1_ACCEN0 (*(volatile Ifx_ASCLIN_ACCEN0*)0xF00007FCu)
+
+
+#define ASCLIN1_ACCEN1 (*(volatile Ifx_ASCLIN_ACCEN1*)0xF00007F8u)
+
+
+#define ASCLIN1_BITCON (*(volatile Ifx_ASCLIN_BITCON*)0xF0000714u)
+
+
+#define ASCLIN1_BRD (*(volatile Ifx_ASCLIN_BRD*)0xF0000724u)
+
+
+#define ASCLIN1_BRG (*(volatile Ifx_ASCLIN_BRG*)0xF0000720u)
+
+
+#define ASCLIN1_CLC (*(volatile Ifx_ASCLIN_CLC*)0xF0000700u)
+
+
+#define ASCLIN1_CSR (*(volatile Ifx_ASCLIN_CSR*)0xF000074Cu)
+
+
+#define ASCLIN1_DATCON (*(volatile Ifx_ASCLIN_DATCON*)0xF000071Cu)
+
+
+#define ASCLIN1_FLAGS (*(volatile Ifx_ASCLIN_FLAGS*)0xF0000734u)
+
+
+#define ASCLIN1_FLAGSCLEAR (*(volatile Ifx_ASCLIN_FLAGSCLEAR*)0xF000073Cu)
+
+
+#define ASCLIN1_FLAGSENABLE (*(volatile Ifx_ASCLIN_FLAGSENABLE*)0xF0000740u)
+
+
+#define ASCLIN1_FLAGSSET (*(volatile Ifx_ASCLIN_FLAGSSET*)0xF0000738u)
+
+
+#define ASCLIN1_FRAMECON (*(volatile Ifx_ASCLIN_FRAMECON*)0xF0000718u)
+
+
+#define ASCLIN1_ID (*(volatile Ifx_ASCLIN_ID*)0xF0000708u)
+
+
+#define ASCLIN1_IOCR (*(volatile Ifx_ASCLIN_IOCR*)0xF0000704u)
+
+
+#define ASCLIN1_KRST0 (*(volatile Ifx_ASCLIN_KRST0*)0xF00007F4u)
+
+
+#define ASCLIN1_KRST1 (*(volatile Ifx_ASCLIN_KRST1*)0xF00007F0u)
+
+
+#define ASCLIN1_KRSTCLR (*(volatile Ifx_ASCLIN_KRSTCLR*)0xF00007ECu)
+
+
+#define ASCLIN1_LIN_BTIMER (*(volatile Ifx_ASCLIN_LIN_BTIMER*)0xF000072Cu)
+
+
+
+
+#define ASCLIN1_LINBTIMER (ASCLIN1_LIN_BTIMER)
+
+
+#define ASCLIN1_LIN_CON (*(volatile Ifx_ASCLIN_LIN_CON*)0xF0000728u)
+
+
+
+
+#define ASCLIN1_LINCON (ASCLIN1_LIN_CON)
+
+
+#define ASCLIN1_LIN_HTIMER (*(volatile Ifx_ASCLIN_LIN_HTIMER*)0xF0000730u)
+
+
+
+
+#define ASCLIN1_LINHTIMER (ASCLIN1_LIN_HTIMER)
+
+
+#define ASCLIN1_OCS (*(volatile Ifx_ASCLIN_OCS*)0xF00007E8u)
+
+
+#define ASCLIN1_RXDATA (*(volatile Ifx_ASCLIN_RXDATA*)0xF0000748u)
+
+
+#define ASCLIN1_RXDATAD (*(volatile Ifx_ASCLIN_RXDATAD*)0xF0000750u)
+
+
+#define ASCLIN1_RXFIFOCON (*(volatile Ifx_ASCLIN_RXFIFOCON*)0xF0000710u)
+
+
+#define ASCLIN1_TXDATA (*(volatile Ifx_ASCLIN_TXDATA*)0xF0000744u)
+
+
+#define ASCLIN1_TXFIFOCON (*(volatile Ifx_ASCLIN_TXFIFOCON*)0xF000070Cu)
+
+
+
+#endif

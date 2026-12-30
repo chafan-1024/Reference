@@ -1,0 +1,1225 @@
+#ifndef IFXQSPI_BF_H
+#define IFXQSPI_BF_H 1
+
+
+
+
+
+
+#define IFX_QSPI_ACCEN0_EN0_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN0_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN0_OFF (0u)
+
+
+#define IFX_QSPI_ACCEN0_EN10_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN10_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN10_OFF (10u)
+
+
+#define IFX_QSPI_ACCEN0_EN11_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN11_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN11_OFF (11u)
+
+
+#define IFX_QSPI_ACCEN0_EN12_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN12_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN12_OFF (12u)
+
+
+#define IFX_QSPI_ACCEN0_EN13_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN13_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN13_OFF (13u)
+
+
+#define IFX_QSPI_ACCEN0_EN14_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN14_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN14_OFF (14u)
+
+
+#define IFX_QSPI_ACCEN0_EN15_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN15_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN15_OFF (15u)
+
+
+#define IFX_QSPI_ACCEN0_EN16_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN16_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN16_OFF (16u)
+
+
+#define IFX_QSPI_ACCEN0_EN17_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN17_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN17_OFF (17u)
+
+
+#define IFX_QSPI_ACCEN0_EN18_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN18_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN18_OFF (18u)
+
+
+#define IFX_QSPI_ACCEN0_EN19_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN19_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN19_OFF (19u)
+
+
+#define IFX_QSPI_ACCEN0_EN1_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN1_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN1_OFF (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN20_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN20_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN20_OFF (20u)
+
+
+#define IFX_QSPI_ACCEN0_EN21_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN21_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN21_OFF (21u)
+
+
+#define IFX_QSPI_ACCEN0_EN22_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN22_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN22_OFF (22u)
+
+
+#define IFX_QSPI_ACCEN0_EN23_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN23_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN23_OFF (23u)
+
+
+#define IFX_QSPI_ACCEN0_EN24_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN24_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN24_OFF (24u)
+
+
+#define IFX_QSPI_ACCEN0_EN25_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN25_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN25_OFF (25u)
+
+
+#define IFX_QSPI_ACCEN0_EN26_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN26_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN26_OFF (26u)
+
+
+#define IFX_QSPI_ACCEN0_EN27_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN27_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN27_OFF (27u)
+
+
+#define IFX_QSPI_ACCEN0_EN28_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN28_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN28_OFF (28u)
+
+
+#define IFX_QSPI_ACCEN0_EN29_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN29_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN29_OFF (29u)
+
+
+#define IFX_QSPI_ACCEN0_EN2_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN2_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN2_OFF (2u)
+
+
+#define IFX_QSPI_ACCEN0_EN30_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN30_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN30_OFF (30u)
+
+
+#define IFX_QSPI_ACCEN0_EN31_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN31_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN31_OFF (31u)
+
+
+#define IFX_QSPI_ACCEN0_EN3_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN3_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN3_OFF (3u)
+
+
+#define IFX_QSPI_ACCEN0_EN4_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN4_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN4_OFF (4u)
+
+
+#define IFX_QSPI_ACCEN0_EN5_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN5_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN5_OFF (5u)
+
+
+#define IFX_QSPI_ACCEN0_EN6_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN6_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN6_OFF (6u)
+
+
+#define IFX_QSPI_ACCEN0_EN7_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN7_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN7_OFF (7u)
+
+
+#define IFX_QSPI_ACCEN0_EN8_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN8_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN8_OFF (8u)
+
+
+#define IFX_QSPI_ACCEN0_EN9_LEN (1u)
+
+
+#define IFX_QSPI_ACCEN0_EN9_MSK (0x1u)
+
+
+#define IFX_QSPI_ACCEN0_EN9_OFF (9u)
+
+
+#define IFX_QSPI_BACON_BYTE_LEN (1u)
+
+
+#define IFX_QSPI_BACON_BYTE_MSK (0x1u)
+
+
+#define IFX_QSPI_BACON_BYTE_OFF (22u)
+
+
+#define IFX_QSPI_BACON_CS_LEN (4u)
+
+
+#define IFX_QSPI_BACON_CS_MSK (0xfu)
+
+
+#define IFX_QSPI_BACON_CS_OFF (28u)
+
+
+#define IFX_QSPI_BACON_DL_LEN (5u)
+
+
+#define IFX_QSPI_BACON_DL_MSK (0x1fu)
+
+
+#define IFX_QSPI_BACON_DL_OFF (23u)
+
+
+#define IFX_QSPI_BACON_IDLE_LEN (3u)
+
+
+#define IFX_QSPI_BACON_IDLE_MSK (0x7u)
+
+
+#define IFX_QSPI_BACON_IDLE_OFF (4u)
+
+
+#define IFX_QSPI_BACON_IPRE_LEN (3u)
+
+
+#define IFX_QSPI_BACON_IPRE_MSK (0x7u)
+
+
+#define IFX_QSPI_BACON_IPRE_OFF (1u)
+
+
+#define IFX_QSPI_BACON_LAST_LEN (1u)
+
+
+#define IFX_QSPI_BACON_LAST_MSK (0x1u)
+
+
+#define IFX_QSPI_BACON_LAST_OFF (0u)
+
+
+#define IFX_QSPI_BACON_LEAD_LEN (3u)
+
+
+#define IFX_QSPI_BACON_LEAD_MSK (0x7u)
+
+
+#define IFX_QSPI_BACON_LEAD_OFF (10u)
+
+
+#define IFX_QSPI_BACON_LPRE_LEN (3u)
+
+
+#define IFX_QSPI_BACON_LPRE_MSK (0x7u)
+
+
+#define IFX_QSPI_BACON_LPRE_OFF (7u)
+
+
+#define IFX_QSPI_BACON_MSB_LEN (1u)
+
+
+#define IFX_QSPI_BACON_MSB_MSK (0x1u)
+
+
+#define IFX_QSPI_BACON_MSB_OFF (21u)
+
+
+#define IFX_QSPI_BACON_PARTYP_LEN (1u)
+
+
+#define IFX_QSPI_BACON_PARTYP_MSK (0x1u)
+
+
+#define IFX_QSPI_BACON_PARTYP_OFF (19u)
+
+
+#define IFX_QSPI_BACON_TPRE_LEN (3u)
+
+
+#define IFX_QSPI_BACON_TPRE_MSK (0x7u)
+
+
+#define IFX_QSPI_BACON_TPRE_OFF (13u)
+
+
+#define IFX_QSPI_BACON_TRAIL_LEN (3u)
+
+
+#define IFX_QSPI_BACON_TRAIL_MSK (0x7u)
+
+
+#define IFX_QSPI_BACON_TRAIL_OFF (16u)
+
+
+#define IFX_QSPI_BACON_UINT_LEN (1u)
+
+
+#define IFX_QSPI_BACON_UINT_MSK (0x1u)
+
+
+#define IFX_QSPI_BACON_UINT_OFF (20u)
+
+
+#define IFX_QSPI_BACONENTRY_E_LEN (32u)
+
+
+#define IFX_QSPI_BACONENTRY_E_MSK (0xffffffffu)
+
+
+#define IFX_QSPI_BACONENTRY_E_OFF (0u)
+
+
+#define IFX_QSPI_CAPCON_CAP_LEN (15u)
+
+
+#define IFX_QSPI_CAPCON_CAP_MSK (0x7fffu)
+
+
+#define IFX_QSPI_CAPCON_CAP_OFF (0u)
+
+
+#define IFX_QSPI_CAPCON_CAPC_LEN (1u)
+
+
+#define IFX_QSPI_CAPCON_CAPC_MSK (0x1u)
+
+
+#define IFX_QSPI_CAPCON_CAPC_OFF (28u)
+
+
+#define IFX_QSPI_CAPCON_CAPF_LEN (1u)
+
+
+#define IFX_QSPI_CAPCON_CAPF_MSK (0x1u)
+
+
+#define IFX_QSPI_CAPCON_CAPF_OFF (30u)
+
+
+#define IFX_QSPI_CAPCON_CAPS_LEN (1u)
+
+
+#define IFX_QSPI_CAPCON_CAPS_MSK (0x1u)
+
+
+#define IFX_QSPI_CAPCON_CAPS_OFF (29u)
+
+
+#define IFX_QSPI_CAPCON_CAPSEL_LEN (1u)
+
+
+#define IFX_QSPI_CAPCON_CAPSEL_MSK (0x1u)
+
+
+#define IFX_QSPI_CAPCON_CAPSEL_OFF (31u)
+
+
+#define IFX_QSPI_CAPCON_EDGECON_LEN (2u)
+
+
+#define IFX_QSPI_CAPCON_EDGECON_MSK (0x3u)
+
+
+#define IFX_QSPI_CAPCON_EDGECON_OFF (16u)
+
+
+#define IFX_QSPI_CAPCON_EN_LEN (1u)
+
+
+#define IFX_QSPI_CAPCON_EN_MSK (0x1u)
+
+
+#define IFX_QSPI_CAPCON_EN_OFF (20u)
+
+
+#define IFX_QSPI_CAPCON_INS_LEN (2u)
+
+
+#define IFX_QSPI_CAPCON_INS_MSK (0x3u)
+
+
+#define IFX_QSPI_CAPCON_INS_OFF (18u)
+
+
+#define IFX_QSPI_CAPCON_OVF_LEN (1u)
+
+
+#define IFX_QSPI_CAPCON_OVF_MSK (0x1u)
+
+
+#define IFX_QSPI_CAPCON_OVF_OFF (15u)
+
+
+#define IFX_QSPI_CLC_DISR_LEN (1u)
+
+
+#define IFX_QSPI_CLC_DISR_MSK (0x1u)
+
+
+#define IFX_QSPI_CLC_DISR_OFF (0u)
+
+
+#define IFX_QSPI_CLC_DISS_LEN (1u)
+
+
+#define IFX_QSPI_CLC_DISS_MSK (0x1u)
+
+
+#define IFX_QSPI_CLC_DISS_OFF (1u)
+
+
+#define IFX_QSPI_CLC_EDIS_LEN (1u)
+
+
+#define IFX_QSPI_CLC_EDIS_MSK (0x1u)
+
+
+#define IFX_QSPI_CLC_EDIS_OFF (3u)
+
+
+#define IFX_QSPI_DATAENTRY_E_LEN (32u)
+
+
+#define IFX_QSPI_DATAENTRY_E_MSK (0xffffffffu)
+
+
+#define IFX_QSPI_DATAENTRY_E_OFF (0u)
+
+
+#define IFX_QSPI_ECON_A_LEN (2u)
+
+
+#define IFX_QSPI_ECON_A_MSK (0x3u)
+
+
+#define IFX_QSPI_ECON_A_OFF (6u)
+
+
+#define IFX_QSPI_ECON_B_LEN (2u)
+
+
+#define IFX_QSPI_ECON_B_MSK (0x3u)
+
+
+#define IFX_QSPI_ECON_B_OFF (8u)
+
+
+#define IFX_QSPI_ECON_BE_LEN (2u)
+
+
+#define IFX_QSPI_ECON_BE_MSK (0x3u)
+
+
+#define IFX_QSPI_ECON_BE_OFF (30u)
+
+
+#define IFX_QSPI_ECON_C_LEN (2u)
+
+
+#define IFX_QSPI_ECON_C_MSK (0x3u)
+
+
+#define IFX_QSPI_ECON_C_OFF (10u)
+
+
+#define IFX_QSPI_ECON_CPH_LEN (1u)
+
+
+#define IFX_QSPI_ECON_CPH_MSK (0x1u)
+
+
+#define IFX_QSPI_ECON_CPH_OFF (12u)
+
+
+#define IFX_QSPI_ECON_CPOL_LEN (1u)
+
+
+#define IFX_QSPI_ECON_CPOL_MSK (0x1u)
+
+
+#define IFX_QSPI_ECON_CPOL_OFF (13u)
+
+
+#define IFX_QSPI_ECON_PAREN_LEN (1u)
+
+
+#define IFX_QSPI_ECON_PAREN_MSK (0x1u)
+
+
+#define IFX_QSPI_ECON_PAREN_OFF (14u)
+
+
+#define IFX_QSPI_ECON_Q_LEN (6u)
+
+
+#define IFX_QSPI_ECON_Q_MSK (0x3fu)
+
+
+#define IFX_QSPI_ECON_Q_OFF (0u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_ERRORCLEARS_LEN (9u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_ERRORCLEARS_MSK (0x1ffu)
+
+
+#define IFX_QSPI_FLAGSCLEAR_ERRORCLEARS_OFF (0u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_PT1C_LEN (1u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_PT1C_MSK (0x1u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_PT1C_OFF (11u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_PT2C_LEN (1u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_PT2C_MSK (0x1u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_PT2C_OFF (12u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_RXC_LEN (1u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_RXC_MSK (0x1u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_RXC_OFF (10u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_TXC_LEN (1u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_TXC_MSK (0x1u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_TXC_OFF (9u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_USRC_LEN (1u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_USRC_MSK (0x1u)
+
+
+#define IFX_QSPI_FLAGSCLEAR_USRC_OFF (15u)
+
+
+#define IFX_QSPI_GLOBALCON1_ERRORENS_LEN (9u)
+
+
+#define IFX_QSPI_GLOBALCON1_ERRORENS_MSK (0x1ffu)
+
+
+#define IFX_QSPI_GLOBALCON1_ERRORENS_OFF (0u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT1_LEN (3u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT1_MSK (0x7u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT1_OFF (20u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT1EN_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT1EN_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT1EN_OFF (11u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT2_LEN (3u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT2_MSK (0x7u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT2_OFF (23u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT2EN_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT2EN_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON1_PT2EN_OFF (12u)
+
+
+#define IFX_QSPI_GLOBALCON1_RXEN_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON1_RXEN_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON1_RXEN_OFF (10u)
+
+
+#define IFX_QSPI_GLOBALCON1_RXFIFOINT_LEN (2u)
+
+
+#define IFX_QSPI_GLOBALCON1_RXFIFOINT_MSK (0x3u)
+
+
+#define IFX_QSPI_GLOBALCON1_RXFIFOINT_OFF (18u)
+
+
+#define IFX_QSPI_GLOBALCON1_RXFM_LEN (2u)
+
+
+#define IFX_QSPI_GLOBALCON1_RXFM_MSK (0x3u)
+
+
+#define IFX_QSPI_GLOBALCON1_RXFM_OFF (28u)
+
+
+#define IFX_QSPI_GLOBALCON1_TXEN_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON1_TXEN_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON1_TXEN_OFF (9u)
+
+
+#define IFX_QSPI_GLOBALCON1_TXFIFOINT_LEN (2u)
+
+
+#define IFX_QSPI_GLOBALCON1_TXFIFOINT_MSK (0x3u)
+
+
+#define IFX_QSPI_GLOBALCON1_TXFIFOINT_OFF (16u)
+
+
+#define IFX_QSPI_GLOBALCON1_TXFM_LEN (2u)
+
+
+#define IFX_QSPI_GLOBALCON1_TXFM_MSK (0x3u)
+
+
+#define IFX_QSPI_GLOBALCON1_TXFM_OFF (26u)
+
+
+#define IFX_QSPI_GLOBALCON1_USREN_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON1_USREN_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON1_USREN_OFF (15u)
+
+
+#define IFX_QSPI_GLOBALCON_AREN_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON_AREN_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON_AREN_OFF (27u)
+
+
+#define IFX_QSPI_GLOBALCON_DEL0_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON_DEL0_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON_DEL0_OFF (15u)
+
+
+#define IFX_QSPI_GLOBALCON_EN_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON_EN_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON_EN_OFF (24u)
+
+
+#define IFX_QSPI_GLOBALCON_EXPECT_LEN (4u)
+
+
+#define IFX_QSPI_GLOBALCON_EXPECT_MSK (0xfu)
+
+
+#define IFX_QSPI_GLOBALCON_EXPECT_OFF (10u)
+
+
+#define IFX_QSPI_GLOBALCON_LB_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON_LB_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON_LB_OFF (14u)
+
+
+#define IFX_QSPI_GLOBALCON_MS_LEN (2u)
+
+
+#define IFX_QSPI_GLOBALCON_MS_MSK (0x3u)
+
+
+#define IFX_QSPI_GLOBALCON_MS_OFF (25u)
+
+
+#define IFX_QSPI_GLOBALCON_RESETS_LEN (4u)
+
+
+#define IFX_QSPI_GLOBALCON_RESETS_MSK (0xfu)
+
+
+#define IFX_QSPI_GLOBALCON_RESETS_OFF (28u)
+
+
+#define IFX_QSPI_GLOBALCON_SI_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON_SI_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON_SI_OFF (9u)
+
+
+#define IFX_QSPI_GLOBALCON_SRF_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON_SRF_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON_SRF_OFF (21u)
+
+
+#define IFX_QSPI_GLOBALCON_STIP_LEN (1u)
+
+
+#define IFX_QSPI_GLOBALCON_STIP_MSK (0x1u)
+
+
+#define IFX_QSPI_GLOBALCON_STIP_OFF (22u)
+
+
+#define IFX_QSPI_GLOBALCON_STROBE_LEN (5u)
+
+
+#define IFX_QSPI_GLOBALCON_STROBE_MSK (0x1fu)
+
+
+#define IFX_QSPI_GLOBALCON_STROBE_OFF (16u)
+
+
+#define IFX_QSPI_GLOBALCON_TQ_LEN (8u)
+
+
+#define IFX_QSPI_GLOBALCON_TQ_MSK (0xffu)
+
+
+#define IFX_QSPI_GLOBALCON_TQ_OFF (0u)
+
+
+#define IFX_QSPI_ID_MODNUMBER_LEN (16u)
+
+
+#define IFX_QSPI_ID_MODNUMBER_MSK (0xffffu)
+
+
+#define IFX_QSPI_ID_MODNUMBER_OFF (16u)
+
+
+#define IFX_QSPI_ID_MODREV_LEN (8u)
+
+
+#define IFX_QSPI_ID_MODREV_MSK (0xffu)
+
+
+#define IFX_QSPI_ID_MODREV_OFF (0u)
+
+
+#define IFX_QSPI_ID_MODTYPE_LEN (8u)
+
+
+#define IFX_QSPI_ID_MODTYPE_MSK (0xffu)
+
+
+#define IFX_QSPI_ID_MODTYPE_OFF (8u)
+
+
+#define IFX_QSPI_KRST0_RST_LEN (1u)
+
+
+#define IFX_QSPI_KRST0_RST_MSK (0x1u)
+
+
+#define IFX_QSPI_KRST0_RST_OFF (0u)
+
+
+#define IFX_QSPI_KRST0_RSTSTAT_LEN (1u)
+
+
+#define IFX_QSPI_KRST0_RSTSTAT_MSK (0x1u)
+
+
+#define IFX_QSPI_KRST0_RSTSTAT_OFF (1u)
+
+
+#define IFX_QSPI_KRST1_RST_LEN (1u)
+
+
+#define IFX_QSPI_KRST1_RST_MSK (0x1u)
+
+
+#define IFX_QSPI_KRST1_RST_OFF (0u)
+
+
+#define IFX_QSPI_KRSTCLR_CLR_LEN (1u)
+
+
+#define IFX_QSPI_KRSTCLR_CLR_MSK (0x1u)
+
+
+#define IFX_QSPI_KRSTCLR_CLR_OFF (0u)
+
+
+#define IFX_QSPI_MIXENTRY_E_LEN (32u)
+
+
+#define IFX_QSPI_MIXENTRY_E_MSK (0xffffffffu)
+
+
+#define IFX_QSPI_MIXENTRY_E_OFF (0u)
+
+
+#define IFX_QSPI_OCS_SUS_LEN (4u)
+
+
+#define IFX_QSPI_OCS_SUS_MSK (0xfu)
+
+
+#define IFX_QSPI_OCS_SUS_OFF (24u)
+
+
+#define IFX_QSPI_OCS_SUS_P_LEN (1u)
+
+
+#define IFX_QSPI_OCS_SUS_P_MSK (0x1u)
+
+
+#define IFX_QSPI_OCS_SUS_P_OFF (28u)
+
+
+#define IFX_QSPI_OCS_SUSSTA_LEN (1u)
+
+
+#define IFX_QSPI_OCS_SUSSTA_MSK (0x1u)
+
+
+#define IFX_QSPI_OCS_SUSSTA_OFF (29u)
+
+
+#define IFX_QSPI_PISEL_MRIS_LEN (3u)
+
+
+#define IFX_QSPI_PISEL_MRIS_MSK (0x7u)
+
+
+#define IFX_QSPI_PISEL_MRIS_OFF (0u)
+
+
+#define IFX_QSPI_PISEL_SCIS_LEN (3u)
+
+
+#define IFX_QSPI_PISEL_SCIS_MSK (0x7u)
+
+
+#define IFX_QSPI_PISEL_SCIS_OFF (8u)
+
+
+#define IFX_QSPI_PISEL_SLSIS_LEN (3u)
+
+
+#define IFX_QSPI_PISEL_SLSIS_MSK (0x7u)
+
+
+#define IFX_QSPI_PISEL_SLSIS_OFF (12u)
+
+
+#define IFX_QSPI_PISEL_SRIS_LEN (3u)
+
+
+#define IFX_QSPI_PISEL_SRIS_MSK (0x7u)
+
+
+#define IFX_QSPI_PISEL_SRIS_OFF (4u)
+
+
+#define IFX_QSPI_RXEXIT_E_LEN (32u)
+
+
+#define IFX_QSPI_RXEXIT_E_MSK (0xffffffffu)
+
+
+#define IFX_QSPI_RXEXIT_E_OFF (0u)
+
+
+#define IFX_QSPI_RXEXITD_E_LEN (32u)
+
+
+#define IFX_QSPI_RXEXITD_E_MSK (0xffffffffu)
+
+
+#define IFX_QSPI_RXEXITD_E_OFF (0u)
+
+
+#define IFX_QSPI_SSOC_AOL_LEN (16u)
+
+
+#define IFX_QSPI_SSOC_AOL_MSK (0xffffu)
+
+
+#define IFX_QSPI_SSOC_AOL_OFF (0u)
+
+
+#define IFX_QSPI_SSOC_OEN_LEN (16u)
+
+
+#define IFX_QSPI_SSOC_OEN_MSK (0xffffu)
+
+
+#define IFX_QSPI_SSOC_OEN_OFF (16u)
+
+
+#define IFX_QSPI_STATUS1_BITCOUNT_LEN (8u)
+
+
+#define IFX_QSPI_STATUS1_BITCOUNT_MSK (0xffu)
+
+
+#define IFX_QSPI_STATUS1_BITCOUNT_OFF (0u)
+
+
+#define IFX_QSPI_STATUS1_BRD_LEN (1u)
+
+
+#define IFX_QSPI_STATUS1_BRD_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS1_BRD_OFF (29u)
+
+
+#define IFX_QSPI_STATUS1_BRDEN_LEN (1u)
+
+
+#define IFX_QSPI_STATUS1_BRDEN_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS1_BRDEN_OFF (28u)
+
+
+#define IFX_QSPI_STATUS1_SPD_LEN (1u)
+
+
+#define IFX_QSPI_STATUS1_SPD_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS1_SPD_OFF (31u)
+
+
+#define IFX_QSPI_STATUS1_SPDEN_LEN (1u)
+
+
+#define IFX_QSPI_STATUS1_SPDEN_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS1_SPDEN_OFF (30u)
+
+
+#define IFX_QSPI_STATUS_ERRORFLAGS_LEN (9u)
+
+
+#define IFX_QSPI_STATUS_ERRORFLAGS_MSK (0x1ffu)
+
+
+#define IFX_QSPI_STATUS_ERRORFLAGS_OFF (0u)
+
+
+#define IFX_QSPI_STATUS_PHASE_LEN (4u)
+
+
+#define IFX_QSPI_STATUS_PHASE_MSK (0xfu)
+
+
+#define IFX_QSPI_STATUS_PHASE_OFF (28u)
+
+
+#define IFX_QSPI_STATUS_PT1F_LEN (1u)
+
+
+#define IFX_QSPI_STATUS_PT1F_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS_PT1F_OFF (11u)
+
+
+#define IFX_QSPI_STATUS_PT2F_LEN (1u)
+
+
+#define IFX_QSPI_STATUS_PT2F_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS_PT2F_OFF (12u)
+
+
+#define IFX_QSPI_STATUS_RPV_LEN (1u)
+
+
+#define IFX_QSPI_STATUS_RPV_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS_RPV_OFF (26u)
+
+
+#define IFX_QSPI_STATUS_RXF_LEN (1u)
+
+
+#define IFX_QSPI_STATUS_RXF_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS_RXF_OFF (10u)
+
+
+#define IFX_QSPI_STATUS_RXFIFOLEVEL_LEN (3u)
+
+
+#define IFX_QSPI_STATUS_RXFIFOLEVEL_MSK (0x7u)
+
+
+#define IFX_QSPI_STATUS_RXFIFOLEVEL_OFF (19u)
+
+
+#define IFX_QSPI_STATUS_SLAVESEL_LEN (4u)
+
+
+#define IFX_QSPI_STATUS_SLAVESEL_MSK (0xfu)
+
+
+#define IFX_QSPI_STATUS_SLAVESEL_OFF (22u)
+
+
+#define IFX_QSPI_STATUS_TPV_LEN (1u)
+
+
+#define IFX_QSPI_STATUS_TPV_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS_TPV_OFF (27u)
+
+
+#define IFX_QSPI_STATUS_TXF_LEN (1u)
+
+
+#define IFX_QSPI_STATUS_TXF_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS_TXF_OFF (9u)
+
+
+#define IFX_QSPI_STATUS_TXFIFOLEVEL_LEN (3u)
+
+
+#define IFX_QSPI_STATUS_TXFIFOLEVEL_MSK (0x7u)
+
+
+#define IFX_QSPI_STATUS_TXFIFOLEVEL_OFF (16u)
+
+
+#define IFX_QSPI_STATUS_USRF_LEN (1u)
+
+
+#define IFX_QSPI_STATUS_USRF_MSK (0x1u)
+
+
+#define IFX_QSPI_STATUS_USRF_OFF (15u)
+
+
+#define IFX_QSPI_XXLCON_BYTECOUNT_LEN (16u)
+
+
+#define IFX_QSPI_XXLCON_BYTECOUNT_MSK (0xffffu)
+
+
+#define IFX_QSPI_XXLCON_BYTECOUNT_OFF (16u)
+
+
+#define IFX_QSPI_XXLCON_XDL_LEN (16u)
+
+
+#define IFX_QSPI_XXLCON_XDL_MSK (0xffffu)
+
+
+#define IFX_QSPI_XXLCON_XDL_OFF (0u)
+
+
+
+#endif

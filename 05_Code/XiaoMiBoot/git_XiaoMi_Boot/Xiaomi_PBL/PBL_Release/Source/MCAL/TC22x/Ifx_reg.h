@@ -1,0 +1,31 @@
+#ifndef IFX_REG_H
+#define IFX_REG_H 1
+
+#include "IfxAsclin_reg.h"
+#include "IfxCan_reg.h"
+#include "IfxCcu6_reg.h"
+#include "IfxCpu_reg.h"
+#include "IfxDma_reg.h"
+#include "IfxEbcu_reg.h"
+#include "IfxFlash_reg.h"
+#include "IfxGpt12_reg.h"
+#include "IfxGtm_reg.h"
+#include "IfxInt_reg.h"
+#include "IfxIom_reg.h"
+#include "IfxLmu_reg.h"
+#include "IfxMc_reg.h"
+#include "IfxMtu_reg.h"
+#include "IfxOvc_reg.h"
+#include "IfxPmu_reg.h"
+#include "IfxPort_reg.h"
+#include "IfxQspi_reg.h"
+#include "IfxSbcu_reg.h"
+#include "IfxScu_reg.h"
+#include "IfxSent_reg.h"
+#include "IfxSmu_reg.h"
+#include "IfxSrc_reg.h"
+#include "IfxStm_reg.h"
+#include "IfxVadc_reg.h"
+#include "IfxXbar_reg.h"
+
+#endif

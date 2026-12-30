@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "nvm.h": "c",
+        "fl.h": "c"
+    }
+}

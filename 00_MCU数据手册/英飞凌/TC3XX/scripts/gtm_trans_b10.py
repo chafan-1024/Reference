@@ -1,0 +1,90 @@
+# -*- coding: utf-8 -*-
+"""GTM 翻译批次10：MCS 协处理器（含 MCS 内部说明、MCS2DPLL 缓冲、实现章节 MCS 寄存器）。"""
+
+CN10 = {
+# ---- MCSi_CHx_CTRL ----
+('MCSi_CHx_CTRL','IRQ'): ('中断状态。只读，镜像内部 IRQ 状态。',
+    '0B = MCS 通道 x 无挂起中断\n1B = MCS 通道 x 有挂起中断'),
+('MCSi_CHx_CTRL','ERR'): ('错误状态。只读，镜像内部错误状态。',
+    '0B = MCS 通道 x 无挂起错误信号\n1B = MCS 通道 x 有挂起错误信号'),
+('MCSi_CHx_CTRL','CY'): ('进位位状态。只读，镜像内部进位标志 CY。', None),
+('MCSi_CHx_CTRL','Z'): ('零位状态。只读，镜像内部零标志 Z。', None),
+('MCSi_CHx_CTRL','V'): ('溢出位状态。只读，镜像内部溢出标志 V。', None),
+('MCSi_CHx_CTRL','N'): ('负位状态。只读，镜像内部负标志 N。', None),
+('MCSi_CHx_CTRL','CAT'): ('取消 ARU 传输状态。只读，镜像内部取消 ARU 传输状态标志 CAT。', None),
+('MCSi_CHx_CTRL','CWT'): ('取消 WURM 指令状态。只读，镜像内部取消 WURM 指令状态标志 CWT。', None),
+('MCSi_CHx_CTRL','SAT'): ('ARU 传输成功位。只读，镜像 ARU 传输状态标志 SAT 的内部状态。',
+    '0B = ARU 数据传输失败\n1B = ARU 数据传输成功完成'),
+('MCSi_CHx_CTRL','SP_CNT'): ('栈指针计数值。通道的实际栈深度；CALL/PUSH 指令使其递增，RET/POP 指令使其递减。本位域上检测到上溢或下溢时会触发 MCS 通道的 STK_ERR_IRQ。', None),
+# ---- MCSi_CHx_PC ----
+('MCSi_CHx_PC','PC'): ('当前程序计数器。注意：仅相应 MCS 通道禁用时程序计数器才可写；位 0、1 恒写 0。程序计数器实际宽度取决于 MCS 配置（RAW+USR+2 位），即仅位 0~RAW+USR+1 可用，其余位（RAW+USR+2~31）保留。', None),
+# ---- MCSi_CHx_Ry / MHB / ACB ----
+('MCSi_CHx_Ry','DATA'): ('通用寄存器 R[y] 的数据。注意：本寄存器与内部寄存器一节所述相同；对 MCS[i]_CH[x]_R6，在 ARDI/NARDI 指令活动期间施加额外写保护。', None),
+('MCSi_CHx_ACB','ACB0'): ('ARU 控制位 0。只读，镜像内部状态。', None),
+('MCSi_CHx_ACB','ACB1'): ('ARU 控制位 1。只读，镜像内部状态。', None),
+('MCSi_CHx_ACB','ACB2'): ('ARU 控制位 2。只读，镜像内部状态。', None),
+('MCSi_CHx_ACB','ACB3'): ('ARU 控制位 3。只读，镜像内部状态。', None),
+('MCSi_CHx_ACB','ACB4'): ('ARU 控制位 4。只读，镜像内部状态。', None),
+('MCSi_CHx_MHB','DATA'): ('存储器高位寄存器 MHB 的数据。', None),
+# ---- MCSi_CHx_IRQ_* ----
+('MCSi_CHx_IRQ_NOTIFY','MCS_IRQ'): ('MCS 通道 x 发出的中断请求。注意：写 1 清除、读不变；写 1 同时清除 MCS 通道状态寄存器 STA 中的 IRQ 标志。',
+    '0B = 未发出 IRQ\n1B = MCS 通道发出了 IRQ'),
+('MCSi_CHx_IRQ_NOTIFY','STK_ERR_IRQ'): ('通道 x 栈计数器上溢/下溢。注意：写 1 清除、读不变。',
+    '0B = 未发出 IRQ\n1B = 发生了栈计数器上溢或下溢'),
+('MCSi_CHx_IRQ_NOTIFY','ERR_IRQ'): ('MCS 通道 x 的 ERR 中断。注意：STA 寄存器的 ERR 位置位时 ERR_IRQ 也会置位；写 1 清除、读不变。',
+    '0B = 未发出 IRQ\n1B = MCS 通道发出了 ERR IRQ'),
+('MCSi_CHx_IRQ_EN','MCS_IRQ_EN'): ('MCS 通道 x 的 MCS_IRQ 中断使能。',
+    '0B = 禁用中断\n1B = 使能中断'),
+('MCSi_CHx_IRQ_EN','STK_ERR_IRQ'): ('MCS 通道 x 的 STK_ERR_IRQ 中断使能。',
+    '1B = 使能中断'),
+('MCSi_CHx_IRQ_EN','ERR_IRQ_EN'): ('MCS 通道 x 的 ERR_IRQ 中断使能。',
+    '0B = 禁用中断\n1B = 使能中断'),
+('MCSi_CHx_IRQ_FORCINT','TRG_MCS_IR'): ('软件触发 MCS_CH_[x]_IRQ_NOTIFY 寄存器中的 IRQ 位。注意：写后自动清零；受 GTM_CTRL 的 RF_PROT 位写保护。',
+    '0B = 不触发中断\n1B = 置位 MCS[i]_CH[x]_IRQ_NOTIFY 中的相应位'),
+('MCSi_CHx_IRQ_FORCINT','TRG_STK_ER'): ('软件触发 MCS_CH_[x]_IRQ_NOTIFY 寄存器中的 IRQ 位（栈错误）。注意同上。',
+    '0B = 不触发中断\n1B = 置位 MCS[i]_CH[x]_IRQ_NOTIFY 中的相应位'),
+('MCSi_CHx_IRQ_FORCINT','TRG_ERR_IRQ'): ('软件触发 MCS_CH_[x]_IRQ_NOTIFY 寄存器中的 IRQ 位（ERR）。注意同上。',
+    '0B = 不触发中断\n1B = 置位 MCS[i]_CH[x]_IRQ_NOTIFY 中的相应位'),
+('MCSi_CHx_EIRQ_EN','MCS_EIRQ_EN'): ('MCS 通道 x 的 MCS_EIRQ 错误中断使能。',
+    '1B = 使能错误中断'),
+('MCSi_CHx_EIRQ_EN','STK_ERR_EIR'): ('MCS 通道 x 的 STK_ERR_IRQ 错误中断使能。',
+    '1B = 使能错误中断'),
+('MCSi_CHx_EIRQ_EN','ERR_EIRQ_EN'): ('MCS 通道 x 的 ERR_EIRQ 错误中断使能。',
+    '0B = 禁用错误中断\n1B = 使能错误中断'),
+# ---- MCSi_CTRL_STAT / REG_PROT ----
+('MCSi_CTRL_STAT','SCD_CH'): ('调度算法的通道选择：多个调度模式使用的 MCS 通道标识。注意：SCD_CH 的实际宽度为 ceiling[log2(T+1)]，未用的高位保留、读为零。', None),
+('MCSi_CTRL_STAT','RAM_RST'): ('RAM 复位位。注意：RAM 复位把存储内容初始化为零；RAM 复位活动期间禁止 RAM 访问与 MCS 通道使能。仅当 GTM_CTRL 的 RF_PROT 清零且所有 MCS 通道禁用时本位才可写。实际复位值取决于芯片厂商配置：RAM 复位与子模块复位一起执行时复位值为 1，否则为 0；复位值为 1 时，RAM 复位完成后硬件将其改为 0。',
+    '0B = 读：无 RAM 复位活动 / 写：无动作\n1B = 读：MCS 正在复位 RAM 内容 / 写：触发 RAM 复位'),
+('MCSi_CTRL_STAT','HLT_SP_OFL'): ('栈指针上溢时停止。',
+    '0B = MCS 通道栈指针计数上/下溢时不停止\n1B = 发生栈指针计数上/下溢时禁用 MCS 通道'),
+('MCSi_CTRL_STAT','ERR_SRC_ID'): ('错误源标识。注意：MCS 检测到错误时更新一次；对寄存器 MCS[i]_ERR 中已存在的 ERR 位每次写访问后恢复初值 000B。多个错误发生时 ERR_SRC_ID 保存最先发生的错误类型。\n000B = 无硬件生成错误\n001B = 检测到 ECC 错误\n010B = 检测到存储器溢出\n011B = 检测到非法操作码\n100B = 除零\n101B = 对写保护通道的 GPR 非法寄存器写访问\n110B = 对受保护存储区域的非法存储器写访问\n111B = 非法 AEI 总线主访问', None),
+('MCSi_CTRL_STAT','HLT_AEIM_ER'): ('AEI 总线主错误时停止。注意：HLT_AEIM_ERR 置位且 MCS 通道 x 执行非法总线主访问时，通道 x 被停止、其 STA 寄存器的 ERR 位置位、本寄存器的 ERR_SRC_ID 更新。若总线主访问的从设备不插入等待周期（如寄存器访问），通道停止前有两个额外时钟周期——期间通道可按所选调度模式继续执行程序。注意：CCM 子模块的 AEIM_XPT_STA 与 AEIM_XPT_ADDR 寄存器总在第一次非法 AEI 总线主访问时更新（与 HLT_AEIM_ERR 状态无关）。',
+    '0B = 忽略非法 AEI 总线主访问\n1B = 非法 AEI 总线主访问时停止 MCS 通道'),
+('MCSi_REG_PROT','WPROTx (x=0-'): ('MCS 通道 x 的寄存器写保护。',
+    '01B = 前驱 MCS 通道不能写其 RS[y] 寄存器\n10B = 当前 MCS 通道不能写其 R[y] 寄存器\n11B = 保留'),
+# ---- CTRG / STRG / RESET / CAT / CWT / ERR ----
+('MCSi_CTRG','TRGk (k=0-7)'): ('触发位 k。读访问：EN_TIM_FOUT=0 时为当前触发位 TRGk 状态；EN_TIM_FOUT=1 时为输入信号 TIM[i]_CH[k]_F_OUT 状态。写访问：',
+    '0B = 无动作\n1B = 清除触发位 TRGx'),
+('MCSi_CTRG','TRGk (k=8-15)'): ('触发位 k。读访问：EN_TIM_FOUT=0 时为当前触发位 TRGk 状态；EN_TIM_FOUT=1 时为输入信号 TIM[i+1]_CH[k-8]_F_OUT 状态。写访问：',
+    '0B = 无动作\n1B = 清除触发位 TRGk'),
+('MCSi_CTRG','TRGk (k=16-'): ('触发位 k。',
+    '1B = 读：触发位置位 / 写：清除触发位'),
+('MCSi_STRG','TRGk (k=0-23)'): ('触发位 k。',
+    '0B = 读：触发位清零 / 写：无动作\n1B = 读：触发位置位 / 写：置位触发位'),
+('MCSi_RESET','RSTx (x=0-7)'): ('通道 x 软件复位。',
+    '0B = 无动作\n1B = 复位通道'),
+('MCSi_CAT','CATx (x=0-7)'): ('通道 x 的取消 ARU 传输。注意：相应 MCS 通道 STA 寄存器中的 CATx 位置位，任何挂起的阻塞式 ARU 读/写请求被取消；通道从阻塞 ARU 传输指令之后的指令恢复。CATx 位在通道进入阻塞式 ARU 读/写指令时由通道清除。',
+    '0B = 无动作\n1B = 取消任何挂起的 ARU 读或写传输'),
+('MCSi_CWT','CWTx (x=0-7)'): ('通道 x 的取消 WURM 指令。注意：相应通道 STA 寄存器中的 CWTx 位置位，任何挂起的 WURM 指令被取消；通道从 WURM 指令之后的指令恢复。CWTx 位在通道到达 WURM 指令时清除。',
+    '0B = 无动作\n1B = 取消任何挂起的 WURM 指令'),
+('MCSi_ERR','ERRx (x=0-7)'): ('MCS 通道 x 的错误状态。注意：CPU 可读 ERRx 位以确定相应通道的当前错误状态；错误状态也由 MON 子模块（如可用）评估。向本位写 1 复位相应错误状态，并复位 STA 与通道 CTRL 寄存器中的内部 ERR 位；且每次写访问都会把 MCS[i]_CTRL_STAT 的 ERR_SRC_ID 位域置为复位值。',
+    '0B = 无错误信号\n1B = 有挂起错误信号'),
+}
+CN10[('MCSINTSTAT', 'MCSn0 (n=0-')] = ('MCSn RAM0 中断 0 状态标志（当 MCSINTCLR.MCSn 置位时）。',
+    '0B = 未请求中断\n1B = 已请求中断')
+CN10[('MCSINTCLR', 'MCSx (x=0-9)')] = ('MCSn RAM0 中断 0 状态清除位。本位总是读为零。',
+    '0B = 无动作\n1B = 清除位 MCSINTSTAT.MCSn0')
+
+# ---- MCS2DPLL_DEB0~15（生成式） ----
+for _i in range(16):
+    CN10[('MCS2DPLL_DEB%d' % _i, 'DATA')] = ('数据交换缓冲 %d。实际内容取决于 MCS 的读或写操作。' % _i, None)

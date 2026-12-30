@@ -1,0 +1,2037 @@
+[
+ {
+  "sec": true,
+  "cells": [
+   "30.3.2 Digital Module Connections",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": true,
+  "cells": [
+   "The EVADC module accepts a number of digital input signals and generates a number of output signals. This",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": true,
+  "cells": [
+   "section summarizes the connection of these signals to other on-chip modules or to external resources via port",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": true,
+  "cells": [
+   "pins.",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Gate Inputs for Primary and Secondary Groups (x = 0-7, 8-11, input line selected via bitfield GTSEL =",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": true,
+  "cells": [
+   "[yyyyB])",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTA",
+   "I",
+   "GTM_adcx_trig0",
+   "[0000B] GTM ADC trigger 0"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTB",
+   "I",
+   "GTM_adcx_trig1",
+   "[0001B] GTM ADC trigger 1"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTC",
+   "I",
+   "CCU6061 TRIG0",
+   "[0010B] CCU6061 trigger output 0"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTD",
+   "I",
+   "CCU6061 TRIG1",
+   "[0011B] CCU6061 trigger output 1"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTE",
+   "I",
+   "CCU6061 TRIG2",
+   "[0100B] CCU6061 trigger output 2"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTF",
+   "I",
+   "-",
+   "[0101B] Gating input F, group x"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTG",
+   "I",
+   "GTM_adcx_trig4",
+   "[0110B] GTM ADC trigger 4"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTH",
+   "I",
+   "-",
+   "[0111B] Gating input H, group x"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTI",
+   "I",
+   "-",
+   "[1000B] Gating input I, group x"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTJ",
+   "I",
+   "-",
+   "[1001B] Gating input J, group x"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTK",
+   "I",
+   "GTM_adcx_trig2",
+   "[1010B] GTM ADC trigger 2"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTL",
+   "I",
+   "GTM_adcx_trig3",
+   "[1011B] GTM ADC trigger 3"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GyREQGTM",
+   "I",
+   "eru_pdout_y",
+   "[1100B] ERU pattern detection output y"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "",
+   "(y = 0 - 7)"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8REQGTM",
+   "I",
+   "eru_pdout_0",
+   "[1100B] ERU pattern detection output 0"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9REQGTM",
+   "I",
+   "eru_pdout_1",
+   "[1100B] ERU pattern detection output 1"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10REQGTM",
+   "I",
+   "eru_pdout_2",
+   "[1100B] ERU pattern detection output 2"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11REQGTM",
+   "I",
+   "eru_pdout_3",
+   "[1100B] ERU pattern detection output 3"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTN",
+   "I",
+   "-",
+   "[1101B] Gating input N, group x"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTO",
+   "I",
+   "-",
+   "[1110B] Gating input O, group x"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTP",
+   "I",
+   "[internal]",
+   "[1111B] Extend inputs to the selected internal trigger"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "",
+   "source (see GxTRCTR)"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQGTySEL",
+   "O",
+   "GxREQTRyP1)",
+   "Selected gating signal of the respective source"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Trigger Inputs for Primary and Secondary Groups (x = 0-7, 8-11, input line selected via bitfield XTSEL =",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": true,
+  "cells": [
+   "[yyyyB])",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRA",
+   "I",
+   "CCU60_SR3",
+   "[0000B] CCU60 service request output 3"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRB",
+   "I",
+   "CCU61_SR3",
+   "[0001B] CCU61 service request output 3"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRC",
+   "I",
+   "HSPDM_adc_trig",
+   "[0010B] HSPDM chirp trigger"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRD",
+   "I",
+   "-",
+   "[0011B] Trigger input D, group x"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRE",
+   "I",
+   "-",
+   "[0100B] Trigger input E, group x"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRF",
+   "I",
+   "-",
+   "[0101B] Trigger input F, group x"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRG",
+   "I",
+   "GTM_adcx_trig4",
+   "[0110B] GTM ADC trigger 4"
+  ],
+  "pdf_page": 864,
+  "um_page": 9
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GyREQTRH",
+   "I",
+   "eru_iout_y",
+   "[0111B] ERU interrupt output y"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "",
+   "(y = 0 - 7)"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G8REQTRH",
+   "I",
+   "eru_iout_0",
+   "[0111B] ERU interrupt output 0"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G9REQTRH",
+   "I",
+   "eru_iout_1",
+   "[0111B] ERU interrupt output 1"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G10REQTRH",
+   "I",
+   "eru_iout_2",
+   "[0111B] ERU interrupt output 2"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "G11REQTRH",
+   "I",
+   "eru_iout_3",
+   "[0111B] ERU interrupt output 3"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRI",
+   "I",
+   "GTM_adcx_trig0",
+   "[1000B] GTM ADC trigger 0"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRJ",
+   "I",
+   "GTM_adcx_trig1",
+   "[1001B] GTM ADC trigger 1"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRK",
+   "I",
+   "GTM_adcx_trig2",
+   "[1010B] GTM ADC trigger 2"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRL",
+   "I",
+   "GTM_adcx_trig3",
+   "[1011B] GTM ADC trigger 3"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRM",
+   "I",
+   "vadc_gxsr1",
+   "[1100B] Service request 1, group x"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRN",
+   "I",
+   "vadc_c0sr1",
+   "[1101B] Service request 1, common group 0"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRO",
+   "I",
+   "vadc_c1sr1",
+   "[1110B] Service request 1, common group 1"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRyP",
+   "I",
+   "GxREQGTySEL1)",
+   "[1111B] Extend triggers to selected gating input of the"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "",
+   "respective source"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxREQTRySEL",
+   "O",
+   "-",
+   "Selected trigger signal of the respective source"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Trigger/Gate Inputs for Fast Compare Channels (z = 0-3, input line selected via bitfield XTSEL = [yyyyB])",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRA",
+   "I",
+   "-",
+   "[0000B] Trigger input A"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRB",
+   "I",
+   "-",
+   "[0001B] Trigger input B"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRC",
+   "I",
+   "-",
+   "[0010B] Trigger input C"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRD",
+   "I",
+   "-",
+   "[0011B] Trigger input D"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRE",
+   "I",
+   "-",
+   "[0100B] Trigger input E"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRF",
+   "I",
+   "-",
+   "[0101B] Trigger input F"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRG",
+   "I",
+   "-",
+   "[0110B] Trigger input G"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRH",
+   "I",
+   "-",
+   "[0111B] Trigger input H"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRI",
+   "I",
+   "GTM_adcz_trig0",
+   "[1000B] GTM ADCz trigger 0"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRJ",
+   "I",
+   "GTM_adcz_trig1",
+   "[1001B] GTM ADCz trigger 1"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRK",
+   "I",
+   "GTM_adcz_trig2",
+   "[1010B] GTM ADCz trigger 2"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC0REQTRL",
+   "I",
+   "GTM_adc8_trig3",
+   "[1011B] GTM ADC8 trigger 3"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC1REQTRL",
+   "I",
+   "GTM_adc9_trig3",
+   "[1011B] GTM ADC9 trigger 3"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC2REQTRL",
+   "I",
+   "GTM_adc8_trig1",
+   "[1011B] GTM ADC8 trigger 1"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC3REQTRL",
+   "I",
+   "GTM_adc9_trig1",
+   "[1011B] GTM ADC9 trigger 1"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC0REQTRM",
+   "I",
+   "GTM_adc8_trig4",
+   "[1100B] GTM ADC8 trigger 4"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC1REQTRM",
+   "I",
+   "GTM_adc9_trig4",
+   "[1100B] GTM ADC9 trigger 4"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC2REQTRM",
+   "I",
+   "GTM_adc8_trig2",
+   "[1100B] GTM ADC8 trigger 2"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC3REQTRM",
+   "I",
+   "GTM_adc9_trig2",
+   "[1100B] GTM ADC9 trigger 2"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRN",
+   "I",
+   "-",
+   "[1101B] Trigger input N"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRO",
+   "I",
+   "-",
+   "[1110B] Trigger input O"
+  ],
+  "pdf_page": 865,
+  "um_page": 10
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzREQTRP",
+   "I",
+   "-",
+   "[1111B] Trigger input P"
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Global Signals and Service Request Lines For Primary/Secondary Groups: x = 0-7, 8-11, for Fast Compare",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": true,
+  "cells": [
+   "Channels: z = 0-3",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxDATA[20:0]",
+   "O",
+   "Fast Compare channel,",
+   "Result values written to RES15"
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "RIF, GTM",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxWR",
+   "O",
+   "Fast Compare channel,",
+   "Write signal for GxDATA"
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "RIF, GTM",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "EMUX00",
+   "O",
+   "P02.6, P33.3",
+   "Control of external analog multiplexer interface 0"
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "EMUX01",
+   "O",
+   "P02.7, P33.2",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "EMUX02",
+   "O",
+   "P02.8, P33.1",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "EMUX10",
+   "O",
+   "P00.6, P33.6",
+   "Control of external analog multiplexer interface 1"
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "EMUX11",
+   "O",
+   "P00.7, P33.5",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "EMUX12",
+   "O",
+   "P00.8, P33.4",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "CBFLOUT0",
+   "O",
+   "GTM_CDTM0_DTM03,",
+   "Common boundary flag output 0"
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_CDTM0_DTM43,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_MCSSTAT8,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM _TIM1_CH0,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH4,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM _TIM2_CH0,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH4",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "CBFLOUT1",
+   "O",
+   "GTM_CDTM1_DTM03,",
+   "Common boundary flag output 1"
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_CDTM1_DTM43,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_MCSSTAT9,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH1,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH5,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH1,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH5",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "CBFLOUT2",
+   "O",
+   "GTM_CDTM2_DTM03,",
+   "Common boundary flag output 2"
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_CDTM2_DTM43,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_MCSSTAT10,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH2,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH6,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH2,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH6",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "CBFLOUT3",
+   "O",
+   "GTM_CDTM3_DTM03,",
+   "Common boundary flag output 3"
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_CDTM3_DTM43,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_MCSSTAT11,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH3,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH7,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH3,",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH7",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC0BFLOUT",
+   "O",
+   "CCU60_CTRAPC,",
+   "Boundary flag output of FC channel 0"
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "P00.5, P33.4",
+   ""
+  ],
+  "pdf_page": 866,
+  "um_page": 11
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC0BFL",
+   "O",
+   "GTM_MCSSTAT0,",
+   "Boundary flag level of FC channel 0"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_0_muxin_0_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_1_muxin_0_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_2_muxin_0_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_4_muxin_0_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC0BFSEL",
+   "I",
+   "GTM_MCSTRIG1",
+   "Boundary flag (FC channel 0) source select"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC0BFDAT",
+   "I",
+   "GTM_MCSTRIG0",
+   "Boundary flag (FC channel 0) alternate data"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC1BFLOUT",
+   "O",
+   "P10.1, P33.6",
+   "Boundary flag output of FC channel 1"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC1BFL",
+   "O",
+   "GTM_MCSSTAT1,",
+   "Boundary flag level of FC channel 1"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_0_muxin_1_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_1_muxin_1_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_2_muxin_1_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_4_muxin_1_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC1BFSEL",
+   "I",
+   "GTM_MCSTRIG3",
+   "Boundary flag (FC channel 1) source select"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC1BFDAT",
+   "I",
+   "GTM_MCSTRIG2",
+   "Boundary flag (FC channel 1) alternate data"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC2BFLOUT",
+   "O",
+   "P00.7, P33.0, P33.5",
+   "Boundary flag output of FC channel 2"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC2BFL",
+   "O",
+   "GTM_MCSSTAT2,",
+   "Boundary flag level of FC channel 2"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_0_muxin_2_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_1_muxin_2_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_2_muxin_2_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_4_muxin_2_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC2BFSEL",
+   "I",
+   "GTM_MCSTRIG5",
+   "Boundary flag (FC channel 2) source select"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC2BFDAT",
+   "I",
+   "GTM_MCSTRIG4",
+   "Boundary flag (FC channel 2) alternate data"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC3BFLOUT",
+   "O",
+   "P10.2, P33.2, P33.7",
+   "Boundary flag output of FC channel 3"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC3BFL",
+   "O",
+   "GTM_MCSSTAT3,",
+   "Boundary flag level of FC channel 3"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_0_muxin_3_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_1_muxin_3_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_2_muxin_3_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_3_muxin_3_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_tim_4_muxin_3_0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC3BFSEL",
+   "I",
+   "GTM_MCSTRIG7",
+   "Boundary flag (FC channel 3) source select"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FC3BFDAT",
+   "I",
+   "GTM_MCSTRIG6",
+   "Boundary flag (FC channel 3) alternate data"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxSR0",
+   "O",
+   "ICU",
+   "Service request 0 of group x"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxSR1",
+   "O",
+   "ICU",
+   "Service request 1of group x"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxSR2",
+   "O",
+   "ICU",
+   "Service request 2 of group x"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "GxSR3",
+   "O",
+   "ICU",
+   "Service request 3 of group x"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "FCzSR0",
+   "O",
+   "ICU",
+   "Service request 0 of FC channel z"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "C0SR0",
+   "O",
+   "ICU, GTM_TIM0_CH0,",
+   "Service request 0 of common block 0"
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH4,",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH0",
+   ""
+  ],
+  "pdf_page": 867,
+  "um_page": 12
+ },
+ {
+  "sec": false,
+  "cells": [
+   "C0SR1",
+   "O",
+   "ICU, GTM_TIM0_CH2,",
+   "Service request 1 of common block 0"
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH6,",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH2",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "C0SR2",
+   "O",
+   "ICU, GTM_TIM0_CH4,",
+   "Service request 2 of common block 0"
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH0,",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH4",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "C0SR3",
+   "O",
+   "ICU, GTM_TIM0_CH6,",
+   "Service request 3 of common block 0"
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH2,",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH6",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "C1SR0",
+   "O",
+   "ICU, GTM_TIM0_CH1,",
+   "Service request 0 of common block 1"
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH5,",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH1",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "C1SR1",
+   "O",
+   "ICU, GTM_TIM0_CH3,",
+   "Service request 1 of common block 1"
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH7,",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH3",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "C1SR2",
+   "O",
+   "ICU, GTM_TIM0_CH5,",
+   "Service request 2 of common block 1"
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH1,",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH5",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "C1SR3",
+   "O",
+   "ICU, GTM_TIM0_CH7,",
+   "Service request 3 of common block 1"
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM1_CH3,",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "",
+   "",
+   "GTM_TIM2_CH7",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": true,
+  "cells": [
+   "System-Internal Connections (x = 0-7, 8-11)",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "PHSYNC",
+   "I",
+   "Phase synchronizer",
+   "Synchronization signal for analog clocks"
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "otgb0[15:0]",
+   "O",
+   "OTGM",
+   "Alternate trigger buses for additional trace signals"
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": false,
+  "cells": [
+   "otgb1[15:0]",
+   "O",
+   "OTGM",
+   "indicating the input signal sample phase (see OCS)"
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ },
+ {
+  "sec": true,
+  "cells": [
+   "1) Internal signal connection.",
+   "",
+   "",
+   ""
+  ],
+  "pdf_page": 868,
+  "um_page": 13
+ }
+]

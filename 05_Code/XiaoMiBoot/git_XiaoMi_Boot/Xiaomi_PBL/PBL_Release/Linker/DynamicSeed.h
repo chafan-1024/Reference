@@ -1,0 +1,8 @@
+
+#ifndef LINKER_DYNAMICSEED_H_
+#define LINKER_DYNAMICSEED_H_
+
+#define DYNAMICSEED_MASK	(1767768912)
+
+#endif
+
